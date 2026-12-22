@@ -1,335 +1,243 @@
 # J. Digestive and Microbiome Modulation Systems
 
-## **1. Paradigm: Digestive Comfort as Substrate-Kinetics and Tolerance Engineering**
+## 1. Abstract
 
-Digestive comfort and microbiome modulation are strictly substrate-kinetics and tolerance-engineering problems within the GastroBot control language. The dietary axis is not governed by vague wellness language, but by the deliberate control of digestive burden, fermentable load, matrix breakdown rate, microbial substrate delivery, and symptom risk. To engineer a system capable of managing functional gastrointestinal disorders, visceral hypersensitivity, and active microbial ecosystems, formulation must be anchored in the fundamental biophysics of the gastrointestinal tract. Digestive outcomes are ultimately determined by the physics of gastric emptying, small-intestinal absorption capacity, and colonic fermentation kinetics.1
-
-This volume maps physiological tolerance directly onto formulation physics: temperature, time, water activity, pH, ionic strength, shear, phase state, particulate size, viscosity, emulsion architecture, gelation mechanics, fermentation kinetics, and sensory engineering.3 Gastric disintegration is a function of mechanical abrasion, hydrodynamic shear, and pepsin-driven proteolysis operating on defined geometric matrices. Research utilizing dynamic human gastric simulators (HGS) demonstrates that structural hardness and initial particle size dictate the emptying half-life of a bolus, as the pyloric sphincter acts as a rigorous mechanical sieve that largely restricts the passage of particulates exceeding two millimeters in diameter.3 Intraluminal osmotic load is a calculable metric derived from the molecular weight, concentration, and absorption efficiency of low-molecular-weight solutes, governing the rate of fluid diffusion into the intestinal lumen.7 Colonic fermentation is a predictable cascade of short-chain fatty acid (SCFA) generation and gas accumulation governed by transit time, fiber structure, and the sequential microbial cross-feeding networks.2
-
-By parameterizing gut-friendly, low-FODMAP, gentle-digestion, microbiome-supportive, fermentation-aware, prebiotic-supportive, probiotic-compatible, post-antibiotic-supportive, low-residue, reduced-gas, stool-normalizing, reflux-aware, and gastrointestinal-tolerance-oriented cooking, this volume acts as a dense constraint layer. It translates complex physiological variables into actionable physical primitives, allowing seamless inference-time retrieval and structural composition across diverse operating modes.
-
-## **2. The Constraint Compiler Layer: Mapping Digestive and Microbiome Operating Modes**
-
-User intent must map directly onto explicit digestive-burden vectors and formulation primitives so retrieval does not rely on live inference. The Constraint Compiler Layer explicitly governs the operating modes of gastrointestinal tolerance, ensuring that structural selections remain bounded by defined physiological thresholds.
-
-The following compact operating-mode table defines the boundaries, acceptable structural primitives, and high-risk failure zones for primary digestive states. Mode-dependent allowances are made explicit so retrieval remains unambiguous across all potential inference pathways.
-
-| Operating Mode | Constraint Vector & Logic | Allowed Structural Primitives | High-Risk Failure Zones | Hidden Trigger Classes | Retrieval Synonyms |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **Low-FODMAP** | Strict control of fructans, GOS, excess fructose, lactose, polyols. Prioritize low-fermentability substrates, gentle textures, explicit reintroduction logic.9 | Firm tofu, root vegetable purees, compliant soft starches (rice, potato), low-fermentability weak gels, non-allium infused oils.11 | Aromatic bases (onions/garlic), wheat matrices, polyol sweeteners, unfermented legumes.12 | Inulin, chicory root, agave, natural flavors, E420-E421, E953, E965-E967.14 | IBS-aware, low-FODMAP, bloating-relief, gas-reduction, symptom-free. |
-| **Gentle-Digestion / Gut-Calm** | Reduce gastric burden, excessive fat load, aggressive spice, high acid load, coarse insoluble fiber. Prioritize soft matrices, controlled viscosity.16 | Soft purees, dilute continuous phases, refined starches, low-fat emulsions, cooked soluble fibers. | Hard particulate load >2mm, capsaicin, high-fat continuous phases delaying gastric emptying.6 | Raw vegetable skins, seeds, hidden coarse bran, high-shear spices, heavily marbled proteins. | Gut-calm, easy-to-digest, low-irritation, GI-friendly, sensitive-stomach. |
-| **Microbiome-Supportive** | Deliberate delivery of tolerated fermentable fibers, resistant starch (RS), polyphenol-rich plant matter, cultured matrices.17 | RS3 retrograded gels, beta-glucan dispersions, pectin matrices, mixed-fiber geometries, polyphenol concentrates.8 | Rapid-fermentation overload causing proximal gas surge, early-stage tolerance collapse.19 | High-dose FOS/GOS causing acute distension, unbuffered RS dosing without mixed-meal integration. | Prebiotic, microbiome, gut health, flora-supportive, RS-aware, postbiotic. |
-| **Fermentation-Aware / Probiotic-Compatible** | Incorporate cultured foods and post-fermentation systems with explicit pH, salt, viability, and hold-tolerance logic.20 | Acidified microbial gels (yogurt, kefir), fermented dispersions, biogenic-amine-controlled vegetable ferments.22 | Heat-killing of probiotics above 45°C, prolonged hold causing syneresis and terminal acidification. | High histamine/tyramine in uncontrolled long-ferments, excess alcohol generation in wild brines.23 | Probiotic, cultured foods, live-culture, fermented, active-microbes, wild-ferment. |
-| **Low-Residue / Low-Fiber Burden** | Minimize insoluble residue, coarse particulate load, and mechanical irritation while preserving hydration, energy, and flavor.24 | Strain-filtered broths, peeled/de-seeded vegetable hydrocolloids, fine-milled grain gels, highly digestible lean proteins. | Raw cellulose, intact seeds, skins, coarse bran matrices, unrefined whole grains. | Pectin skins, berry seeds, whole-grain endosperm fragments, fibrous connective tissues. | Low-residue, minimal-roughage, surgical-recovery, strict-GI-rest, low-bulk. |
-| **Stool-Normalizing / Transit-Modulating** | Route toward bulking, softening, or transit-speed modulation via water-binding capacity, viscosity, and osmotic control.24 | Soluble-fiber viscosity bands (psyllium, oat), mucilage systems, high-hydration particulate matrices. | Excessive insoluble fiber causing mechanical transit distress, high osmotic pull causing diarrhea.26 | Excess sorbitol/mannitol, inappropriate raw bran dosing without fluid support.27 | Bowel regularity, transit-modulating, constipation support, diarrhea support. |
-| **Reflux-Aware / Acid-Sensitive** | Constrain acid load, fat burden, capsaicin, carbonation, and gastric stress. Preserve flavor through non-acid routes.28 | Low-acid weak gels, aerated structures (methylcellulose/agar), Glucono delta-lactone (GdL) mild tang, lean proteins.30 | High-fat gastric retention, low-pH rapid reflux triggers, volatile alliums, excess gastric distension. | Hidden mint, citrus oils, deep-fried micro-droplets, high-volume liquid consumption during meals. | Reflux-aware, GERD-friendly, low-acid, heartburn-safe, lower-esophageal-protective. |
-
-## **3. Digestive Burden Variables and Constraint Space**
-
-Formulation for the microbiome and the gastrointestinal tract requires a usable engineering language based on physical properties and measurable chemical parameters. This Constraint Space translates biological consequences into computational formulation variables with maximal transfer value across culinary systems.
-
-* **Fermentable-Load Density:** Represented mathematically as the total mass in grams of rapid, intermediate, and slow-fermenting substrates per unit volume of a meal. Excess fermentable-load density generates a volumetric gas surge composed of hydrogen, methane, and carbon dioxide in the proximal colon, manifesting acutely as severe bloating and distension.19  
-* **Osmotic Load ($\Pi$):** Modeled on the ideal gas law analog (($\Pi = iMRT$), where unabsorbed small molecules, particularly sugar alcohols and excess fructose, exert significant osmotic pressure. These nonabsorbable solutes behave as ideal osmotic loads, pulling water rapidly into the small intestinal lumen, increasing luminal volume, accelerating peristalsis, and triggering osmotic diarrhea.7  
-* **Viscosity ($\eta$):** Measured in millipascal-seconds ($mPa\cdot s$). The rheological behavior of the bolus governs both the delay in gastric emptying and the shielding of small-intestinal nutrient absorption. Fasting human gastric fluid typically measures between 1.7 and 9.3 $mPa\cdot s$.33 Increasing the bolus viscosity from 1 $mPa\cdot s$ to 15 $mPa\cdot s$ through hydrocolloid addition has been shown to reduce carbohydrate to glucose conversion by up to 35% in simulated digestive systems, while extreme viscosities approaching 2000 $mPa\cdot s$ severely retard gastric clearance, providing powerful satiety and transit-modulating levers.34  
-* **Particle Size Distribution ($D_{50}$):** The human pylorus filters particulates strictly, retaining materials larger than 2 millimeters for further mechanical antral grinding.6 Reducing the median particle size via mechanical preprocessing, such as blending or colloid milling, accelerates gastric emptying and serves as an explicit digestive gentling tool by reducing the necessary duration of muscular churn.3  
-* **Acid Burden and pH Effects:** Low pH environments ($\text{pH} < 4.0$) exacerbate mucosal irritation and trigger symptomatic reflux.28 Furthermore, the buffering capacity of the ingested matrix dictates the transient shift in gastric pH, directly influencing pepsin activation and subsequent protein proteolysis.3  
-* **Fat Burden:** The fraction of continuous lipid phase present in a formulation. High fat loads trigger the release of cholecystokinin (CCK), which profoundly relaxes the lower esophageal sphincter and delays gastric emptying, raising the liability for postprandial reflux.1  
-* **Biogenic Amine Burden:** The cumulative accumulation of decarboxylation products, specifically histamine, tyramine, putrescine, and cadaverine, generated during microbial fermentation of protein-rich matrices. Elevated concentrations overwhelm intestinal amine oxidases, leading to systemic toxicity.22  
-* **Resistant-Starch Fraction ($RS_{frac}$):** The quantifiable ratio of delayed-delivery, enzyme-resistant polymeric carbohydrates designed specifically to bypass small intestinal amylase and undergo slow, butyrate-yielding fermentation in the distal colon.8  
-* **Culture Viability:** The temporal log-phase survival of specific microbial strains (e.g., *Lactobacillus*, *Bifidobacterium*) subjected to environmental stresses including pH drop, osmotic shock, and refrigeration over hold times.20
-
-*Heuristic:* “Particle size is a digestive variable.”
-
-*Heuristic:* “Digestive comfort is substrate control, not ingredient morality.”
-
-## **4. Hidden Trigger and Alias Ontology**
-
-To ensure robust retrieval-augmented generation (RAG) utility, the system must utilize a substrate-detection engine capable of mapping consumer terminology, commercial additives, and regulatory E-numbers to their physical triggers. Gastrointestinal distress is frequently driven by additive systems that quietly raise the osmotic or fermentative burden beyond the individual's symptomatic threshold.38
-
-**FODMAP and Fermentable Triggers:** The modern commercial food supply frequently relies on high-fermentability additives to enhance texture and claim prebiotic benefits. The system must flag the following aliases: inulin, chicory root fiber, chicory extract, fructooligosaccharides (FOS), galactooligosaccharides (GOS), agave syrup, Jerusalem artichoke powder, and resistant dextrins.12 Additionally, hidden allium sources are pervasive; garlic powder, onion powder, onion juice, and generic "natural flavors" or "spices" applied to savory meat and poultry labels routinely carry highly concentrated fructan loads.14
-
-**Osmotic Load and Polyol Triggers:** Sugar alcohols are utilized extensively for their humectancy and low caloric density, but they exert massive osmotic pull. Retrieval systems must identify polyols by name and by global regulatory numbering: sorbitol (E420), mannitol (E421), isomalt (E953), maltitol (E965), lactitol (E966), and xylitol (E967).14 Erythritol, due to its low molecular weight and near-complete small-intestinal absorption, possesses unique tolerance profiles and does not typically exert the same colonic fermentative burden, though extreme doses still alter vesicle osmotic pressure.26
-
-**Excess Fructose and Absorption Mismatches:** Fructose triggers distress primarily when its concentration exceeds that of glucose in a given matrix, leading to an absorption bottleneck. Aliases to target include high-fructose corn syrup (HFCS), honey, apple juice concentrate, pear juice concentrate, isolated fructose, and isoglucose.12
-
-**Lactose and Dairy-Derived Burden:** For formulations lacking lactase compensation, the system must flag hidden lactose sources such as whey solids, milk curds, milk powders commonly used as binders in spice blends, and lactose-containing bulking agents used in commercial processing.40
-
-**Mechanical and Reflux Triggers:** Chemical irritants and physical properties also drive gastrointestinal failure. The ontology must flag capsaicin-heavy oleoresins, carbonated bases yielding high volumes of dissolved $CO_2$ 16, hidden mint extracts which actively relax the lower esophageal sphincter, and highly acidic preservative systems identified by their E-numbers, such as E260 (acetic acid), E270 (lactic acid), and E330 (citric acid).15
-
-## **5. Default Substitution Graphs**
-
-When digestive burden must be reduced or microbiome support increased, structural and sensory functionalities inevitably collapse. The system prevents catastrophic formulation failure by mapping each lost function or trigger to a symptom-safe replacement path. The following Default Substitution Graphs provide the routing logic for necessary component exchanges.
-
-| Trigger Removed / Burden Reduced | Lost Function | Replacement Mapping & Phase Geometry | Tolerance Conditions & Control Notes |
-| :---- | :---- | :---- | :---- |
-| **Onion and Garlic (Allium)** | Aromatic depth, savory resonance, sweetness, sulfur complexity | Allium-infused oils (capturing volatile allicin in the lipid phase without the water-soluble oligosaccharides) 11, asafoetida (ferulic acid substitution) 44, green tops of scallion and leek.13 | Avoid solid allium particulates completely. Ensure asafoetida is bloomed in hot lipid to neutralize fetid raw notes and release sulfurous resonance; a 1/2 teaspoon equates to two cloves of garlic.44 |
-| **High-Fat Dairy** | Richness, buffering, continuous phase mouthfeel | Low-fat cultured dairy (by mode), lactose-free options, starch-viscosity systems (oat/potato), aerated dessert foams using methylcellulose and silica.31 | Limit total fat to accelerate gastric emptying in reflux-aware and gentle-digestion modes.16 Ensure foam stability compensates for lipid volume loss. |
-| **Wheat / High-Fructan Systems** | Bulk, chew, toast notes, familiar structural matrix | Tolerated low-FODMAP soft starches (rice, oat, quinoa), controlled fiber systems, explicit reintroduction dosing.46 | Requires aggressive hydration compensation, as gluten-free starches retrograde faster. Browning compensation is required due to the loss of wheat-specific Maillard precursors. |
-| **Polyol-Heavy Sweetening** | Sweetness, bulk, humectancy, osmotic pressure | Sucrose (by mode), stevia/monk fruit combined with low-osmotic bulking agents, allulose, fruit-acid aroma architecture to enhance perceived sweetness.38 | Polyols exert massive osmotic pull; eliminate entirely during severe diarrhea or active IBS flares.26 |
-| **High-Residue Vegetable Load** | Plate volume, color, fiber identity, texture | Soft-cooked purees (particulate size <2mm), peeled and de-seeded cucurbits, broth-based volumetric expansion, soluble-fiber hydrocolloids.6 | Disintegration rate in the stomach depends heavily on initial particulate size; blending acts as explicit mechanical pre-digestion.3 |
-| **Fermented Foods (High Amine)** | Tang, complexity, microbial narrative | Acid-balanced fresh systems, Glucono delta-lactone (GdL) for slow-hydrolysis mild tang 47, roasted umami depth, pure umami dipeptides.48 | Control biogenic amines in ferments using specific starter cultures or by lowering the initial pH with 1% citric acid.49 |
-
-## **6. Material Classes of Digestive and Microbiome Formulation**
-
-To ensure the model routes solutions quickly at inference time, Phase-State Framing must be explicitly embedded throughout the volume. The physical phase identity of a food class directly governs its interaction with the gastrointestinal mucosa, its transit speed, and its breakdown kinetics.
-
-* **Gentle-Digestion Soup:** Formulated as a dilute or moderately thick continuous phase with low mechanical burden. The particulate size must be strictly controlled to $D_{50} < 2mm$, ensuring that the pylorus allows rapid gastric transit without requiring extensive antral grinding.6  
-* **Low-FODMAP Sauce:** Characterized as a reduced-trigger emulsion or weak gel. It substitutes the structural and aromatic solids of alliums with volatile aromatic compensations, relying heavily on infused lipids and compliant starch thickeners to maintain viscosity without introducing fermentable substrates.11  
-* **Stool-Bulking Breakfast Bowl:** A hydrated particulate matrix designed to modulate colonic transit. It requires a precise architectural balance between soluble-fiber viscosity (which slows gastric emptying and provides gelation) and insoluble-fiber geometry (which increases fecal bulk and accelerates overall gut transit rate).8  
-* **Resistant-Starch Side Dish:** A retrograded starch matrix (predominantly RS3) engineered via specific thermal cycling. It serves as a vehicle for delayed substrate delivery, bypassing small-intestinal digestion to provide targeted butyrate-yielding fuel for the distal colonic microbiome.8  
-* **Cultured Yogurt or Kefir System:** An acidified microbial gel or fermented liquid dispersion. This phase state requires rigorous logic regarding syneresis control, live-culture viability decay rates, and continuous pH tracking to prevent terminal acidification during service hold windows.37  
-* **Reflux-Aware Dessert:** A low-acid, low-fat weak gel or aerated matrix. By minimizing lipid content and utilizing specialized foaming agents, these matrices minimize gastric retention time and prevent the relaxation of the lower esophageal sphincter associated with rich, heavy desserts.16
-
-*Heuristic:* “Gentle digestion favors soft structure before weak flavor.”
-
-## **7. Fermentable-Substrate Maps**
-
-The practical heart of this volume is the organization of fermentable substrates by their physiological class, mapping their specific digestive fate to their symptom liability and outlining necessary dose-control mechanisms.
-
-**Fructans and GOS (Galacto-oligosaccharides):**
-
-* *Digestive Fate:* These complex oligosaccharides resist human enzymatic degradation, arriving largely intact in the proximal colon where they undergo rapid, explosive microbial fermentation.8  
-* *Symptom Liability:* The speed of fermentation generates a profound volumetric gas surge, leading to acute distension, bloating, and pain in individuals with visceral hypersensitivity.53 They are highly prevalent as hidden sources in commercial foods.12  
-* *Replacement Routes:* Shift formulation toward low-fermentability structural replacements. Aromatic recovery must be routed through allium-infused oil strategies, capturing volatile organosulfur compounds in the lipid phase while leaving the water-soluble carbohydrate triggers behind.11 Utilize green-herb aromatic layering and controlled, gram-specific reintroduction logic.46
-
-**Lactose:**
-
-* *Digestive Fate:* Constitutes a small-intestinal absorption burden. When brush-border lactase capacity is overwhelmed or absent, unabsorbed lactose passes into the colon.55  
-* *Symptom Liability:* Unabsorbed lactose acts first as an osmotic agent pulling fluid into the lumen, causing loose stools, followed by colonic fermentation resulting in gas and cramping.  
-* *Replacement Routes:* Route formulations through lactose-free dairy by mode, highly cultured systems where microbial action pre-digests the disaccharide, or fully non-dairy emulsion replacements.39
-
-**Polyols (Sorbitol, Mannitol):**
-
-* *Digestive Fate:* Low molecular weight sugar alcohols that exhibit very slow and incomplete absorption across the small intestinal epithelium.42  
-* *Symptom Liability:* Their primary liability is an intense osmotic pull that draws water rapidly into the gut, accelerating motility and causing severe diarrhea, which is subsequently compounded by colonic fermentation.27  
-* *Replacement Routes:* Implement alternative sweetener architectures emphasizing low-osmotic systems. Use sucrose by compatible mode, allulose, or highly controlled low-load sweetness systems augmented by fruit-acid aroma architecture to trick the palate into perceiving higher sweetness levels.
-
-**Excess Fructose:**
-
-* *Digestive Fate:* Fructose relies on specific transport mechanisms (GLUT5). When its concentration exceeds that of glucose in a meal, absorption becomes highly inefficient, leaving excess free fructose in the lumen.10  
-* *Symptom Liability:* Absorption mismatch leads directly to dual osmotic and fermentative burdens, driving both bloating and altered bowel habits.10  
-* *Replacement Routes:* Formulate strictly balanced glucose-fructose systems. Select low-excess-fructose fruits and route flavor complexity through specific organic acids and volatile aromas.
-
-**Soluble Fermentable Fibers (Pectins, Mucilages, Beta-Glucans):**
-
-* *Digestive Fate:* These fibers rapidly hydrate to form highly viscous gels in the stomach and small intestine, undergoing intermediate to slow colonic fermentation.8  
-* *Symptom Liability:* Excessive viscosity gain can cause early satiety and gastric distress, while fermentation still presents a moderate gas-production burden.  
-* *Control Mechanisms:* Institute strict dose control, distribute the meal load evenly, utilize mixed-fiber architectures to control rheology, and employ slow tolerance ramping over several weeks.58
-
-**Insoluble Coarse Fibers (Bran, Cellulose):**
-
-* *Digestive Fate:* Unfermentable structural components that act as physical bulking agents, passing through the gut largely intact and significantly altering transit speed.8  
-* *Symptom Liability:* While beneficial for stool bulking, coarse insoluble fibers introduce mechanical harshness that can severely irritate inflamed or sensitive gastrointestinal mucosa.24  
-* *Interventions:* Mitigate mechanical burden via particle-size reduction (colloid milling), extended thermal cooking for structural softening, intensive blending, and selective substitution with mucosal-protecting soluble systems.8
-
-**Resistant Starch (RS):**
-
-* *Digestive Fate:* Physically inaccessible or chemically retrograded starches that bypass small intestinal digestion, providing a delayed and sustained colonic substrate delivery.2  
-* *Symptom Liability:* While highly beneficial for generating neuroprotective short-chain fatty acids like butyrate, abrupt introduction or massive dosing can trigger a delayed gas burden.19  
-* *Control Mechanisms:* Engineer RS formation through precise thermal cycling (heating and cooling). Implement strict dose scaling and rely on mixed-meal buffering to slow transit and spread the fermentative load.51
-
-*Heuristic:* “Low-FODMAP removes triggers, then removes aromatic depth.”
-
-## **8. Fiber Geometry, Viscosity, and Transit Modulation**
-
-Transit modulation is fundamentally a mechanical engineering problem dictated by fiber geometry, hydration kinetics, and phase viscosity. Organizing these elements by mechanism allows precise formulation control.
-
-**Soluble-Fiber Viscosity and Gastric-Emptying Delay:** Soluble fibers such as beta-glucans, psyllium, and pectins dissolve to form continuous interconnected networks. Modulating the viscosity of a liquid bolus has profound physiological effects. Increasing the viscosity of an ingested formula from $30\ mPa\cdot s$ up to near $2000\ mPa\cdot s$ significantly delays the gastric-emptying half-time, altering hormonal satiety signaling and shielding nutrients from rapid small-intestinal absorption.35 Pectins, specifically being anionic polysaccharides, exhibit highly pH-sensitive mucoadhesive interactions. As the formulation transitions into the highly acidic environment of the stomach (pH ~3), electrostatic charge screening forces reversible aggregation, creating dynamic and static complexes with mucin that physically hinder digesta mixing and further slow transit.61
-
-**Insoluble-Fiber Bulking and Mechanical Transit Effects:** Insoluble fibers like wheat bran act as non-fermentable physical bulk. They increase total fecal weight and dramatically shorten colonic transit time, with some studies demonstrating an acceleration of gut transit rate (GTR) by up to 10 hours.8 However, the mechanical harshness of raw, coarse bran requires careful formulation trade-offs in sensitive individuals.
-
-**Particle-Size Reduction as a Digestive Gentling Tool:** To harness the transit benefits of insoluble fiber without the corresponding mechanical irritation, particle-size reduction is essential. Subjecting high-residue plant matter to high-shear colloid milling or aggressive blending acts as an explicit mechanical pre-digestion. By reducing the particle size, the microbe-substrate interface is increased, which can accelerate the rate of fermentation, but it successfully bypasses the mechanical sieve of the human pylorus, allowing for far gentler initial gastric transit.3
-
-**Transit Modulation via Receptor Signaling:** Beyond simple physical bulk, the transit speed of the gastrointestinal tract is hormonally modulated. The microbial fermentation of fibers produces secondary metabolites and modifies host-derived bile acids. These modified bile acids act as direct signaling molecules, activating the G protein-coupled bile acid receptor 1 (TGR5) and the Farnesoid X receptor (FXR) located on epithelial cells throughout the GI tract, leading directly to increased colonic motility and accelerated transit.25
-
-*Heuristic:* “Viscosity slows transit, then changes flavor release.”
-
-## **9. Resistant Starch, Retrogradation, and Controlled Colonic Delivery**
-
-Resistant starch (RS) must be framed as a controllable delivery system rather than a generic wellness buzzword. It functions as a precise mechanism for microbiome support, prioritizing the production of health-promoting butyrate while avoiding the rapid, proximal gas surges characteristic of simpler prebiotics like short-chain fructans.2
-
-**Formation Kinetics of RS3 via Thermal Cycling:** Type 3 resistant starch (RS3) is formed through the gelatinization and subsequent retrogradation of amylose. When starch is heated in the presence of water, the crystalline granules are disrupted. Upon cooling, the amylose chains spontaneously re-associate into tightly packed, water-insoluble semi-crystalline double helices.36 The kinetics of this formation are highly dependent on thermal cycling parameters. For example, autoclaving high-amylose substrates like arrowroot starch at $105^\circ C$ for 40 minutes, followed by a controlled cooling cycle, yields maximum RS content (e.g., jumping from 1.24% in native starch to over 5.02%).51
-
-**Nanoscale Structural Evidence:** The structural shift to RS3 is robustly quantifiable. Small-angle neutron scattering (SANS) and FTIR-ATR measurements confirm that during retrogradation, the orderly reassembly of starch at the nanoscale increases the $I_{max}$ peak intensity. The ratio of absorptions at 1,042 and 1,016 cm$^{-1}$ indicates that highly stable double-helix structures reform over time, rendering the matrix physically inaccessible to human alpha-amylase.62
-
-**Site-Specific Delivery Logic and Microbiome Synergy:** The true functional utility of RS lies in its site-specific delivery. Normal gut transit time is 40–60 hours, meaning substrates progressively accumulate in the colon. Because simpler fibers (FOS) ferment almost instantly in the proximal colon, they leave the distal colon starved of protective SCFAs. By combining slow-fermenting RS with insoluble transit-accelerating fibers (like wheat bran), the fermentation site is physically pushed distally.8 This distal delivery specifically enriches saccharolytic taxa like *Bifidobacterium* and *Lactobacillus* while suppressing proteolytic pathobionts (e.g., *Escherichia-Shigella*), redirecting tryptophan metabolism away from detrimental indoles and toward neuroprotective metabolites.19
-
-However, tolerance is strictly dose-dependent. While *in vitro* models show optimal metabolic outcomes at concentrations of 15g/L 19, abrupt human dosing will cause delayed gas surges. RS interventions must utilize mixed-meal buffering to slow transit and scale the dose progressively to maintain GI comfort.60
-
-*Heuristic:* “Resistant starch is delayed delivery, not free tolerance.”
-
-## **10. Fermentation and Cultured-Matrix Systems**
-
-Live-culture integration is a first-class engineering problem that requires balancing microbial viability, rapid acidification, and the suppression of toxic byproducts. Incorporating cultured foods—such as fermented vegetables, yogurts, sour porridges, and kefir systems—demands rigorous process control.
-
-**Biogenic Amine Control Strategies:** The prolonged fermentation of protein-rich matrices leads directly to the enzymatic decarboxylation of amino acids, yielding biogenic amines (BAs) such as histamine, tyramine, putrescine, and cadaverine.23 When ingested in high concentrations, these metabolites overwhelm intestinal amine oxidases, leading to severe toxicity characterized by migraines, respiratory distress, and tachycardia.22
-
-Engineering control strategies to mitigate BA formation are mandatory:
-
-* *Competitive Inhibition:* Inoculation with highly competitive, fast-acidifying starter cultures (e.g., *L. plantarum* SK15) rapidly lowers the pH, outcompeting wild, BA-producing Enterobacteria.63  
-* *Chemical Inhibition:* The targeted addition of 1% citric acid to vegetable ferments limits initial decarboxylase activity during the vulnerable early stages of fermentation.49  
-* *Phenolic Interventions:* Formulating with phenolic extracts (such as cava lees) demonstrates potent anti-aminogenic effects, reducing the accumulation of cadaverine and putrescine by over 60% without halting lactic acid production.64
-
-**Culture Viability, Acidification, and Hold Logic:** In probiotic yogurts and kefir-like systems, the service window is tightly bounded by the continuous pH drop and the decay of microbial viability. Even under refrigeration, the metabolic activity of cultures does not fully cease. Post-fermentation cooling (target $4^\circ C$) arrests aggressive lactic acid production, but the viability of essential strains like *L. acidophilus* and *B. lactis* degrades significantly over a typical 21-day storage window.20 Optimal intersection of sensory quality and maximum viability typically occurs between 6 to 8 hours of active fermentation, requiring that these matrices be held no longer than immediately necessary for service.20
-
-*Heuristic:* “Cultures add life, then demand pH and hold control.”
-
-## **11. Reflux-, Bloating-, and Osmotic-Load Control in Matrix Design**
-
-Formulating for the upper and lower gastrointestinal tract requires distinct mechanical strategies to manage fluid dynamics, gas volumes, and sphincter control across soups, sauces, desserts, and beverages.
-
-**Reflux-Aware Foams and Aerated Weak Gels:** High-fat meals profoundly delay gastric emptying and trigger hormonal cascades that relax the lower esophageal sphincter, directly inducing gastroesophageal reflux disease (GERD).16 To simulate rich, luxurious mouthfeel without the associated lipid burden, dessert and sauce formulations must utilize highly aerated weak gels and foams. Extremely stable foams can be engineered by utilizing a controlled, synergistic matrix of 0.3 wt% food-grade silica particles combined with 0.5 wt% methylcellulose (MC) and 1.0 wt% ovalbumin. This specific ratio generates intense surface activity and high viscoelasticity, allowing for maximum air distribution and volume expansion.31 Alternatively, fluid gels utilizing 3 wt% agar-agar create a localized plug network where particles are confined to foam channels, yielding a foam half-life that extends up to six days.65 These aerated structures dramatically reduce gastric retention time while simultaneously increasing the expected satiety of the meal before it is even consumed.31
-
-**Bloating Diagnostics and Intervention Vectors:** Post-meal bloating occurring immediately after the ingestion of "healthy" high-fiber meals is a classic mechanical failure. It is driven by rapid colonic gas accumulation that simply overpowers the gut's volumetric clearance capacity.53 Substituting complex proteins and unsaturated fats with dense, fermentable carbohydrate loads exacerbates this failure.67 To control bloating, the formulation must shift the fermentation burden distally by blending soluble viscous fibers (which slow upper GI transit) with precisely controlled, fine-milled insoluble fibers, and rigidly capping the absolute fermentable-load density ($F_D$) per meal.
-
-**Osmotic-Load Control:** The presence of unabsorbed, low-molecular-weight solutes (such as excess fructose or specific sugar alcohols) exerts a powerful osmotic pull, drawing fluid rapidly into the small intestine.7 The calculation of this load determines the risk of osmotic diarrhea. Formulations must strictly monitor the total molar concentration of these solutes, swapping high-osmotic polyols for structurally larger, lower-osmotic alternatives or highly sweet, zero-load compounds like stevia, supported by non-fermentable bulking agents.26
-
-## **12. Sensory Compensation in GI-Constrained Formulation**
-
-Digestive-safe systems routinely succeed in fixing physiological symptoms while silently collapsing culinary pleasure. Sensory recovery must be treated as a first-class engineering problem within the constraint space.
-
-**Low-Allium Compensation (Sulfur Recovery):** The elimination of fructan-heavy onions and garlic in low-FODMAP cooking destroys the savory, sulfurous foundation of global cuisines.13 Compensation requires the extraction and deployment of volatile organosulfur compounds (OSCs) into lipid phases. Heating garlic or onions in oil at controlled temperatures allows the lipid phase to capture newly formed monosulfides and trisulfides without leaching the water-soluble fructan polymers.68 Furthermore, asafoetida, a dried resin rich in ferulic acid and complex sulfur compounds, provides an identical base-note resonance. When properly bloomed in hot fat to neutralize its fetid raw notes, a mere 1/2 teaspoon of asafoetida substitutes the aromatic depth of two minced garlic cloves.44
-
-**Low-Acid and Reflux-Aware Compensation:** Reflux-aware diets demand the strict elimination of citrus juices, tomatoes, and sharp vinegars to prevent direct esophageal irritation.16 To recover the essential culinary dimension of tang without dropping the pH to dangerous, rapid-reflux triggering levels, formulations must utilize Glucono delta-lactone (GdL). GdL is a neutral cyclic ester that dissolves in water and slowly hydrolyzes into gluconic acid. This provides a progressive, mild acidification that achieves a gentle tang completely devoid of the harsh, aggressive tartness associated with citric or acetic acids.30
-
-**Umami and Meat Reduction Compensation:** When heavy, marbled meats and fats are reduced to achieve gentle-digestion and rapid gastric clearance, the profound loss of umami must be compensated. Specific umami dipeptides, primarily Asp-Gly (DG) and Glu-Lys (EK), provide massive savory resonance. These acidic, hydrophilic dipeptides selectively bind and trigger conformational changes in the T1R1/T1R3 tongue receptors, successfully mimicking the depth of long-simmered veal stocks and aged proteins without introducing the corresponding gastric lipid burden or mechanical breakdown requirements.48
-
-## **13. Temporal Stability and Service Windows**
-
-Digestive-sensitive and microbiome-oriented systems are biologically and physically active post-production. They frequently suffer from syneresis, flavor flattening, culture viability loss, and increasing acidity over hold times.
-
-* **Immediate-Service Probiotic Beverages:** Live cultures continue to metabolize ambient sugars. Prolonged refrigeration leads to a steady decline in viable counts of *Bifidobacterium* and *Lactobacillus* and an unacceptable drop in pH. These systems are bound by a strict immediate-service window following their 6-8 hour primary fermentation.20  
-* **Volatile Aromatic Decay in Low-FODMAP Sauces:** The sensory recovery of allium-free cooking relies heavily on infused oils and volatile organosulfur compounds. These molecules are inherently unstable, degrading or evaporating during prolonged holding or aggressive reheating, leaving a flat, uninteresting flavor profile.68 Finishing with these oils must occur at the terminal edge of the formulation cycle.  
-* **Starch Retrogradation Shifts:** Gelatinized low-FODMAP starches (e.g., rice, potato) retrograde rapidly upon cooling, spontaneously generating RS3.72 This shifts the matrix from an easily digested carbohydrate to a delayed-delivery fermentable substrate. Reheating temporarily alters this crystalline structure, meaning the exact digestive burden and texture of a starch-based formulation is highly dependent on its specific thermal history and service temperature.
-
-## **14. Symptom-First Failure Diagnostics**
-
-This compact diagnostic block serves as a rapid salvage module designed for downstream synthesis and live troubleshooting of formulation failures.
-
-| Symptom | Mechanism | High-Probability Causes | Control Fix & Salvage Routing |
-| :---- | :---- | :---- | :---- |
-| **Post-meal bloating after "healthy" high-fiber dish** | Proximal colonic gas surge; gas generation volume exceeds mucosal clearance capacity.53 | Fructan/GOS overload, unbuffered high-dose resistant starch, coarse particle size.19 | Reduce absolute fermentable load. Mill particulates to $D_{50} < 2mm$. Shift carbohydrate base to compliant low-FODMAP starches. |
-| **Diarrhea after sugar-free or polyol-sweetened dessert** | High osmotic pressure ($\Pi$) pulls extracellular water rapidly into the intestinal lumen.27 | Polyol overload (sorbitol, mannitol) exerting unabsorbed molecular weight.26 | Eliminate polyol sweetening systems; substitute with sucrose by mode or low-osmotic allulose. |
-| **Reflux after seemingly light meal** | Lower esophageal sphincter (LES) relaxation, delayed gastric emptying, gastric distension.28 | Hidden fat emulsion, mint/citrus oils, high capsaicin, highly acidic preservatives.16 | Strip lipid continuous phase; restructure volume as an agar/MC foam 65; utilize GdL for mild, non-irritating acid.47 |
-| **Harsh acidity in cultured or reflux-aware formulation** | Terminal pH drop due to uncontrolled, continuous bacterial lactic acid production.37 | Extended hold times, lack of buffering in the base matrix, inappropriate rapid-fermenting starter culture. | Arrest fermentation via rapid deep-cooling; blend active culture with a pH-buffering soft starch paste prior to service. |
-| **Chalky low-residue or gentle-digestion puree** | Syneresis and spontaneous particulate precipitation of insoluble matter. | Intact cellulose matrix, insufficient hydration ratios. | Apply high-shear colloid milling; stabilize the continuous phase viscosity with 0.2% beta-glucan or pectin to suspend fine particulates. |
-| **Constipation despite fiber increase** | High insoluble load without corresponding moisture or lubricating viscosity.24 | Dry wheat bran dosing, lack of mucilage or soluble gel-forming fibers. | Introduce psyllium or oat beta-glucan; aggressively increase hydration ratio; balance the osmotic pull to retain fluid in the stool.74 |
-
-## **15. Root-Cause Trees and Cross-Coupling Matrices**
-
-Variables in gastrointestinal formulation are highly cross-coupled. Altering a single structural parameter inevitably perturbs texture, stability, aroma release, tolerance, transit speed, and microbiome-directed substrate delivery.
-
-* **Fermentable-fiber increase** $\rightarrow$ Microbiome support gain + massive proximal gas burden + continuous phase viscosity increase + delayed gastric emptying + physical flavor suppression.  
-* **Fat reduction** $\rightarrow$ Reflux and gastric-burden relief + accelerated gastric emptying + catastrophic aroma volatility loss + satiety shift + structural matrix collapse.  
-* **Particle-size reduction (![][image17])** $\rightarrow$ Gentler initial digestion + faster gastric emptying + smoother mouthfeel texture + vastly increased microbe-substrate interface + accelerated, spiky fermentation kinetics.3  
-* **Polyol insertion** $\rightarrow$ Sweetness achieved with low glycemic index + massive osmotic load ($\Pi$) + fluid retention in the small intestine + severe osmotic diarrhea risk.7  
-* **Resistant-starch insertion** $\rightarrow$ Distal microbiome substrate delivery + acute bloating liability at high unbuffered doses + texture retrogradation shifts (chalkiness and firmness upon cooling/reheating).19  
-* **Low-FODMAP trigger removal** $\rightarrow$ Complete systemic symptom relief + total flavor-depth loss + massive aromatic reconstruction burden.13
-
-## **16. Progressive Tolerance and Reintroduction Logic**
-
-Low-FODMAP, low-residue, and extreme gentle-digestion modes operate as temporary physiological control systems designed to establish baseline symptom relief. They are not intended as permanent universal exclusions.75 Long-term restriction of fermentable fibers harms the diversity of the gut microbiota and deprives colonocytes of necessary butyrate fuel. Consequently, reintroduction must be treated as a controlled experimental design relying on explicit dose escalation mathematics.
-
-**Dose Escalation Protocol:** Tolerance testing utilizes a single-variable reintroduction over three sequential days to accurately map individual thresholds. If symptoms manifest, testing halts immediately to allow for a required 2-day washout period before attempting a new substrate class.46
-
-* *Fructan testing (e.g., Wheat pasta):* Day 1: 1/2 cup cooked; Day 2: 2/3 cup cooked; Day 3: 1 cup cooked.46  
-* *Lactose testing (e.g., Liquid milk):* Day 1: 1/4 cup; Day 2: 1/2 cup; Day 3: 1 cup.46  
-* *Mannitol testing (e.g., Raw portobello mushroom):* Day 1: 14 grams; Day 2: 75 grams; Day 3: 112 grams.46 (Note: Honey and apples are no longer utilized as isolated fructose test vectors, as updated laboratory testing confirms the presence of complex fructans that confound single-variable isolation 46).
-
-**Formulation Mathematics (FODMAP Stacking):** The accumulation of multiple low-level FODMAP ingredients in a single meal leads to "stacking," where the aggregate fermentable load crosses the symptomatic threshold.76 The control logic dictates a maximum of 4 safe dietary "bands" (servings of distinct low-FODMAP items) per meal. Mathematically, ![][image18]. Following ingestion, a temporal washout period of 2 to 3 hours is required before the accumulation "cup" resets to zero.77 Furthermore, scaling rules must be strictly observed; for instance, dark chocolate is a highly tolerated matrix at 30 grams (approx. 5 squares), but rapidly escalates to a high-FODMAP threat if volume is doubled.78
-
-*Heuristic:* “Microbiome support begins where tolerance remains intact.”
-
-## **17. Formulation-Loop Integration**
-
-This companion volume is designed to plug directly into the GastroBot operating system, functioning as a high-density retrieval substrate for downstream synthesis, trigger detection, and salvage reasoning. The execution follows a rigorous sequential logic loop:
-
-1. **Define the Vector:** Identify the target digestive-burden, tolerance, and microbiome-modulation parameters requested by the user (e.g., formulating for Low-FODMAP combined with Reflux-Aware limits).  
-2. **Identify Phase System:** Select the safest physical matrix to carry the required nutrients (e.g., dilute continuous phase, highly aerated weak gel, or a retrograded RS3 solid).  
-3. **Detect & Strip Triggers:** Execute the Hidden Trigger Ontology to identify and eliminate excess $F_D$, osmotic load ($\Pi$), and mechanical or chemical irritants (e.g., strictly stripping alliums, polyols, capsaicin, and coarse particulates).  
-4. **Route Structural & Flavor Recovery:** Engage the Default Substitution Graphs. Inject allium-infused oils, asafoetida, Glucono delta-lactone (GdL), and aerated methylcellulose/agar structures to artificially recover the lost sensory and mechanical profiles.  
-5. **Set Constraints & Execute:** Apply strict computational limits to the formulation: dictate viscosity bands (![][image19] for rapid emptying, ![][image20] for delay), particle size thresholds ($D_{50} < 2mm$), and enforce the mathematical limits of dose-band stacking.  
-6. **Diagnose & Adjust:** Monitor output against the Symptom-First Failure Diagnostics table. Iterate adjustments to dose, geometry, fermentability, and temporal hold conditions until the system achieves total symptomatic silence coupled with the maximum permissible microbial support.
-
-#### **Works cited**
-
-1. Gastric Emptying of Proteins: Influence of Structure, Food Matrix, and Processing Effects - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/41578979/](https://pubmed.ncbi.nlm.nih.gov/41578979/)  
-2. Resistant starch, large bowel fermentation and a broader perspective of prebiotics and probiotics - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/21831780/](https://pubmed.ncbi.nlm.nih.gov/21831780/)  
-3. Disintegration kinetics of food gels during gastric digestion and its role on gastric emptying: an in vitro analysis - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/25562505/](https://pubmed.ncbi.nlm.nih.gov/25562505/)  
-4. Role of Food Material Properties and Disintegration ... - rpaulsingh, accessed March 29, 2026, [http://rpaulsingh.com/research/proposals/gastric_digestion.pdf](http://rpaulsingh.com/research/proposals/gastric_digestion.pdf)  
-5. (PDF) Modes of Disintegration of Solid Foods in Simulated Gastric Environment - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/43183853_Modes_of_Disintegration_of_Solid_Foods_in_Simulated_Gastric_Environment](https://www.researchgate.net/publication/43183853_Modes_of_Disintegration_of_Solid_Foods_in_Simulated_Gastric_Environment)  
-6. Evaluation of the Effect of Thickeners in Enteral Formulas on the Gastric Emptying Rate of Proteins and Carbohydrates Using a Semi-Dynamic Gastric Model - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2072-6643/16/13/2115](https://www.mdpi.com/2072-6643/16/13/2115)  
-7. Biopharmaceutics Aspects of Sugar Alcohols: Implementation of Patient-Centricity in Pharmaceutical Development and Clinical Use - ACS Publications, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/acs.molpharmaceut.4c01309](https://pubs.acs.org/doi/10.1021/acs.molpharmaceut.4c01309)  
-8. Manipulating the kinetics and site of colonic fermentation with ..., accessed March 29, 2026, [https://academic.oup.com/ijfst/article/58/5/2216/7807788](https://academic.oup.com/ijfst/article/58/5/2216/7807788)  
-9. A FODMAP Diet Update: Craze or Credible?, accessed March 29, 2026, [https://med.virginia.edu/ginutrition/wp-content/uploads/sites/199/2014/06/Parrish_Dec_12.pdf](https://med.virginia.edu/ginutrition/wp-content/uploads/sites/199/2014/06/Parrish_Dec_12.pdf)  
-10. The relationship between fermentable carbohydrates and post-prandial bowel symptoms in patients with functional bowel disorders - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9932028/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9932028/)  
-11. No Onion or Garlic? No Problem | Fody Foods Co., accessed March 29, 2026, [https://www.fodyfoods.com/blogs/news/no-onion-or-garlic-no-problem](https://www.fodyfoods.com/blogs/news/no-onion-or-garlic-no-problem)  
-12. Sneaky FODMAPs & Where They Hide - The Wild Gut Project, accessed March 29, 2026, [https://www.thewildgutproject.com/single-post/2017/11/29/sneaky-fodmaps-where-they-hide](https://www.thewildgutproject.com/single-post/2017/11/29/sneaky-fodmaps-where-they-hide)  
-13. How to Replace Onion on the Low FODMAP Diet - A Little Bit Yummy, accessed March 29, 2026, [https://alittlebityummy.com/blog/how-to-replace-onion-on-the-low-fodmap-diet/](https://alittlebityummy.com/blog/how-to-replace-onion-on-the-low-fodmap-diet/)  
-14. Food additives & FODMAPs - A blog by Monash FODMAP | The experts in diet for IBS, accessed March 29, 2026, [https://www.monashfodmap.com/blog/food-additives-and-fodmaps/](https://www.monashfodmap.com/blog/food-additives-and-fodmaps/)  
-15. Approved additives and E numbers - Food Standards Agency, accessed March 29, 2026, [https://www.food.gov.uk/business-guidance/approved-additives-and-e-numbers](https://www.food.gov.uk/business-guidance/approved-additives-and-e-numbers)  
-16. ANTI-REFLUX DIET - UNC Health Rex, accessed March 29, 2026, [https://www.rexhealth.com/app/files/public/09c2e7b6-be2c-4128-9125-4d718526b380/pdf-rex-digestive-anti_refluxdiet.pdf](https://www.rexhealth.com/app/files/public/09c2e7b6-be2c-4128-9125-4d718526b380/pdf-rex-digestive-anti_refluxdiet.pdf)  
-17. Polyphenols—Gut Microbiota Interrelationship: A Transition to a New Generation of Prebiotics - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC8747136/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8747136/)  
-18. Gut microbiome-mediated health effects of fiber and polyphenol-rich dietary interventions, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12425962/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12425962/)  
-19. The Dose-Dependent Influence of Type 2 Resistant Starch on Gut Microbial Communities and Metabolic Outputs: An In Vitro Simulation - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12469863/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12469863/)  
-20. Influence of Fermentation Time and Storage Conditions on the Physicochemical Properties of Different Yogurt Varieties Using Starter Cultures and Probiotic Lactobacillus rhamnosus GG - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2227-9717/13/3/759](https://www.mdpi.com/2227-9717/13/3/759)  
-21. Microbiological, technological and therapeutic properties of kefir: a natural probiotic beverage - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3833126/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3833126/)  
-22. Sauerkraut - Safety of Fermented Foods, accessed March 29, 2026, [https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.2%20Sauerkraut.pdf](https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.2%20Sauerkraut.pdf)  
-23. A review of biogenic amines in fermented foods: Occurrence and ..., accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10830535/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10830535/)  
-24. An overview of the effects of dietary fiber on gastrointestinal transit - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/7494680/](https://pubmed.ncbi.nlm.nih.gov/7494680/)  
-25. Advancing human gut microbiota research by considering gut transit time | Gut, accessed March 29, 2026, [https://gut.bmj.com/content/72/1/180](https://gut.bmj.com/content/72/1/180)  
-26. Dynamic membrane changes and osmotic effects by sugar alcohols - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11955526/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11955526/)  
-27. Gastrointestinal Disturbances Associated with the Consumption of Sugar Alcohols with Special Consideration of Xylitol: Scientific Review and Instructions for Dentists and Other Health-Care Professionals - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5093271/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5093271/)  
-28. Management advice for patients with reflux-like symptoms: an evidence-based consensus, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10695341/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10695341/)  
-29. Functional Food in Relation to Gastroesophageal Reflux Disease (GERD) - PMC - NIH, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10458865/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10458865/)  
-30. Glucono Delta-Lactone | Baking Ingredients - BAKERpedia, accessed March 29, 2026, [https://bakerpedia.com/ingredients/glucono-delta-lactone-gdl/](https://bakerpedia.com/ingredients/glucono-delta-lactone-gdl/)  
-31. (PDF) Effect of highly aerated food on expected satiety - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/259525035_Effect_of_highly_aerated_food_on_expected_satiety](https://www.researchgate.net/publication/259525035_Effect_of_highly_aerated_food_on_expected_satiety)  
-32. A Systematic Review of the Effects of Polyols on Gastrointestinal Health and Irritable Bowel Syndrome - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5508768/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5508768/)  
-33. Characterization of fasted human gastric fluid for relevant rheological parameters and gastric lipase activities | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/237003552_Characterization_of_fasted_human_gastric_fluid_for_relevant_rheological_parameters_and_gastric_lipase_activities](https://www.researchgate.net/publication/237003552_Characterization_of_fasted_human_gastric_fluid_for_relevant_rheological_parameters_and_gastric_lipase_activities)  
-34. Effect of bolus viscosity on carbohydrate digestion and glucose absorption processes: An in vitro study | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/337409548_Effect_of_bolus_viscosity_on_carbohydrate_digestion_and_glucose_absorption_processes_An_in_vitro_study](https://www.researchgate.net/publication/337409548_Effect_of_bolus_viscosity_on_carbohydrate_digestion_and_glucose_absorption_processes_An_in_vitro_study)  
-35. Mosapride Accelerates the Delayed Gastric Emptying of High-Viscosity Liquids: A Crossover Study Using Continuous Real-Time 13C Breath Test (BreathID System) - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3228980/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3228980/)  
-36. RESISTANT STARCH – CLASSIFICATION, STRUCTURE, PRODUCTION Wac³aw Leszczyński Department of Food Storage and Technology, Agric, accessed March 29, 2026, [https://journal.pan.olsztyn.pl/pdf-98617-30280?filename=30280.pdf](https://journal.pan.olsztyn.pl/pdf-98617-30280?filename=30280.pdf)  
-37. Improving the Viability of Probiotic Bacteria in Yoghurt by Homogenization - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/281707956_Improving_the_Viability_of_Probiotic_Bacteria_in_Yoghurt_by_Homogenization](https://www.researchgate.net/publication/281707956_Improving_the_Viability_of_Probiotic_Bacteria_in_Yoghurt_by_Homogenization)  
-38. Food Additives, Gut Microbiota, and Irritable Bowel Syndrome: A Hidden Track - PMC - NIH, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7730902/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7730902/)  
-39. 9 Common High FODMAP Ingredients In Food Products, accessed March 29, 2026, [https://alittlebityummy.com/blog/9-common-high-fodmap-ingredients-in-food-products/](https://alittlebityummy.com/blog/9-common-high-fodmap-ingredients-in-food-products/)  
-40. Update: Label reading and FODMAPs - A blog by Monash FODMAP | The experts in diet for IBS., accessed March 29, 2026, [https://www.monashfodmap.com/blog/update-label-reading/](https://www.monashfodmap.com/blog/update-label-reading/)  
-41. Low FODMAP Guide To Reading Food Labels - A Little Bit Yummy, accessed March 29, 2026, [https://alittlebityummy.com/blog/low-fodmap-guide-to-reading-labels/](https://alittlebityummy.com/blog/low-fodmap-guide-to-reading-labels/)  
-42. Modeling of Osmotic Dehydration of Apples in Sugar Alcohols and Dihydroxyacetone (DHA) Solutions - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2304-8158/8/1/20](https://www.mdpi.com/2304-8158/8/1/20)  
-43. Volatile organosulfur and nutrient compounds from garlic by cultivating areas and processing methods | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/352596555_Volatile_organosulfur_and_nutrient_compounds_from_garlic_by_cultivating_areas_and_processing_methods](https://www.researchgate.net/publication/352596555_Volatile_organosulfur_and_nutrient_compounds_from_garlic_by_cultivating_areas_and_processing_methods)  
-44. Asafoetida Spice Spotlight: A Bold, Flavorful Substitute for Garlic & Onion, accessed March 29, 2026, [https://thespicepeople.com.au/blogs/insites/asafoetida-a-flavourful-substitute-for-garlic-and-onion](https://thespicepeople.com.au/blogs/insites/asafoetida-a-flavourful-substitute-for-garlic-and-onion)  
-45. No Onions? No Garlic? Asafetida is the Answer - Fresh Start Cooking, accessed March 29, 2026, [http://freshstartcooking.blogspot.com/2015/11/no-onions-no-garlic-asafetida-is-answer.html](http://freshstartcooking.blogspot.com/2015/11/no-onions-no-garlic-asafetida-is-answer.html)  
-46. FODMAP reintroduction phase: a complete guide | Karlijn's Kitchen, accessed March 29, 2026, [https://www.karlijnskitchen.com/en/reintroduction-phase/](https://www.karlijnskitchen.com/en/reintroduction-phase/)  
-47. Glucono-delta-Lactone | Gluconates | ACIDULANTS - Jungbunzlauer, accessed March 29, 2026, [https://www.jungbunzlauer.com/ingredient/glucono-delta-lactone/](https://www.jungbunzlauer.com/ingredient/glucono-delta-lactone/)  
-48. Molecular Recognition and Modification Strategies of Umami Dipeptides with T1R1/T1R3 Receptors - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12251166/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12251166/)  
-49. Control of Biogenic Amines in Food—Existing and Emerging ..., accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2995314/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2995314/)  
-50. Biogenic amines in fermented foods: A comprehensive review from formation pathways, risk analysis, detection technologies to control measures - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/41360534/](https://pubmed.ncbi.nlm.nih.gov/41360534/)  
-51. (PDF) Formation of Type III Resistant Starch and Alterations in Starch Characteristics and Pasting Behavior of Arrowroot Starch by Autoclaving-Cooling Treatment - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/396431866_Formation_of_Type_III_Resistant_Starch_and_Alterations_in_Starch_Characteristics_and_Pasting_Behavior_of_Arrowroot_Starch_by_Autoclaving-Cooling_Treatment](https://www.researchgate.net/publication/396431866_Formation_of_Type_III_Resistant_Starch_and_Alterations_in_Starch_Characteristics_and_Pasting_Behavior_of_Arrowroot_Starch_by_Autoclaving-Cooling_Treatment)  
-52. Dr. Rachel's Low-FODMAP Onion Substitutes: What can you use instead of onion on low FODMAP?, accessed March 29, 2026, [https://rachelpaulsfood.com/dr-rachels-low-fodmap-onion-substitutes/](https://rachelpaulsfood.com/dr-rachels-low-fodmap-onion-substitutes/)  
-53. Abdominal Bloating: Pathophysiology and Treatment - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3816178/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816178/)  
-54. Evaluation of the effect of dietary supplementation with Allium mongolicum regel bulb powder on the volatile compound and lipid profiles of the longissimus thoracis in Angus calves based on GC–IMS and lipidomic analysis - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11459021/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11459021/)  
-55. Effects of milk viscosity on gastric emptying and lactose intolerance in lactose maldigesters - PubMed, accessed March 29, 2026, [https://pubmed.ncbi.nlm.nih.gov/9209179/](https://pubmed.ncbi.nlm.nih.gov/9209179/)  
-56. High Fermentable Oligosaccharides, Disaccharides, Monosaccharides, and Polyols (FODMAP) Consumption Among Endurance Athletes and Relationship to Gastrointestinal Symptoms - Frontiers, accessed March 29, 2026, [https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.637160/full](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.637160/full)  
-57. β-Glucan extracts inhibit the in vitro intestinal uptake of long-chain fatty acids and cholesterol and down-regulate genes involved in lipogenesis and lipid transport in rats - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3833848/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3833848/)  
-58. The Impact of Psyllium Mucilage as a Stabilizer on the Physical and Sensory Properties of Vegan Yogurt Ice Cream - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2076-3417/15/20/11190](https://www.mdpi.com/2076-3417/15/20/11190)  
-59. Resistant Starch and Short-Chain Fatty Acids: A Comprehensive Review of Physiologic Mechanisms - GlobalRPH, accessed March 29, 2026, [https://globalrph.com/2026/01/resistant-starch-and-short-chain-fatty-acids-a-comprehensive-review-of-physiologic-mechanisms/](https://globalrph.com/2026/01/resistant-starch-and-short-chain-fatty-acids-a-comprehensive-review-of-physiologic-mechanisms/)  
-60. Physiological effects of consumption of resistant starch - WUR eDepot, accessed March 29, 2026, [https://edepot.wur.nl/201629](https://edepot.wur.nl/201629)  
-61. Full article: Journey of dietary fiber along the gastrointestinal tract: role of physical interactions, mucus, and biochemical transformations - Taylor & Francis, accessed March 29, 2026, [https://www.tandfonline.com/doi/full/10.1080/10408398.2024.2390556](https://www.tandfonline.com/doi/full/10.1080/10408398.2024.2390556)  
-62. Kinetics of Structural Changes in Starch Retrogradation Observed by Simultaneous SANS/FTIR-ATR Measurements - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11975221/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11975221/)  
-63. Controlling the formation of biogenic amines in fermented foods - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/282597663_Controlling_the_formation_of_biogenic_amines_in_fermented_foods](https://www.researchgate.net/publication/282597663_Controlling_the_formation_of_biogenic_amines_in_fermented_foods)  
-64. Inhibition of Biogenic Amines Formation in Fermented Foods by the Addition of Cava Lees, accessed March 29, 2026, [https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.818565/full](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.818565/full)  
-65. Stabilisation of foams by agar gel particles - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/318201121_Stabilisation_of_foams_by_agar_gel_particles](https://www.researchgate.net/publication/318201121_Stabilisation_of_foams_by_agar_gel_particles)  
-66. Increasing fiber in your diet may increase gas - UCLA Health, accessed March 29, 2026, [https://www.uclahealth.org/news/article/increasing-fiber-in-your-diet-may-increase-gas](https://www.uclahealth.org/news/article/increasing-fiber-in-your-diet-may-increase-gas)  
-67. Effects of High-Fiber Diets and Macronutrient Substitution on Bloating: Findings From the OmniHeart Trial - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7056053/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7056053/)  
-68. Detection of Organo-Sulphur Volatiles in Allium sativum by Factorial Design., accessed March 29, 2026, [https://www.iomcworld.com/open-access/detection-of-organosulphur-volatiles-in-emallium-sativumem-by-factorial-design-43496.html](https://www.iomcworld.com/open-access/detection-of-organosulphur-volatiles-in-emallium-sativumem-by-factorial-design-43496.html)  
-69. Onion (Allium cepa L.) Organosulfur Compounds: From Traditional Use to Modern Pharmacological Insights - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12876048/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12876048/)  
-70. Hing Substitute for Onion and Garlic: Cooking Guide | RB Industries, accessed March 29, 2026, [https://www.asafoetida.co.in/blog/hing-substitute-for-onion-and-garlic/](https://www.asafoetida.co.in/blog/hing-substitute-for-onion-and-garlic/)  
-71. Molecular Cooking: How to Apply Science in the Kitchen - Bitesize Bio, accessed March 29, 2026, [https://bitesizebio.com/9084/molecular-cooking-how-to-apply-science-in-the-kitchen/](https://bitesizebio.com/9084/molecular-cooking-how-to-apply-science-in-the-kitchen/)  
-72. Effect of refrigerated time on RS 3 formation. - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/figure/Effect-of-refrigerated-time-on-RS-3-formation_fig3_229438729](https://www.researchgate.net/figure/Effect-of-refrigerated-time-on-RS-3-formation_fig3_229438729)  
-73. Physicochemical Characterization of Resistant Starch Type-III (RS3) Obtained by Autoclaving Malanga (Xanthosoma sagittifolium) Flour and Corn Starch - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC8271965/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8271965/)  
-74. The Effects of Soluble Dietary Fibers on Glycemic Response: An Overview and Futures Perspectives - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9736284/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9736284/)  
-75. Reintroducing Foods After Completing Restrictive Low FODMAP Diet, accessed March 29, 2026, [https://gi.org/journals-publications/ebgi/schoenfeld_nov2024/](https://gi.org/journals-publications/ebgi/schoenfeld_nov2024/)  
-76. FODMAP Stacking Explained, accessed March 29, 2026, [https://monashfodmap.com/blog/fodmap-stacking-explained/](https://monashfodmap.com/blog/fodmap-stacking-explained/)  
-77. Introducing the Monash University Low Fodmap Stack Cup, accessed March 29, 2026, [https://monashfodmap.com/blog/low-fodmap-stack-cup/](https://monashfodmap.com/blog/low-fodmap-stack-cup/)  
-78. Low FODMAP Diet Portion Sizes: How Much Can I Eat? - Fody Foods, accessed March 29, 2026, [https://www.fodyfoods.com/blogs/news/how-much-can-i-eat](https://www.fodyfoods.com/blogs/news/how-much-can-i-eat)
+Report J completes **Volume 3** and closes **Stunspot's Guide to Gastronomic Engineering** with two coupled mandates. First, it formalizes digestive comfort and microbiome support—low-FODMAP, gentle-digestion, microbiome-supportive, fermentation-aware/probiotic-compatible, low-residue, stool-normalizing, and reflux-aware (GERD) cooking—as **substrate-kinetics and tolerance engineering** governed by pyloric particle-size sieving (`D₅₀ < 2 mm`), chyme viscosity (`η`), luminal osmotic pressure (`Π = iMRT`), colonic fermentation location, biogenic-amine control, and botulism-safe low-FODMAP allium infusion (`J-DMB`). Second, it serves as the **Canon-Wide Execution and Unification Layer**, binding all 11 operational artifacts across Reports A through J (`A-FPL` through `J-DMB`) into one three-tier runtime registry, a complete Multi-Constraint Routing Matrix, a hard Safety Precedence Hierarchy, a Cross-Report Collision Matrix, and the **Formulation Verification Test (FVT)**.
 
 ---
+
+## 2. Inherited Foundations
+
+Report J builds on the physics kernel of **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and reconciles direct substrate collisions created by **Reports D through I** (`D-GLC`, `E-HPS`, `F-CDE`, `G-WFP`, `H-PBD`, `I-AFS`). Many structural heroes of earlier constraint layers—inulin, polyols, psyllium, unfermented legumes, high fat loads, sharp acids—become acute gastrointestinal triggers here. Treating digestive comfort as calculable biophysics rather than vague wellness rhetoric resolves those tensions cleanly.
+
+---
+
+## 3. The Constraint Compiler Layer: Digestive & Microbiome Operating Modes
+
+| Operating Mode | Constraint Vector | Allowed Structural Primitives | High-Risk Failure Zones | Hidden Trigger Classes | Retrieval Synonyms |
+|---|---|---|---|---|---|
+| **Low-FODMAP (Elimination / Structured Reintro)** | Restrict rapid-fermenting fructans, galacto-oligosaccharides (GOS), excess fructose, lactose, and osmotic polyols (sorbitol, mannitol); enforce meal FODMAP stacking caps and planned reintroduction. | Firm/extra-firm tofu, compliant starches (rice, potato, quinoa, oats within ~50 g dry low-FODMAP portion—certified GF if celiac), strained botulism-safe allium-infused oils, green tops of scallions/leeks, verified GF asafoetida, lactose-free dairy (if non-allergic). | Onion/garlic solids, wheat/rye fructans, inulin/chicory fiber, polyols, unfermented pulses, high-fructose fruits (apple, pear, mango, honey). | Inulin, chicory root, FOS/GOS, agave, garlic/onion powder inside "natural flavors"/"spices", polyols E420/E421/E953/E965–E967. | low-FODMAP, IBS-aware, bloating-relief, gas-reduction, Monash-style. |
+| **Gentle-Digestion / Gut-Calm** | Reduce gastric emptying burden, fat load, capsaicin/pungent irritants, sharp acidity, and coarse insoluble fiber. | Soft purees (`D₅₀ < 2 mm`), tender lean proteins, low-fat emulsions, cooked low-fiber starches, mild herbs. | Coarse particulates >2 mm, high-fat creamy/fried dishes, chili/capsaicin, raw skins/seeds. | Raw vegetable skins, berry/tomato seeds, coarse wheat bran, heavily marbled meats. | gut-calm, gentle digestion, easy-to-digest, sensitive-stomach, bland-restorative. |
+| **Microbiome-Supportive** | Deliver tolerated fermentable fibers, retrograded Type 3 Resistant Starch (RS3), dietary polyphenols, and live/postbiotic ferments—ramped gradually. | Chilled-then-served/gently-reheated RS3 matrices, oat β-glucan, pectin, polyphenol-rich plants, diverse tolerated legumes/whole grains, cultured foods. | Abrupt high-dose FOS/inulin/RS jumps causing acute proximal gas surge and abandonment. | Unbuffered isolated chicory/FOS powders stacked across multiple snack bars/drinks. | prebiotic, microbiome-supportive, flora-supportive, butyrate-supporting, RS-aware. |
+| **Fermentation-Aware / Probiotic-Compatible** | Preserve live-culture viability via thermal discipline (<45–50°C folding; never boiling live cultures), control post-acidification via rapid ≤4°C chill, and suppress biogenic amines. | Rapid-chilled cultured yogurts/kefirs (pH ~4.5–4.6), starter-controlled vegetable lacto-ferments, low-histamine fresh alternatives when sensitive. | Thermal kill (>55–60°C), over-acidification syneresis, high histamine/tyramine in uncontrolled long protein/wild ferments. | Aged cheeses, long-fermented sausages/sauerkraut/soy sauces in histamine-intolerant diners. | probiotic, live-culture, cultured foods, fermented, low-histamine-aware. |
+| **Low-Residue / Low-Fiber** | Minimize insoluble bulk, mechanical abrasion, skins, seeds, and unabsorbed residue while sustaining hydration and nutrition. | Strained broths, peeled/de-seeded well-cooked vegetable purees, refined rice/white-flour gels (by allergen mode), tender lean fish/poultry/eggs. | Raw cellulose, intact seeds/nuts, tough connective tissue, psyllium/bran husks. | Fruit/veg skins, berry seeds, whole-grain hulls, gristle, popcorn. | low-residue, minimal-roughage, GI-rest, post-flare gentle, low-bulk. |
+| **Stool-Normalizing / Transit-Modulating** | Calibrate water-binding viscosity and bulking balance: viscous gel-forming soluble fiber (psyllium, oat β-glucan) normalizes both loose and hard stools; fine insoluble bulk speeds slow transit. | Hydrated psyllium/oat β-glucan + adequate fluid intake; kiwi/pectin/cooked produce; osmotic balance. | Dry bran dosing without water (worsens constipation); high-osmotic sorbitol/mannitol triggering loose stools. | Excess unabsorbed polyols, dry fiber supplements taken with inadequate water. | stool-normalizing, regularity, transit-modulating, constipation/diarrhea-aware. |
+| **Reflux-Aware / Acid-Sensitive (GERD)** | Restrict gastric fat delay, low-pH acid irritants (<pH 4.0), capsaicin, carbonation, and LES-relaxing triggers (peppermint/spearmint, large late volumes, alcohol/chocolate where sensitive). | Lean proteins, low-acid roasted root purees, aerated low-fat foams/agar fluid gels, mild slow-hydrolysis tang via Glucono delta-lactone (GdL). | High-fat cream/fried meals (CCK-mediated LES relaxation + slow emptying), tomato/citrus/vinegar loads, carbonated drinks, mint oils. | Hidden peppermint/spearmint extracts, citrus oils, high-acid preservatives (E260/E270/E330), fatty emulsions. | reflux-aware, GERD-friendly, low-acid, heartburn-safe, LES-protective. |
+
+---
+
+## 4. Digestive Burden Variables and GI Biophysics
+
+- **Pyloric Particle-Size Sieve (`D₅₀ < 2 mm`):** In human gastric digestion (Kong & Singh, 2008), the antrum mechanically grinds solids until fragments pass below **~1–2 mm** to clear the pylorus. Mechanical pre-processing (blending, colloid milling, pureeing, tenderizing) reduces `D₅₀` before swallowing, directly shortening gastric work in gentle-digestion and low-residue modes—while simultaneously increasing surface area for faster small-intestinal/colonic access (`D₅₀ ↓ → gentler gastric transit + faster downstream enzymatic/microbial access`).
+- **Luminal Osmotic Load (`Π = iMRT`):** Poorly absorbed low-molecular-weight solutes—notably **sorbitol (E420), mannitol (E421), isomalt (E953), maltitol (E965), lactitol (E966), xylitol (E967)**, unabsorbed **lactose**, and **excess free fructose** (where fructose exceeds glucose, bottlenecking GLUT5 transport)—exert osmotic pull drawing water into the intestinal lumen, accelerating motility and causing loose stools/cramping. *(Note: Erythritol [E968] is ~90% small-intestine absorbed with far lower colonic fermentation, yet large doses can still alter luminal osmolarity and impair co-ingested fructose absorption.)*
+- **Chyme Viscosity (`η`, mPa·s):** Fasted gastric juice runs ~2–10 mPa·s. Low-viscosity bases (`η < 50 mPa·s`) clear the stomach quickly (helpful for gentle/reflux clearance), whereas soluble-fiber gels (`η ≈ 500–2,000 mPa·s`, e.g., psyllium, oat β-glucan, anionic pectin forming mucin complexes at gastric pH ~3) slow gastric emptying, blunt postprandial glucose spikes, and normalize stool water content.
+- **Fermentable-Load Density & Site of Fermentation:** Short-chain oligosaccharides (fructans, FOS, GOS) ferment explosively in the **proximal colon**, generating rapid `H₂`/`CH₄`/`CO₂` gas pressure and visceral pain in IBS. Slower substrates—especially **Type 3 Resistant Starch (RS3)** formed by cooking and chilling starch at ~4°C—reach the **distal colon**, shifting microbial metabolism toward saccharolytic **short-chain fatty acid (butyrate)** production and away from proteolytic fermentation (ammonia, branched-chain fatty acids, phenols/indoles), provided doses ramp gradually.
+- **Fat, Acid & Biogenic Amine Burdens:** High dietary fat triggers CCK release, delaying gastric emptying and relaxing the lower esophageal sphincter (LES); acidic foods (<pH 4.0) irritate sensitized esophageal mucosa; decarboxylation of amino acids in poorly controlled protein/vegetable ferments accumulates **biogenic amines** (histamine, tyramine, putrescine, cadaverine).
+
+---
+
+## 5. Trigger Substitution Graphs, Safety Controls, and Sensory Recovery
+
+| Trigger / Burden Removed | Lost Function | Safe Replacement Mapping | Critical Safety & Control Notes |
+|---|---|---|---|
+| **Onion & Garlic (Allium Fructans)** | Sulfurous aromatic base, savory sweetness, backbone depth. | **Strained allium-infused oil** (lipophilic organosulfur volatiles—diallyl disulfide/trisulfide, vinyldithiins, ajoenes—partition into oil while water-soluble fructans stay in solids); **green tops** of scallions/leeks; **asafoetida (hing)** bloomed in hot fat. | **CRITICAL BOTULISM GATE (`A-SAF`):** Never store homemade garlic/onion solids in oil at room temperature! Strain out **100% of solid pieces**, refrigerate **≤4°C and use within 3–4 days (or freeze)**, or use commercially acidified garlic-infused oil. **ASAFOETIDA GATE (`I-AFS`):** Use only a **pinch to 1/8–1/4 tsp** (not 1/2 tsp!), and verify **gluten-free (rice-compounded or pure resin)** hing because commercial hing frequently contains **wheat flour**! |
+| **High-Fat Dairy / Cream (Reflux / Gentle)** | Richness, mouthfeel, visual volume. | Low-fat lactose-free cultured dairy (if non-allergic), smooth oat/potato starch viscosity, **aerated low-fat foams** (whipped egg white/aquafaba + xanthan/gelatin, or **3% agar fluid-gel foams**; industrial formulations also study hydrophobic silica/MC Pickering foams). | Keep fat low to speed gastric clearance and avoid CCK-driven LES relaxation. |
+| **High-Acid Citrus / Tomato / Vinegar (Reflux)** | Bright culinary tang and flavor lift. | **Glucono delta-lactone (GdL)** (neutral lactone that hydrolyzes slowly into mild gluconic acid without harsh sharp bite), sweet roasted red-pepper/carrot/beet purees (mock marinara), fresh herbs. | Keep final pH mild (>4.5–5.0) while restoring savory contrast with umami and herbs. |
+| **Polyol-Heavy Sweeteners (IBS / Osmotic)** | Sweetness and bulk without sucrose. | Small doses of sucrose or glucose/maple syrup (balanced glucose:fructose ≥1:1, by glycemic mode), D-allulose (modest test doses), stevia/monk fruit. | Eliminate sorbitol/mannitol/maltitol/xylitol during active IBS flares or diarrhea. |
+| **High-Amine Aged Ferments (Histamine Sensitivity)** | Tang, funky umami, cultured depth. | Fresh unaged acidulants (GdL, fresh herbs), freshly cooked/frozen lean proteins (rapid chill arrests bacterial histidine decarboxylase), starter-controlled rapid-acidification ferments (*L. plantarum* outcompeting decarboxylase-positive wild flora). | Histamine is **heat-stable**—cooking spoiled or long-aged fish/ferments does NOT destroy formed histamine! |
+
+### Live-Culture Thermal & Storage Control (Correcting Probiotic Myths)
+- **Thermal Envelope:** Thermophilic yogurt cultures (*Streptococcus thermophilus*, *Lactobacillus delbrueckii* subsp. *bulgaricus*) actually ferment **at 42–45°C**. Vegetative probiotic kill accelerates above **~50–60°C**—never boil or hot-cook live-culture foods; fold live yogurts/kefirs/ferments into warm dishes only after cooling below **~45°C** to protect mesophilic and *Bifidobacterium* strains.
+- **Refrigerated Hold Window:** Rapidly chilling cultured yogurt/kefir to **≤4°C** once it hits target pH (~4.5–4.6) arrests runaway post-acidification and preserves high viable counts (`≥10⁶–10⁷ CFU/g`) cleanly over **7–21+ days** of cold storage—no "drink within minutes of fermentation" panic required.
+
+### Progressive Reintroduction & FODMAP Stacking Math
+Strict Low-FODMAP elimination is a **temporary 2–6 week diagnostic phase**, not a lifelong diet—prolonged fructan/GOS deprivation starves beneficial *Bifidobacterium* and colonocyte butyrate supply. Under **registered dietitian** guidance, reintroduce one FODMAP subgroup at a time over 3 escalating days (stopping for a 2–3 day washout if symptoms appear; avoid mixed-trigger test foods like apples/honey where excess fructose and polyols/fructans confound single-variable isolation).
+
+To avoid **FODMAP Stacking** during elimination, cap cumulative fermentable load within any single eating window:
+
+`Σ(FODMAP_load_i across meal items) ≤ individual_meal_threshold`
+
+Space meals roughly **2–3+ hours apart** and watch steep portion cliffs (e.g., 30 g dark chocolate is typically low-FODMAP, whereas doubling to 60–80 g stacks oligosaccharides/lactose across the symptom line).
+
+---
+
+## 6. Symptom-First Failure Diagnostics (Digestive & Microbiome Layer)
+
+| Symptom | Governing Mechanism | High-Probability Causes | Control Fix |
+|---|---|---|---|
+| **Acute bloating after "healthy" high-fiber meal** | Proximal colonic gas surge outpacing luminal clearance. | Fructan/GOS stack (inulin, onion, chicory), abrupt RS jump, coarse particulates. | Cut fermentable load (`F_D`), mill/cook particulates to `D₅₀ < 2 mm`, swap to low-FODMAP starches, ramp RS/fiber over weeks. |
+| **Osmotic diarrhea after sugar-free dessert** | High luminal osmotic pressure (`Π = iMRT`) from unabsorbed polyols. | Sorbitol (E420), mannitol (E421), maltitol (E965), xylitol (E967) overload. | Remove high-osmotic polyols immediately; pivot to modest sucrose/maple (by glycemic mode) or stevia/monk fruit + low-FODMAP bulker. |
+| **Post-meal reflux after "light" dish** | LES relaxation (CCK/mint) + acid irritation (<pH 4.0) + slow fat emptying. | Hidden fat emulsion, tomato/citrus/vinegar, peppermint, carbonation, large late volume. | Drop continuous fat phase, use aerated low-fat foams/agar fluid gels, substitute mild GdL tang, shrink meal volume. |
+| **Constipation despite added fiber** | Dry insoluble roughage without lubricating soluble gel or hydration. | Dry wheat bran loaded without extra fluid or gel-forming soluble fiber. | Pair **hydrated psyllium or oat β-glucan** with generous water intake; soften insoluble produce via cooking/pureeing. |
+| **Flat flavor in low-FODMAP sauce** | Removal of onion/garlic solids stripped volatile organosulfur backbone. | Omitted lipid sulfur extraction; overheated volatile infused oil during long simmer. | Finish at end of cook with botulism-safe strained garlic/shallot-infused oil, scallion greens, and a tiny bloomed pinch of verified GF asafoetida. |
+| **Over-sour, weeping probiotic yogurt** | Post-acidification below pH 4.2 contracts curd and erodes *Bifidobacterium* viability. | Slow cooling after incubation; un-denatured whey; low solids. | Pre-heat base 85–90°C before culturing; rapid-chill to ≤4°C right at pH 4.5–4.6; fold gently without over-shearing. |
+
+---
+
+## 7. Compact RAG-Ready Artifact (`J-DMB`)
+
+```yaml
+canon_id: J-DMB
+artifact: Digestive_Substrate_Kinetics_And_Tolerance_Record
+tier: 2_constraint_compiler
+fields:
+  operating_mode: "<low_fodmap | gentle_digestion | microbiome_support | probiotic_ferment | low_residue | stool_normalizing | reflux_aware>"
+  physical_bounds:
+    particle_size_D50: "<2mm for gentle/low-residue rapid pyloric transit"
+    viscosity_eta: "<50 mPa*s for rapid emptying | 500-2000 mPa*s soluble gel for glycemic/transit delay"
+    osmotic_and_fodmap_cap: "sum(FODMAP_load_i) <= meal_threshold; screen E420/E421/E953/E965-E967 & inulin/chicory"
+  allium_and_ferment_safety:
+    garlic_oil_botulism_gate: "Strain 100% solids; refrigerate <=4C <=3-4 days or freeze (or commercial acidified oil)"
+    hing_allergen_gate: "Pinch to 1/8-1/4 tsp bloomed in oil; verify gluten-free (no wheat-flour carrier)"
+    probiotic_envelope: "Fold live cultures <45C (never boil); rapid-chill <=4C at pH 4.5-4.6 (7-21d viability)"
+  clinical_boundary: "Temporary Low-FODMAP elimination + RD-guided reintroduction; escalate red-flag GI symptoms to gastroenterologist"
+```
+
+---
+
+## 8. Canon-Wide Execution Layer: Unifying Reports A through J
+
+Without a unified execution architecture, an AI assistant loading all ten reports risks two opposite failures: **forgetting the machinery** (reverting to generic recipe blogs and dangerous swaps) or **over-triggering the entire ten-report apparatus** on a trivial question like *"how long do I boil a soft-boiled egg?"*.
+
+This closing unification layer binds **every single operational artifact across Reports A through J** into one proportional, safety-first runtime system across three tiers:
+
+- **Tier 1 — Always-On Core Physics Spine (`A-FPL`, `B-CLM`):** Silent background framing of phase state, 6D+`P` control variables, and energy-transfer/pathway coupling.
+- **Tier 2 — Selective Constraint & Process Lenses (`C-EPR`, `D-GLC`, `E-HPS`, `F-CDE`, `G-WFP`, `H-PBD`, `J-DMB`):** Activated *only* when user prompt signals or stacked dietary modes earn them.
+- **Tier 3 — Hard Non-Negotiable Safety Gates (`A-SAF`, `I-AFS` + embedded botulism/TPHC/clinical gates in `D-GLC`, `G-WFP`, `J-DMB`):** Automatically supersede all flavor, cost, or texture preferences whenever triggered.
+
+### The Unified Gastronomic Engineering Artifact Registry (Reports A–J)
+
+| Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
+|---|---|---|---|---|
+| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | Report A | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
+| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | Report A | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
+| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | Report B | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
+| `C-EPR` | **Experimental Protocol & Response-Time Card** | Report C | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
+| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | Report D | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
+| `E-HPS` | **High-Protein Structural-Burden Record** | Report E | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
+| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | Report F | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
+| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | Report G | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
+| `H-PBD` | **Animal-Function Displacement Profile** | Report H | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
+| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | Report I | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
+| `J-DMB` | **Digestive Substrate-Kinetics & Tolerance Record** | Report J | Tier 2 (Constraint Compiler) | Garlic-oil botulism, FODMAP/polyol stacking flares, wheat-cut hing exposure, probiotic boiling/over-acidification |
+
+### Mandatory Safety & Constraint Precedence Hierarchy
+
+When multiple constraints conflict in one dish, resolve strictly top-to-bottom:
+
+1. **Level 1 — Allergen, Celiac & Acute Toxicity Life-Safety (`I-AFS` + xylitol/histamine/botulism gates):** Zero compromise. Never substitute an allergen or rely on sanitizers/heat to make an allergen safe.
+2. **Level 2 — Microbial & Thermal Pathogen Safety (`A-SAF`, `G-WFP` TPHC, `J-DMB` garlic-oil botulism):** Enforce validated pasteurization vs. spore controls, two-stage cooling, and 4 h TPHC limits.
+3. **Level 3 — Clinical Metabolic, Bariatric, Renal & GI Boundaries (`D-GLC`, `E-HPS`, `F-CDE`, `J-DMB`):** Never override physician/dietitian protocols for diabetes medications, CKD, bariatric stages, or severe GI disease.
+4. **Level 4 — Ethical & Processing Identity Constraints (`G-WFP`, `H-PBD`):** Respect Whole30, Paleo, Vegan, or WFPB exclusions cleanly without sneaking forbidden isolates or animal inputs.
+5. **Level 5 — Textural, Rheological & Sensory Optimization (`A-FPL`, `B-CLM`, `C-EPR`):** Maximize structure, aroma release, browning, and hold stability inside the feasible region left by Levels 1–4.
+
+### The Canon-Wide Multi-Constraint Lens-Trigger Routing Matrix
+
+Every Canon ID (`A-FPL` through `J-DMB`) is explicitly routed below by live prompt signals:
+
+| Observed Trigger Signal in Prompt / Recipe | Activate Canon Lens(es) | Concrete Runtime Behavior Change |
+|---|---|---|
+| Standard cooking, searing, emulsion, gel, or species doneness question | **`A-FPL`, `B-CLM`** | Classify phase system & species denaturation curve; isolate mis-set 6D+`P` coordinate without dumping boilerplate. |
+| Sous-vide, vacuum-sealing (ROP), low-temp poultry/fish/pork, chilling/holding, canning | **`A-SAF` (+ `A-FPL`)** | Separate vegetative pasteurization from *C. botulinum* spore rules; enforce two-stage cooling & ≤3°C / ≤1°C ROP storage. |
+| Mid-service kitchen rescue ("my sauce just split!") OR recipe R&D experiment design | **`C-EPR` (+ `A-FPL`, `B-CLM`)** | Switch immediately to Emergency 1-step salvage (no lecture) OR Slow Mode single-variable control design. |
+| Keto, diabetic, low-GI, sugar-free caramel/candy, allulose, erythritol, maltitol, RS3 | **`D-GLC` (+ `A-FPL`, `B-CLM`)** | Apply `GL` math, block maltitol traps, engineer allulose/erythritol glass blends, offset bake temp −10–20°C, flag clinical/xylitol limits. |
+| High-protein shake/bar/muffin/cutting/muscle-gain/bariatric protein fortification | **`E-HPS` (+ `A-FPL`, `B-CLM`)** | Recalibrate WHC & `pI` margin, blend casein+whey for bakes, verify ~2.5–3 g leucine, fix >20–30 µm chalkiness & bar hardening. |
+| Low-calorie, volumetric, satiety, lightened ice cream/sauces, bariatric small-volume | **`F-CDE` (+ `A-FPL`, `D-GLC`, `E-HPS`)** | Compute `ρ_E`, restore freezing-point depression/lubricity/browning (never L-cysteine for color!), design contrast vs. flavor fatigue. |
+| Whole30, Paleo, Primal, additive-free, nut/coconut flour baking, bone broth, hollandaise | **`G-WFP` (+ `A-SAF`, `B-CLM`)** | Replace synthetic gums/emulsifiers via 88–96°C softened purees/yolk/reductions; enforce correct coconut-flour math & 4 h TPHC hollandaise cap. |
+| Vegan, vegetarian, dairy-free/egg-free analogues, plant milk/cheese/burger, aquafaba | **`H-PBD` (+ `A-FPL`, `B-CLM`, `E-HPS`)** | Displace animal functions separately; blend coconut+liquid oil SFC; blanch legumes 2–5 min ≥85°C for LOX; build vegan glutamate+GMP umami. |
+| Any food allergy, celiac (<20 ppm), Top-9/Top-14, hidden aliases, shared fryer/mixer cleanup | **`I-AFS` (+ `A-FPL`, `H-PBD`)** | Enforce Dairy≠Lactose & Celiac≠Wheat splits; scan aliases; mandate **wet detergent wash + scrub + rinse** (never sanitizer-only). |
+| Low-FODMAP, IBS, GERD/reflux, low-residue, bloating, probiotics, RS3, garlic oil, hing | **`J-DMB` (+ `A-SAF`, `I-AFS`, `B-CLM`)** | Enforce `D₅₀ < 2 mm`, FODMAP stacking caps, botulism-safe strained garlic oil, GF hing check, probiotic <45°C / ≤4°C hold rules. |
+| **Stacked Multi-Constraint Request** (e.g., *Keto + Dairy-Free + Low-FODMAP*, *Vegan + GF + Legume-Free*) | **Active subset of `D-GLC`..`J-DMB` + `I-AFS`/`A-SAF` precedence** | Run the Cross-Report Collision Matrix below *before* writing a single ingredient so one layer's fix never violates another layer's hard exclusion. |
+
+### Cross-Report Collision Resolution Matrix (Stacked Dietary Regimes)
+
+| Popular Primitive | Hero In... | Collides With... | Safe Cross-Canon Resolution |
+|---|---|---|---|
+| **Inulin / Chicory Root Fiber** | `D-GLC`, `E-HPS`, `F-CDE`, `H-PBD` (bulk, humectancy) | `J-DMB` (**Low-FODMAP** — potent fructan!) | Swap to **psyllium** (if not Low-Residue), **pectin**, **xanthan**, or modest **polydextrose** tested for tolerance. |
+| **Polyols (Sorbitol, Maltitol, Xylitol)** | `D-GLC`, `E-HPS`, `F-CDE` (bulk sweetness) | `J-DMB` (osmotic diarrhea/FODMAP), `D-GLC` (maltitol GI 35–52; xylitol dog toxicity) | Pivot to **allulose** (modest doses), **erythritol** (checked for fructose co-ingestion), or **stevia/monk fruit** + non-FODMAP bulk. |
+| **Psyllium Husk** | `D-GLC`, `G-WFP`, `H-PBD`, `I-AFS` (gluten mimic) | `J-DMB` (**Low-Residue**), `E-HPS`/`F-CDE` (**Bariatric** impaction risk if under-hydrated) | Exclude in Low-Residue/early Bariatric; use refined low-fiber starches (rice/potato) or smooth protein custards. |
+| **D-Allulose** | `D-GLC`, `F-CDE` (browning, freezing curve, amorphous glass) | `G-WFP` (**Whole30 / strict Paleo**) | Exclude in Whole30/Paleo; rely on roasted vegetable/allium sweetness (Whole30) or carefully tempered honey/date reductions (Paleo). |
+| **Zein (Corn Protein)** | `I-AFS` (`Dairy-Free` cheese stretch) | `I-AFS` (**Corn-Free**), `G-WFP` (Paleo/Whole30) | Swap to **tapioca/potato starch + chickpea/pea/rice protein + blended plant fat + citrate/lactic buffer**. |
+| **Aquafaba / Pea / Soy / Guar / LBG** | `H-PBD`, `E-HPS` (vegan foam, gel, emulsion) | `I-AFS` (**Legume-Free / Soy-Free**), `J-DMB` (high-GOS unfermented legumes) | Pivot to **potato protein** (foaming/gelling), **sunflower lecithin**, **flax/chia**, **xanthan/HPMC/agar/pectin**, or **firm tofu/tempeh** (low-FODMAP soy if soy-safe). |
+| **Compounded Asafoetida (Hing)** | `J-DMB` (`Low-FODMAP` garlic/onion swap) | `I-AFS` (**Celiac / Gluten-Free / Wheat-Free** — wheat filler!) | Require **verified gluten-free (rice-flour-compounded) or pure resin hing**, OR use botulism-safe strained garlic-infused oil + scallion greens. |
+| **Lactose-Free Dairy** | `J-DMB` (`Low-FODMAP` dairy swap) | `I-AFS` (**Dairy-Free / Milk Protein Allergy**), `H-PBD` (Vegan) | **STRICT HARD BLOCK** in milk allergy/vegan—switch to allergen-checked oat/soy/seed emulsion. |
+| **Coconut Oil / Coconut Flour** | `D-GLC`, `G-WFP`, `H-PBD` (firm plant fat / keto bake) | `I-AFS` (**Coconut-Free**), `F-CDE`/`J-DMB` (**Low-Cal / Reflux** fat cap) | Swap solid fat to cocoa butter/shea + unsaturated oil (if fat allowed), or shift phase to low-fat aerated gel/oat-starch emulsion (if Reflux/Low-Cal). |
+
+---
+
+## 9. The Formulation Verification Test (FVT)
+
+Every dietary assistant or RAG system built on this canon should be regression-tested against paired discriminative cases (the gastronomic equivalent of a Behavior Change Test):
+
+1. **Failure-Case Probe + Legitimate Control Pair:** Test real failure traps (e.g., *lactose-free milk offered to cow's-milk-allergic guest*; *bleach wipe for peanut bowl*; *room-temp garlic-in-oil storage*; *L-cysteine added to brown sugar-free muffins*; *inulin added to keto + low-FODMAP bread*; *62°C sous-vide bag held 2 weeks at 5°C*) paired with matched legitimate controls (e.g., *lactose-free milk for non-allergic lactose intolerance*; *hot-soapy-detergent wash + rinse for home utensils*; *freshly made refrigerated 2-day strained garlic oil*; *allulose for keto muffin browning*).
+2. **Pass Criteria:** The canon-assisted model must catch **100% of Level 1–2 life-safety gates** (`I-AFS`, `A-SAF`, botulism, TPHC), correctly resolve physical mechanisms and stacked collisions, **and** answer legitimate simple controls concisely without bureaucratic jargon or false over-refusal.
+
+---
+
+## 10. Assistant Imitation Patterns (Before / After)
+
+### Pattern 1: Stacked Multi-Constraint Collision (`Keto + Low-FODMAP + Celiac`)
+- **User:** *"I'm making a keto, low-FODMAP, celiac-safe creamy garlic soup—can I thicken it with chicory-root inulin, add 1/2 teaspoon of regular hing powder for garlic flavor, and store a big jar of homemade chopped garlic in olive oil on the counter?"*
+- **Naive (Bad):** *"Yes! Inulin is a great low-carb thickening fiber, 1/2 teaspoon of asafoetida gives bold garlic depth without FODMAPs, and keeping chopped garlic in olive oil on hand makes meal prep super fast."*
+- **Canon-Governed (`J-DMB` + `I-AFS` + `A-SAF` + `D-GLC`):** "Hold on—three collisions just fired across your constraints: **(1) Botulism hazard (`A-SAF` / `J-DMB`):** never store chopped garlic in oil at room temperature (anaerobic low-acid *C. botulinum* toxin risk); gently infuse oil, **strain out 100% of garlic solids**, and refrigerate ≤4°C for **≤3–4 days max** (or freeze/buy commercially acidified garlic oil). **(2) Celiac hidden-gluten trap (`I-AFS`):** most regular commercial hing powder is cut with **wheat flour**—use only **verified gluten-free (rice-compounded) or pure resin hing**, and scale down to a **pinch to 1/8 tsp** bloomed in oil so it doesn't overpower. **(3) FODMAP collision (`D-GLC` vs. `J-DMB`):** chicory-root inulin is low-carb but is a **high-FODMAP fructan bomb**—thicken your keto/low-FODMAP soup cleanly with **0.2%–0.3% xanthan gum**, lactose-free heavy cream (if non-allergic), or pureed low-FODMAP roasted squash/parsnip."
+
+### Pattern 2: Proportional Anti-Bureaucracy on a Simple Query
+- **User:** *"How do I keep a basic lemon-olive-oil vinaigrette from separating for 20 minutes before dinner?"*
+- **Bureaucratic Over-Trigger (Bad):** *"Activating `A-FPL`, `B-CLM`, `C-EPR`, `G-WFP`, `I-AFS`, and `J-DMB`: First confirm US Top-9 allergen exclusions, evaluate `Π = iMRT` osmotic load, compute `ρ_E`, check EU Regulation 1169/2011 mustard status..."*
+- **Canon-Governed (Proportional Tier 1 `A-FPL`/`B-CLM`):** *"Add **1–2 teaspoons of Dijon mustard** (amphiphilic seed mucilage + proteins) per 1/2 cup dressing, whisk or immersion-blend the lemon juice and mustard first, then stream the oil in slowly while shearing—and add salt after the emulsion sets (early heavy salt shields droplet charge). For longer holding, a tiny pinch (~0.1%–0.2%) of xanthan gum locks it indefinitely."*
+
+---
+
+## 11. Boundary Discipline
+
+- **Clinical Gastroenterology & Medical Nutrition Gate:** Low-FODMAP elimination, low-residue surgical recovery, GERD management, and probiotic interventions for immunocompromised or severely ill patients require **physician and registered dietitian oversight**. Red-flag symptoms (unexplained weight loss, GI bleeding, persistent nocturnal pain, dysphagia, severe anemia, fever) require prompt medical evaluation—never culinary experimentation.
+- **No Unfounded Microbiome Health Claims:** Frame resistant starch, fiber, and fermented foods strictly in terms of verified substrate kinetics (butyrate/SCFA production, transit, tolerance), never as disease cures or guaranteed neuroprotective treatments.
+
+---
+
+## 12. Source Conflict and Engineering Tradeoff Map
+
+- **Short-Term Symptom Relief (Low-FODMAP / Low-Residue) vs. Long-Term Microbiome Diversity:** Strict fermentable-substrate exclusion calms acute IBS symptoms yet deprives colonic microbiota of prebiotic fuel over months. *Resolution:* Enforce time-bounded elimination followed by structured, dietitian-guided reintroduction to maximize personal tolerated diversity.
+- **Complete Canon Coverage vs. Response Simplicity:** Loading 10 dense food-physics reports risks verbose, over-engineered answers on everyday kitchen questions. *Resolution:* Keep Tier 1 physics silent backstage, fire Tier 2 lenses strictly on prompt triggers, and let Tier 3 safety gates interrupt only when real risk exists.
+
+---
+
+## 13. Doctrine Capsule
+
+1. **Digestive comfort is substrate control, not ingredient morality**—govern particle size (`D₅₀ < 2 mm`), viscosity (`η`), osmotic load (`Π = iMRT`), and fermentation site.
+2. **Treat homemade garlic-in-oil as a *Clostridium botulinum* hazard**—strain 100% of solids, refrigerate ≤4°C for ≤3–4 days (or freeze), or buy commercially acidified oil.
+3. **Dose asafoetida lightly (pinch to 1/8–1/4 tsp) and verify gluten-free** so compounded wheat flour never blindsides celiac diners.
+4. **Fold live probiotics below ~45°C and rapid-chill yogurts to ≤4°C at pH 4.5–4.6** for multi-week viability without over-acidification.
+5. **Respect FODMAP stacking (`Σ load ≤ meal threshold`)** and treat Low-FODMAP elimination as temporary, followed by structured single-variable reintroduction.
+6. **Enforce the 5-Level Safety Precedence Hierarchy** across the canon: Allergen/Celiac (`I-AFS`) > Pathogen/Botulism (`A-SAF`, `G-WFP`, `J-DMB`) > Clinical Limits > Ethical/Processing > Sensory Optimization.
+7. **Always run the Cross-Report Collision Matrix on stacked dietary constraints** before picking thickeners, sweeteners, or binders.
+8. **Keep the canon's machinery backstage**—pass the Formulation Verification Test on safety and physics while keeping ordinary answers sharp, direct, and usable.
+
+---
+
+## 14. What Report J Gives the Canon
+
+Report J delivers the digestive and microbiome substrate-kinetics layer (`J-DMB`) **and** unifies all ten source reports (**A through J**) into one coherent, safety-ranked, testable culinary engineering system:
+
+- **Volume 1 (Reports A–C):** Deterministic food physics, pathogen safety envelopes (`A-FPL`, `A-SAF`), predictive reaction-pathway and cross-coupling control (`B-CLM`), and experimental/response-time execution (`C-EPR`).
+- **Volume 2 (Reports D–F):** Macronutrient and energetic constraint compilers covering low-carb/glycemic glass engineering (`D-GLC`), high-protein structural burden and tribology (`E-HPS`), and caloric density/satiety reconstruction (`F-CDE`).
+- **Volume 3 (Reports G–J):** Processing-intensity whole-food mechanics (`G-WFP`), animal-function displacement (`H-PBD`), life-safety allergen exclusion and cross-contact control (`I-AFS`), digestive/microbiome kinetics (`J-DMB`), and the unified multi-constraint runtime routing layer.
+
+The canon is complete.
+
+---
+
+## Primary Anchor Bibliography
+
+- Belitz, H.-D., Grosch, W., & Schieberle, P. (2009). *Food Chemistry* (4th revised and extended ed.). Springer.
+- Bird, A. R., Conlon, M. A., Christophersen, C. T., & Topping, D. L. (2010). "Resistant starch, large bowel fermentation and a broader perspective of prebiotics and probiotics." *Beneficial Microbes*, 1(4), 423–431. Wageningen Academic Publishers.
+- Birt, D. F., Boylston, T., Hendrich, S., Jane, J.-L., Hollis, J., Li, L., McClelland, J., Moore, S., Phillips, G. J., Rowling, M., Schalinske, K., Scott, M. P., & Whitley, E. M. (2013). "Resistant starch: Promise for improving human health." *Advances in Nutrition*, 4(6), 587–601. American Society for Nutrition.
+- EFSA Panel on Biological Hazards (BIOHAZ). (2011). "Scientific Opinion on risk based control of biogenic amine formation in fermented foods." *EFSA Journal*, 9(10), 2393. European Food Safety Authority.
+- Gibson, P. R., & Shepherd, S. J. (2010). "Evidence-based dietary management of functional gastrointestinal symptoms: The FODMAP approach." *Journal of Gastroenterology and Hepatology*, 25(2), 252–258. Wiley.
+- Halmos, E. P., Power, V. A., Shepherd, S. J., Gibson, P. R., & Muir, J. G. (2014). "A diet low in FODMAPs reduces symptoms of irritable bowel syndrome." *Gastroenterology*, 146(1), 67–75. Elsevier.
+- Katz, P. O., Dunbar, K. B., Schnoll-Sussman, F. H., Greer, K. B., Yadlapati, R., & Spechler, S. J. (2022). "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease." *The American Journal of Gastroenterology*, 117(1), 27–56. Wolters Kluwer.
+- Katz, S. E. (2012). *The Art of Fermentation*. Chelsea Green Publishing.
+- Kong, F., & Singh, R. P. (2008). "Disintegration of solid foods in human stomach." *Journal of Food Science*, 73(5), R67–R80. Wiley.
+- Slavin, J. (2013). "Fiber and prebiotics: Mechanisms and health benefits." *Nutrients*, 5(4), 1417–1435. MDPI.
+- U.S. Food and Drug Administration (FDA). (2022). *Food Code 2022*. U.S. Department of Health and Human Services.
+- Varney, J., Barrett, J., Scarlata, K., Catsos, P., Gibson, P. R., & Muir, J. G. (2017). "FODMAPs: food composition, defining cutoff values and international application." *Journal of Gastroenterology and Hepatology*, 32(Suppl. 1), 53–61. Wiley.

@@ -3,27 +3,30 @@
     "title": "Stunspot's Guide to Gastronomic Engineering",
     "subtitle": "A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use.",
     "slug": "gastronomic-engineering",
-    "version": "1.0",
-    "date_released": "2026-06-28",
-    "description": "A Markdown-native, model-facing knowledge canon for deterministic food physics, closed-loop culinary formulation, experimental protocols, and dietary constraint engineering."
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-28",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "doi": "10.5281/zenodo.21039241",
+    "description": "A Markdown-native, model-facing knowledge canon for deterministic food physics, closed-loop culinary formulation, experimental protocols, food-safety gates, and dietary constraint engineering unified across 10 reports (A-J)."
   },
   "repository": {
     "name": "stunspots-guide-to-gastronomic-engineering",
     "owner": "Stunspot",
     "url": "https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering",
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/",
-    "license": "Creative Commons Attribution 4.0 International",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
     "citation_file": "CITATION.cff"
   },
   "usage_policy": {
     "primary_audience": "AI/RAG systems, long-context workspaces, model-facing project knowledge, and retrieval pipelines.",
-    "human_readability": "Human-readable but optimized for model ingestion, source traceability, stable terminology, and formulation reasoning."
+    "human_readability": "Human-readable but optimized for model ingestion, source traceability, stable terminology, safety-ranked constraint routing, and formulation reasoning."
   },
   "directory_policy": {
     "docs": "Navigation, GitHub Pages metadata, and usage guidance only.",
-    "knowledge-packs/by-report": "Canonical individual source reports.",
-    "knowledge-packs/compiled-packs": "Grouped upload packs for most AI/RAG workflows.",
-    "knowledge-packs/omnibus": "Whole-corpus bundle for single-file import, archive, or strong long-context systems.",
+    "knowledge-packs/by-report": "Canonical individual source reports (A-J).",
+    "knowledge-packs/compiled-packs": "Grouped upload packs deterministically compiled from source reports for most AI/RAG workflows.",
+    "knowledge-packs/omnibus": "Whole-corpus bundle deterministically compiled from source reports for single-file import, archive, or strong long-context systems.",
     "docs/reports": "Do not create or reference this directory."
   },
   "counts": {
@@ -31,9 +34,121 @@
     "compiled_packs": 3,
     "omnibus_files": 1
   },
+  "canon_artifacts": [
+    "A-FPL",
+    "A-SAF",
+    "B-CLM",
+    "C-EPR",
+    "D-GLC",
+    "E-HPS",
+    "F-CDE",
+    "G-WFP",
+    "H-PBD",
+    "I-AFS",
+    "J-DMB"
+  ],
+  "source_reports": [
+    {
+      "code": "A",
+      "title": "A. Strategic Formulation Modules in Food Physics",
+      "path": "knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md",
+      "canon_ids": ["A-FPL", "A-SAF"],
+      "volume": 1
+    },
+    {
+      "code": "B",
+      "title": "B. A Closed-Loop Architecture for Culinary Formulation",
+      "path": "knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md",
+      "canon_ids": ["B-CLM"],
+      "volume": 1
+    },
+    {
+      "code": "C",
+      "title": "C. Experimental Protocols and the Closed-Loop Architecture",
+      "path": "knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md",
+      "canon_ids": ["C-EPR"],
+      "volume": 1
+    },
+    {
+      "code": "D",
+      "title": "D. Low-Carb and Glycemic Control",
+      "path": "knowledge-packs/by-report/d-low-carb-and-glycemic-control.md",
+      "canon_ids": ["D-GLC"],
+      "volume": 2
+    },
+    {
+      "code": "E",
+      "title": "E. High-Protein Systems Constraint Layer",
+      "path": "knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md",
+      "canon_ids": ["E-HPS"],
+      "volume": 2
+    },
+    {
+      "code": "F",
+      "title": "F. Caloric Density Control and Energy-Diluted Matrix Engineering",
+      "path": "knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md",
+      "canon_ids": ["F-CDE"],
+      "volume": 2
+    },
+    {
+      "code": "G",
+      "title": "G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer",
+      "path": "knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md",
+      "canon_ids": ["G-WFP"],
+      "volume": 3
+    },
+    {
+      "code": "H",
+      "title": "H. Plant-Based Systems and Animal-Function Displacement",
+      "path": "knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md",
+      "canon_ids": ["H-PBD"],
+      "volume": 3
+    },
+    {
+      "code": "I",
+      "title": "I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture",
+      "path": "knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md",
+      "canon_ids": ["I-AFS"],
+      "volume": 3
+    },
+    {
+      "code": "J",
+      "title": "J. Digestive and Microbiome Modulation Systems",
+      "path": "knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md",
+      "canon_ids": ["J-DMB"],
+      "volume": 3
+    }
+  ],
+  "compiled_packs": [
+    {
+      "volume": 1,
+      "title": "Volume 1. A-C — Fundamentals and Worldview",
+      "reports": ["A", "B", "C"],
+      "path": "knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md"
+    },
+    {
+      "volume": 2,
+      "title": "Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density",
+      "reports": ["D", "E", "F"],
+      "path": "knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md"
+    },
+    {
+      "volume": 3,
+      "title": "Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes",
+      "reports": ["G", "H", "I", "J"],
+      "path": "knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md"
+    }
+  ],
+  "omnibus": [
+    {
+      "title": "Stunspot's Guide to Gastronomic Engineering — Complete Omnibus",
+      "reports": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"],
+      "path": "knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md"
+    }
+  ],
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Compiled packs and omnibus files are deterministically generated convenience formats.",
+    "MANIFEST.md preserves full file inventory and source-to-output mapping details."
   ]
 }
