@@ -1,88 +1,70 @@
 # Canon Map — Stunspot's Guide to Gastronomic Engineering
 
-*A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use.*
+*A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use (v1.1).*
 
-This map explains the report sequence. It is not merely a file list. The canon moves from foundational food physics into closed-loop formulation, then into dietary and ingredient-constraint layers that reuse the same control language.
+This map explains the report sequence and Canon ID registry. The canon moves from foundational food physics and pathogen safety into closed-loop formulation, then into dietary and ingredient-constraint layers that reuse the same control language, culminating in Report J's unified execution and multi-constraint routing architecture.
 
-The useful way to read the sequence is:
+The sequence breaks into three functional arcs:
 
-1. **A-C define the operating system** — food as phase-state, control-variable, and pathway engineering.
-2. **D-F define nutritional constraint layers** — low-carb, high-protein, and energy-diluted formulation as controlled structural displacement.
-3. **G-J define exclusion and tolerance layers** — whole-food, plant-based, allergen-free, and digestive/microbiome constraints as function-replacement systems.
+1. **Volume 1 (A–C) — The physics & control kernel** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`): food as phase-state, control-variable, reaction-pathway, safety-envelope, and experimental engineering.
+2. **Volume 2 (D–F) — Macronutrient & energetic constraint layers** (`D-GLC`, `E-HPS`, `F-CDE`): low-carb, high-protein, and energy-diluted formulation as controlled structural displacement.
+3. **Volume 3 (G–J) — Processing, exclusion, tolerance & unification layers** (`G-WFP`, `H-PBD`, `I-AFS`, `J-DMB`): whole-food, plant-based, life-safety allergen-free, digestive/microbiome constraints, and canon-wide multi-constraint routing.
 
 The source reports are the canonical individual units and live in `knowledge-packs/by-report/`.
 
 ---
 
-## A-C — Fundamentals and Worldview
+## Volume 1 (A–C) — Fundamentals and Worldview
 
-### [A. Strategic Formulation Modules in Food Physics](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md)
+### [A. Strategic Formulation Modules in Food Physics](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md) (`A-FPL`, `A-SAF`)
 
-Report A establishes the base formulation doctrine. It rejects ingredient folklore in favor of deterministic food physics and biochemical control. Its central move is to treat every culinary operation as a formulation loop: define the target, identify the phase system, choose the structuring mechanism, set control variables, execute, diagnose, and adjust.
+Report A establishes the base formulation doctrine and pathogen safety gate. It replaces ingredient folklore with deterministic food physics and the seven-step Universal Formulation Loop.
 
-Key concepts include phase states, energy transfer, temperature, time, water activity, pH, ionic strength, shear, protein denaturation, Maillard chemistry, lipid polymorphism, hydrocolloids, emulsions, gels, and enzymatic regimes.
+Key concepts: phase states, energy transfer, 6D control variables (`T`, `t`, `a_w`, `pH`, `I`, shear), species-accurate muscle protein denaturation (terrestrial vs. cold-water fish), Maillard chemistry, lipid polymorphism, hydrocolloid scaling laws, emulsions, enzymatic kinetic regimes, chemesthesis (TRPV1/TRPM8/TRPA1), and vegetative pasteurization vs. *Clostridium botulinum* spore controls (`A-SAF`).
 
-### [B. A Closed-Loop Architecture for Culinary Formulation](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md)
+### [B. A Closed-Loop Architecture for Culinary Formulation](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md) (`B-CLM`)
 
-Report B converts the primitives from Report A into a predictive control architecture. It treats edible matrices as soft-matter systems governed by explicit physical coordinates rather than retrospective observation. The report strengthens the control-variable layer and frames culinary success as controlled navigation through reaction pathways.
+Report B converts Report A's primitives into predictive closed-loop pathway control across pressure (`P`), energy-transfer coupling, evaporative cooling vs. conduction failures, muscle/starch/pectin pathways (including PME firming vs. β-elimination softening), Michaelis–Menten enzyme kinetics, volatile partitioning (`K_aw`), Kokini oral shear-stress flavor masking, and multi-vector Root Cause Trees.
 
-Key concepts include multidimensional control space, pressure, gas solubility, phase-state frameworks, energy-transfer coupling, evaporative cooling failures, pathway maps, and structural transformation logic.
+### [C. Experimental Protocols and the Closed-Loop Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md) (`C-EPR`)
 
-### [C. Experimental Protocols and the Closed-Loop Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md)
-
-Report C turns the closed-loop architecture into experimental practice. It frames culinary work as process engineering disguised as cooking: target definition, controlled variable manipulation, measured iteration, and reproducible protocol design.
-
-Key concepts include lab-style formulation, PID-like feedback, material-class overlays, experimental control, practicum structure, diagnostic intelligence, and predictive execution.
+Report C turns closed-loop control into testable practice: material-class overlays (polysaccharides, proteins, lipids), the Master Cross-Coupling Failure Prediction Matrix, thermodynamic state curves (`T_g`, muscle WHC, TTT integrals), Slow/Fast/Emergency response-time modes, and reproducible laboratory practicum protocols.
 
 ---
 
-## D-F — Constraint Layers for Specialty Dietary Needs I
+## Volume 2 (D–F) — Constraint Layers for Specialty Dietary Needs I
 
-### [D. Low-Carb and Glycemic Control](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/d-low-carb-and-glycemic-control.md)
+### [D. Low-Carb and Glycemic Control](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/d-low-carb-and-glycemic-control.md) (`D-GLC`)
 
-Report D treats carbohydrate restriction as a severe perturbation of a physical food system. Removing sugar and starch removes bulk, humectancy, browning, viscosity, gas retention, moisture control, and glass-state stability. The report maps low-carb and glycemic-control language into explicit formulation primitives.
+Report D compiles ketogenic, diabetic-friendly, low-glycemic, and sugar-free modes into canonical glycemic-load math (`GL = (GI × available_carb_g) / 100`), Damköhler mass-transfer kinetics (`Da >> 1`), resistant starch cycling (RS2/RS3), psyllium + HPMC/xanthan starch-replacement hydrogels, D-allulose/erythritol amorphous glass engineering, polyol GI/glycemic traps (maltitol/sorbitol) and xylitol veterinary toxicity, plus clinical diabetic/electrolyte boundaries.
 
-Key concepts include ketogenic and diabetic-friendly operating modes, glycemic load, net carbohydrate logic, resistant starch, rare sugars, polyols, intense sweeteners, starch replacement, psyllium hydration, HPMC/xanthan synergy, sweetener-system design, and amorphous glass engineering.
+### [E. High-Protein Systems Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md) (`E-HPS`)
 
-### [E. High-Protein Systems Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md)
+Report E frames protein fortification across muscle-gain, cutting, satiety, bariatric small-volume, general fortified, and recovery modes as structural-burden engineering: dairy/egg/meat/soy/pea/gluten storage fractions and denaturation curves, `pI` solubility margins, leucine-trigger geometry and whole-food matrix synergy, oral tribology (chalkiness >20–30 µm, mucin astringency), and protein-bar hardening prevention.
 
-Report E treats protein fortification as macro-density and structural-burden engineering. Raising protein concentration changes hydration demand, viscosity, denaturation risk, gelation behavior, aroma release, astringency, chalkiness, and matrix stability.
+### [F. Caloric Density Control and Energy-Diluted Matrix Engineering](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md) (`F-CDE`)
 
-Key concepts include muscle-gain, cutting, satiety, bariatric, performance-recovery, and general protein-fortified modes; protein material classes; whey, casein, egg, collagen, soy, pea, gluten, and precision-fermented proteins; macro displacement; hydration recalibration; and substitution graphs.
-
-### [F. Caloric Density Control and Energy-Diluted Matrix Engineering](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md)
-
-Report F formalizes low-calorie and volumetric formulation as energy-density control. It treats reduced-energy food as an active reconstruction problem: water loading, air incorporation, protein-fiber scaffolding, fat reduction, flavor concentration, and sensory compensation must be engineered together.
-
-Key concepts include energy density, water fraction, air fraction, fiber load, oral residence time, plate volume, satiety persistence, caloric burden maps, low-energy replacement mechanisms, foam stability, hydrocolloid support, and low-calorie dessert/snack lightening.
+Report F formalizes low-calorie, volumetric, satiety, bariatric-aware, and lightened comfort modes via energy-density math (`ρ_E = Σ(m_i × c_i) / Σ(m_i)`), cellular water, interfacial/drainage foams, fiber scaffolding, microparticulated whey protein (MWP) lubricity, `TAS2R31`/`TAS2R43` bitter-receptor mitigation, accurate low-sugar Maillard recovery, freezing-curve restoration, and sensory-specific satiety contrast.
 
 ---
 
-## G-J — Constraint Layers for Specialty Dietary Needs II
+## Volume 3 (G–J) — Constraint Layers for Specialty Dietary Needs II & Unification
 
-### [G. Whole-Food and Processing-Constrained Formulation — A Physics-First Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md)
+### [G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md) (`G-WFP`)
 
-Report G treats whole-food, paleo, primal, Whole30, clean-eating, minimally processed, and additive-averse formulation as processing-intensity constraints. It strips the lifestyle branding away and asks what physical functions must be rebuilt when refined sugars, isolated starches, industrial emulsifiers, and synthetic hydrocolloids are removed.
+Report G compiles Whole30, paleo, primal, and clean-eating regimes onto NOVA processing tiers and native biopolymers: egg-yolk granule Pickering interfaces, broth collagen hydrolysis, 88–96°C pectin-softened purees vs. 55–65°C PME firming, corrected almond-to-coconut baking hydration math, low-pH fermentation preservation, and FDA 4-hour TPHC warm-emulsion safety windows.
 
-Key concepts include degree of processing, additive displacement, whole-food-derived viscosity, intact cellular matrices, native pectin, egg and collagen structure, tuber starches, nut/coconut behavior, natural emulsification, and reduction-driven solids concentration.
+### [H. Plant-Based Systems and Animal-Function Displacement](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md) (`H-PBD`)
 
-### [H. Plant-Based Systems and Animal-Function Displacement](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md)
+Report H treats vegan, vegetarian, dairy-free, egg-free, WFPB, and flexitarian modes as displaced physical behaviors: plant protein LGC/`pI`/`T_d` curves, coconut/cocoa-butter/liquid-oil SFC blending, HME and Couette shear-cell fibrous texturization, concentrated aquafaba foams, thermal/fermentative lipoxygenase (LOX) off-note inactivation, and vegan glutamate + fungal GMP umami and reducing-sugar Maillard recovery.
 
-Report H treats plant-based formulation as functional displacement, not 1:1 ingredient swapping. It maps the removal of animal-derived systems onto the lost behaviors of muscle tissue, egg, milkfat, casein, gelatin, collagen, and meat-derived savoriness.
+### [I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md) (`I-AFS`)
 
-Key concepts include vegan, vegetarian, dairy-free, egg-free, whole-food plant-based, and flexitarian modes; animal-function displacement; plant proteins; aquafaba; seitan; tofu; mycelium; vegan cheese melt; plant milk as emulsion architecture; and meat analogue phase design.
+Report I establishes the canon's highest-priority safety gate aligned with US Top-9 (FALCPA + FASTER Act 2023 adding Sesame + FDA 2025 Edition 5 tree-nut update), EU Top-14, and Codex <20 ppm gluten: mandatory Dairy-Allergy ≠ Lactose-Free and Celiac ≠ IgE-Wheat splits, hidden-alias detection, nonlinear stacked-exclusion routing, sunflower chlorogenic greening control, and mandatory wet-detergent + scrub + rinse cross-contact protocols.
 
-### [I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md)
+### [J. Digestive and Microbiome Modulation Systems](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md) (`J-DMB` + Canon-Wide Execution Layer)
 
-Report I formalizes allergen-free formulation as combinatorial function displacement. It treats allergen removal as the removal of high-function structural inputs, hidden aliases, cross-contact risks, and stacked exclusion vectors.
-
-Key concepts include gluten-free, dairy-free, egg-free, nut-free, peanut-free, soy-free, sesame-free, shellfish/fish-free, corn-free, legume-free, coconut-free, and multi-allergen modes; hidden-source ontologies; allergen function maps; substitution compatibility; and stacked binder-loss burdens.
-
-### [J. Digestive and Microbiome Modulation Systems](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md)
-
-Report J treats digestive comfort and microbiome support as substrate-kinetics and tolerance engineering. The report avoids vague wellness language and maps gut-related constraints onto digestive burden, fermentable load, osmotic pressure, particle size, viscosity, acid burden, fat burden, culture viability, and microbial substrate delivery.
-
-Key concepts include low-FODMAP, gut-calm, microbiome-supportive, fermentation-aware, low-residue, stool-normalizing, reflux-aware, and tolerance-oriented modes; FODMAP aliases; polyol triggers; gastric emptying; particle-size thresholds; fermentable-load density; resistant starch; and biogenic amines.
+Report J maps low-FODMAP, gentle-digestion, microbiome-supportive, probiotic/fermentation-aware, low-residue, stool-normalizing, and reflux-aware modes onto pyloric sieving (`D₅₀ < 2 mm`), luminal osmotic load (`Π = iMRT`), chyme viscosity, RS3 distal fermentation, biogenic amine control, botulism-safe strained allium oils, and verified GF asafoetida. It closes the canon by unifying all 11 Canon IDs (`A-FPL`–`J-DMB`) into one runtime registry, Multi-Constraint Routing Matrix, 5-Level Safety Precedence Hierarchy, Cross-Report Collision Matrix, and Formulation Verification Test.
 
 ---
 
@@ -90,15 +72,13 @@ Key concepts include low-FODMAP, gut-calm, microbiome-supportive, fermentation-a
 
 | Pack | Contains | Best Use |
 |---|---|---|
-| [Vol. 1 A-C — Fundamentals and Worldview](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md) | A, B, C | Core doctrine, control variables, phase states, reaction pathways, and experimental formulation logic. |
-| [Vol. 2 D-F — Constraint Layers for Specialty Dietary Needs I](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md) | D, E, F | Low-carb, high-protein, caloric-density, satiety, and macro-oriented formulation. |
-| [Vol. 3 G-J — Constraint Layers for Specialty Dietary Needs II](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md) | G, H, I, J | Whole-food, plant-based, allergen-free, digestive, microbiome, and tolerance-oriented formulation. |
-| [Gastronomic Engineering — Omnibus](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md) | A-J | Full corpus in one file for archive, local search, or large-context systems. |
+| [Volume 1. A-C — Fundamentals and Worldview](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md) | A, B, C | Core physics doctrine, pathogen safety, reaction pathways, cross-coupling, and experimental protocols. |
+| [Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md) | D, E, F | Low-carb, glycemic control, high-protein, caloric-density, and satiety formulation. |
+| [Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md) | G, H, I, J | Whole-food, plant-based, allergen-free, digestive/microbiome constraints, and canon-wide execution unification. |
+| [Stunspot's Guide to Gastronomic Engineering — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md) | A–J | Full corpus in one file for archive, local search, or strong long-context systems. |
 
 ---
 
 ## Retrieval Notes
 
-For AI/RAG ingestion, preserve headings and report codes. The report letters are useful routing handles. Tables should remain attached to their lead-in paragraphs where possible, because many entries are operational maps rather than decorative summaries.
-
-When answering from this canon, prefer source-path traceability over confident paraphrase. If a dietary, allergen, microbiome, or medical-safety question is involved, treat the canon as formulation support only and require qualified validation for safety-critical use.
+For AI/RAG ingestion, preserve report letters (`A`–`J`), Canon IDs (`A-FPL`–`J-DMB`), headings, and table lead-ins. When answering across stacked dietary or safety constraints, route through Report J's 5-Level Safety Precedence Hierarchy and Cross-Report Collision Matrix before selecting ingredients.

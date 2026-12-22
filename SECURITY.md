@@ -9,7 +9,7 @@ Please report sensitive issues responsibly if you find:
 - Exposed secrets, credentials, private paths, or private contact information.
 - Malicious links or suspicious external references.
 - Prompt-injection-style text that appears intentionally hostile to AI/RAG ingestion.
-- Poisoned corpus content, unsafe instructions, or misleading source artifacts.
+- Poisoned corpus content, unsafe food-safety or allergen-handling instructions, or misleading source artifacts.
 - Licensing, attribution, or provenance concerns that should not be handled in a public thread.
 
 For ordinary typos, broken links, citation notes, or clarity improvements, use GitHub Issues instead.
@@ -27,7 +27,7 @@ Out of scope:
 
 - Vulnerabilities in GitHub itself.
 - Vulnerabilities in third-party model providers or RAG tools.
-- General macroeconomic, legal, financial, or investment advice disputes.
+- General culinary, nutritional, allergen-diagnosis, clinical dietetics, or medical-advice disputes outside corpus accuracy, safety-gate fidelity, and provenance.
 - Runtime bugs in software not contained in this repository.
 
 ## Handling Expectations

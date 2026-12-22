@@ -1,276 +1,188 @@
-# E. High-Protein Systems Constraint Layer 
+# E. High-Protein Systems Constraint Layer
 
-## **1. Paradigm Formalization: High-Protein Systems as Macro-Density and Structural-Burden Modalities**
+## 1. Abstract
 
-Within the GastroBot control language, the dietary axis of protein fortification represents a deliberate escalation of protein concentration ($C_p$) that fundamentally displaces the volume, thermodynamic properties, and functional roles of carbohydrates ($C_{carb}$) and lipids ($C_{fat}$).4
-
-This displacement introduces severe physicochemical constraints into the food matrix. Elevating protein density exponentially escalates the hydration demand of the system, fundamentally altering the free water fraction (water activity, $a_w$) and drastically shifting the glass transition temperature ($T_g$) in low-moisture environments. In high-moisture systems, elevated $C_p$ drives a logarithmic viscosity escalation, heightens the risk of irreversible thermal denaturation and aggregation, and accelerates micro-phase separation or syneresis. Furthermore, the sensory burden scales directly with macro-density, manifesting as particulate chalkiness, astringent lubricity loss via tribological disruption in the oral cavity, and the suppression of volatile aromatics through physical entrapment.10
-
-To maximize compositional coverage at inference time, this constraint layer maps user intent directly onto thermodynamic, rheological, and physiological control variables: temperature ($T$), time ($t$), water activity ($a_w$), pH, ionic strength ($I$), shear rate ($\dot{\gamma}$), phase state, emulsion architecture, and gelation mechanics. Operational classifications—such as high-protein, protein-fortified, macro-controlled, muscle-gain, lean-mass-supportive, satiety-oriented, cutting, recomposition, recovery-focused, bariatric-compatible, and protein-dense cooking—are treated herein as named operating modes executing within a unified control architecture. This approach ensures that the physical realities of polymer crowding, cross-linking, heat-set behavior, foam generation, and protein-starch-fiber coupling interoperate cleanly with GastroBot’s existing material knowledge base.
-
-## **2. The Constraint Compiler Layer: Mapping High-Protein Operating Modes**
-
-To ensure that retrieval algorithms do not rely on live inference to determine boundary conditions, user intent is mapped directly onto explicit physicochemical constraint vectors and formulation primitives. The following constraint compiler formalizes the operational boundaries, structural allowances, and failure zones for specific high-protein operating modes.
-
-| Operating Mode | Constraint Vector | Allowed Structural Primitives | High-Risk Failure Zones | Retrieval Synonyms |
-| :---- | :---- | :---- | :---- | :---- |
-| **Muscle Gain / Bodybuilding** | High absolute protein delivery ($>30$g/serving); high leucine adequacy ($\ge 2.5$g); unconstrained energy density; high digestibility kinetics. | Whole-food animal matrices, rapid-digesting isolates (whey), concentrated dairy, mixed plant-animal structural systems, engineered fat droplets. | Excessive meal volume causing early satiety; digestive fatigue; delayed gastric emptying hindering the consumption of subsequent meals. | Bodybuilding, muscle gain, lean mass, bulking, macro-friendly, mass-supportive. |
-| **Cutting / Recomposition** | Maximum protein density per kcal; aggressive satiety support via viscosity and volume; maximized moisture retention under reduced fat/carbohydrate conditions. | High-WHC plant isolates, lean meat systems, micellar casein, shear-thinning hydrocolloids, heavily expanded foams. | Severe matrix dryness, extreme rubberiness, unpalatable astringency due to fat absence, chalkiness. | Cutting, recomposition, fat loss, lean, macro-controlled, shredded. |
-| **Satiety / Weight-Management** | High protein plus high volume plus high viscosity; exceptionally low energy density; delayed gastric emptying. | Protein-fiber composite networks, hydrocolloid weak gels, stable gas-expanded foams, intact cellular whole-food matrices. | Gastric distress from excessive fiber; rubbery textures causing excessive chew fatigue; rapid foam collapse yielding small meal volumes. | Satiety, weight-management, fullness, low-calorie dense, hunger-control. |
-| **Bariatric / Small-Volume** | Extreme protein concentration ($>80\%$ of total kcal); minimal gastric volume burden; exceptionally soft or low-fatigue textures; maximum digestibility. | Highly soluble isolates, pre-hydrolyzed proteins, smooth custards, low-viscosity colloidal liquid dispersions. | Premature thermal gelation causing swallowing difficulty; high osmotic load causing dumping syndrome; high astringency. | Bariatric-compatible, small-volume, high-density, soft-texture, gastric-bypass. |
-| **General Protein-Fortified** | Moderate $C_p$ elevation; strict requirement for minimal flavor, browning, and texture disruption; maintenance of original product phase-state. | Native whey matrices, microparticulated proteins, soluble collagen, highly neutralized plant isolates (e.g., modified pea/fava). | Gritty mouthfeel; severe Maillard browning overshoot; sulfurous or beany off-notes. | Protein-fortified, enhanced-protein, stealth-protein, fortified baking. |
-| **Performance Recovery** | Rapid or staged digestibility; maximum hydration support; strict electrolyte and carbohydrate co-design; high heat-sensitivity handling. | Liquid and semi-solid formats, fast-absorbing whey hydrolysates, custom leucine-rich isolates, precision fermentation matrices. | Hydration deficits; excessive viscosity delaying intestinal absorption; gastrointestinal distress during exercise. | Post-workout, recovery shake, refueling, performance, endurance-recovery. |
-
-## **3. Phase-State Framing**
-
-To ensure the control language routes physicochemical solutions efficiently, the phase identity of each high-value food class is stated explicitly. GastroBot must calculate thermodynamic interventions based on the fundamental state of the matter, not its culinary nomenclature.
-
-The **protein shake** is defined as a colloidal liquid dispersion characterized by hydration-limited solids. It is highly susceptible to gravitational particle settling, orthokinetic flocculation, chalkiness, and rapid viscosity drift over time. The **protein pudding** is a weak protein-starch or protein-hydrocolloid gel, driven by non-covalent cross-linking and highly vulnerable to syneresis (water weeping) and retrogradation. The **protein yogurt** represents a cultured protein-acid gel or strained particulate gel, stabilized by isoelectric precipitation and controlled fractal aggregation.12
-
-The **protein bread or protein pancake** operates as a gas-expanded composite solid matrix under extreme protein burden, requiring the precise synchronization of protein denaturation, starch gelatinization, and chemical leavening gas expansion to prevent collapse.13 The **protein bar** is modeled as a low-moisture amorphous or semi-amorphous solid; it is highly prone to thermodynamic hardening, moisture migration, and the crystallization of plasticizing sugars.14 The **lean meat entree** is intact muscle tissue carrying a severe moisture-loss risk under thermal overshoot, governed by the unfolding of actin and myosin filaments. Finally, **high-protein ice cream** is a frozen emulsion featuring elevated macro-solids and a significantly altered freezing curve, rendering it highly susceptible to large ice crystal propagation and rheological gumminess.15
-
-## **4. Protein Material Classes and Processing States**
-
-Functional behavior in high-protein systems is dictated by the physicochemical processing state of the biopolymer rather than its marketing category. Formulation algorithms must route decisions based on Water-Holding Capacity (WHC), Oil-Holding Capacity (OHC), isoelectric point ($pI$), thermal denaturation temperature ($T_d$), solubility, and essential amino acid geometry.
-
-**Whey Protein (Isolate, Concentrate, Hydrolysate):** Whey proteins are highly soluble, globular dairy fractions (predominantly $\beta$-lactoglobulin and $\alpha$-lactalbumin). With a $T_d$ of approximately $85^\circ$C, they unfold to expose hydrophobic cores and reactive sulfhydryl groups, forming incredibly strong, irreversible heat-set gels. Whey isolate possesses extraordinary emulsification and foaming potential but carries a severe risk of rubberiness if overheated or over-concentrated. Nutritionally, it boasts exceptional leucine density ($\approx 10-12\%$), ideal for rapid muscle-gain and performance recovery modes.17
-
-**Micellar Casein and Milk Protein Isolates:** Caseins are slow-digesting, highly heat-stable phosphoproteins. Unlike whey, they do not form true heat-set gels but rather generate extreme viscosity and thick, acid-set particulate networks near their isoelectric point ($pI \approx 4.6$). Casein exhibits massive WHC and is prone to causing extreme thickening and chalkiness in liquid dispersions, making it superior for satiety and protein pudding applications but hazardous in low-viscosity recovery shakes.
-
-**Egg White (Albumen):** The absolute standard for rigid heat-set gelation and stable foam generation.20 Albumen creates highly brittle, scaffolding networks that can support the absence of gluten in protein bread and protein pancake modes. However, it releases volatile sulfur compounds upon thermal degradation, requiring aggressive aromatic masking in delicate matrices.
-
-**Collagen and Gelatin:** Highly soluble structural proteins that uniquely lack tryptophan, rendering them an incomplete anabolic profile.22 They form reversible, thermo-elastic cold-set gels upon cooling. Collagen provides unparalleled body, sheer viscosity, melt-in-mouth lubricity, and gloss to liquids and bars.8 However, to meet the physiological constraints of muscle-gain operating modes, collagen must always be paired with a leucine-dense complete protein.
-
-**Meat Proteins (Myofibrillar Networks):** Actin and myosin filaments forming anisotropic, fibrous tissue. In their native state, they hold substantial moisture, but rapid and violent moisture expulsion (syneresis) occurs upon thermal denaturation (beginning around $60^\circ$C and accelerating past $65^\circ$C). Meat systems are unmatched for inducing solid-meal satiety but represent the highest-risk category for extreme dryness in cutting modes.
-
-**Soy Protein (Isolate and Concentrate):** A globular plant protein (predominantly glycinin and $\beta$-conglycinin) characterized by high WHC and OHC.26 Soy forms robust heat-set gels dependent on specific ionic strengths and pH.28 It offers a moderate leucine density but is highly prone to yielding beany off-notes and noticeable astringency.29 It serves as an excellent structural binder in solid matrices and emulsion gels.30
-
-**Pea Protein and Pulse Isolates (Fava, Chickpea):** A globular plant protein (predominantly glycinin and $\beta$-conglycinin) characterized by high WHC and OHC.32 Pea protein typically exhibits lower solubility than soy and transiently aggregates during gastric digestion.34 It requires precise pH control and ionic strength modulation (e.g., sodium chloride inclusion) to form effective cross-linked networks.35 It carries a high risk of grittiness and chalkiness due to insoluble fractions and robust fiber coupling.
-
-**Wheat Gluten:** An insoluble viscoelastic protein network possessing exceptional gas retention and extensibility.36 While indispensable for texturizing meat analogues and supporting high-protein baked goods, it possesses a poor essential amino acid profile and functions primarily as a mechanical chaperone rather than an anabolic driver.
-
-**Emerging Matrix Systems (Rice, Potato, Precision Fermentation):** Rice protein exhibits profound insolubility and high disulfide cross-linking, paradoxically making it a highly useful additive for slowing thermodynamic hardening in protein bars.7 Precision-fermented matrices—such as recombinant proteins brewed via *Saccharomyces cerevisiae*—offer highly customizable functional states, bridging the gap between animal-based essential amino acid profiles and plant-based cultivation methodologies.3
-
-## **5. Macronutrient Displacement Physics**
-
-High-protein formulation is fundamentally the physics of displacement. The intentional elevation of protein density explicitly requires the reduction of alternative structural elements to maintain caloric bounds. It is imperative to organize formulation logic not by ingredient branding, but by the physical function lost when carbohydrates and lipids are displaced.4
-
-| Lost Function | Structural Consequence | Direct Replacement Mechanisms | Control Notes |
-| :---- | :---- | :---- | :---- |
-| **Fat displaced by protein elevation** | Severe loss of lubricity, aroma buffering, and crumb tenderness; extreme emulsion fragility.4 | Targeted insertion of engineered fat droplets; utilization of shear-thinning hydrocolloids (xanthan, guar); gelatin support; controlled humectants.39 | In cutting modes, replace fat's lubricity with highly hydrated hydrocolloid networks. In muscle-gain modes, utilize controlled dairy creams. |
-| **Sugar displaced by protein elevation** | Loss of sweetness, humectancy, and controlled browning; severe glass-state instability leading to rapid staling.6 | Non-reducing sugar alcohols (erythritol, xylitol), allulose to depress $T_g$; soluble prebiotic fibers (inulin) to restore bulk.40 | Polyols compete aggressively with proteins for available water. Pre-hydrate proteins before introducing humectant syrups. |
-| **Flour/starch displaced by protein elevation** | Loss of structural bulk, continuous starch-gel scaffolding, and gas retention; weak particulate binding.42 | Starch-hydrocolloid support systems; utilization of egg albumin or whey to set structure via thermal gelation; cellulosic fibers.13 | Gelation temperatures of substituted proteins must align with the gelatinization temperature of residual starch. |
-| **Moisture displaced by dry protein loading** | Severe powderiness, chalkiness, and incomplete hydration; generation of tough, unyielding textures.44 | Hydration recalibration (exponential fluid increase per gram of isolate); staged mixing; prehydration soaking; lipid buffering. | Shakes are hydration problems before they are flavor problems. Ensure sufficient free water remains after WHC is satisfied. |
-
-## **6. Default Substitution Graphs**
-
-When increasing protein concentration and shifting macro-variables, GastroBot must execute default substitution paths to restore physical equilibrium. The following substitution graphs dictate operational responses to specific structural shifts.
-
-| Variable Shift | Structural Consequence | Replacement Mapping | Control Notes |
-| :---- | :---- | :---- | :---- |
-| **Add whey or casein isolate** | Significant network strength, elevated protein density, high emulsification potential. | Demands exponentially higher hydration; requires lower thermal aggression; necessitates sweetness and lubricity compensation. | Utilize staged heating. Whey sets hard and fast; micellar casein thickens logarithmically without setting a rigid hard gel. |
-| **Add collagen or gelatin** | Massive body and viscosity gain, high gloss, strong gel tendency upon cooling, compromised leucine density. | Pair explicitly with high-quality complete proteins (dairy/meat) in muscle-support modes to ensure full anabolic signaling. | Strictly control cooling-set behavior to prevent unwanted rubbery textures at service temperatures. |
-| **Replace flour with protein powder** | Lower starch scaffolding, higher matrix toughness, severely compromised gas retention. | Restore continuity with starch/fiber/hydrocolloid support; introduce egg or dairy foaming agents where allowed; increase hydration. | High-protein pancakes and bakes require a 1.5x to 2.0x increase in chemical leavening to lift the heavier macro-burden. |
-| **Replace fat with lean protein** | Drastic loss of tenderness and aroma carry; heightened perception of oral dryness. | Restore mouthfeel with a dispersed fat phase, gelatin, hydrocolloids, or aggressive moisture-binding systems. | Lean meats brown fast and dry faster. Apply precise sous-vide thermal control to prevent moisture expulsion. |
-| **Build shake/pudding around isolate** | Fast protein delivery, extreme viscosity drift over time, high risk of particulate chalkiness. | Utilize staged hydration, pH manipulation away from  $pI$, controlled shear strategies, and aggressive flavor masking. | Control the absolute solids loading. Delay the addition of astringent or acidic flavors until protein hydration is complete. |
-
-## **7. Protein Solubility, Denaturation, and Gelation Across Systems**
-
-Raising protein concentration exponentially increases both the structural potential of a matrix and the probability of catastrophic failure. System manipulation requires precise mathematical and thermodynamic control over the unfolding and aggregation of polypeptide chains.
-
-### **Thermal Unfolding and Aggregation Mechanics**
-
-Globular proteins natively exist in a folded, thermodynamically stable state. Heating past the denaturation temperature ($T_d$) causes the unraveling of secondary and tertiary structures, exposing hydrophobic cores and reactive sulfhydryl groups. In a crowded, high-$C_p$ environment, these exposed sites rapidly undergo irreversible disulfide cross-linking and hydrophobic aggregation.9 If the protein concentration exceeds the critical gelation concentration ($C_0$), the aggregating chains form a continuous, three-dimensional macroscopic gel that traps water.
-
-Formulation logic relies on critical threshold bands:
-
-* *Gelation Concentration Bands:* Albumen gels effectively at $\approx 3-5\%$, whey isolate requires $\approx 7-10\%$, and native pea protein necessitates $\approx 14-20\%$ under neutral pH conditions.21  
-* *pH and Ionic Strength Effects:* Protein solubility reaches its absolute minimum at the isoelectric point ($pI$, typically pH 4.5-5.0 for milk and plant proteins). Systems must be engineered either well above (pH 6.5-7.5) or safely below (pH 3.0-3.5) the $pI$ to maintain electrostatic repulsion and prevent spontaneous precipitation.35 The addition of sodium chloride ($I$) screens electrostatic charges, lowering the temperature required for denaturation but increasing the risk of premature, randomized aggregation.  
-* *Viscosity Escalation:* Fluid viscosity ($\eta$) scales exponentially with the protein volume fraction ($\phi$). As $\phi$ approaches the maximum packing fraction, the system transitions from a Newtonian liquid to a highly shear-thinning paste, risking severe unpumpability and mechanical failure.
-
-### **Protein-Starch-Fiber Coupling**
-
-In composite matrices (e.g., protein breads, puddings, meat analogues), proteins interact with hydrocolloids and starches. Synergistic coacervation—electrostatic binding between oppositely charged biopolymers, such as positively charged proteins below their $pI$ and anionic polysaccharides like alginate or carrageenan—can stabilize liquid foams, trap massive amounts of moisture, and arrest phase separation.43 Conversely, thermodynamic incompatibility between highly concentrated proteins and starches leads to micro-phase separation, a phenomenon actively leveraged in twin-screw high-moisture extrusion to create fibrous, meat-like textures.48
-
-## **8. Protein Quality, Digestibility, and Serving Geometry**
-
-High-protein systems must achieve a physiological objective—namely, anabolic signaling or lean-mass preservation. Thus, formulation is not merely a textural pursuit but a strict exercise in serving geometry and amino acid density. This logic is anchored deeply in local Urbana-based metabolic research tracking postprandial muscle protein synthesis (MPS).25
-
-### **The Leucine Trigger Logic**
-
-The "leucine trigger" hypothesis formalizes that a rapid peak in extracellular leucine availability is strictly required to activate the mechanistic target of rapamycin complex 1 (mTORC1) pathway, initiating the translation of new muscle proteins.53
-
-* *Serving Thresholds:* Maximal acute MPS stimulation in healthy adults generally requires an absolute threshold of $\approx 2.5$ to $3.0$ grams of leucine per meal serving.17 ranslated into material primitives, this dictates a minimum formulation of $\approx 25-30$g of high-quality whey isolate, but may require upwards of $35-45$g of plant proteins (pea, soy, wheat) to overcome their lower inherent leucine densities.58  
-* *Digestive Kinetics:* Novel research into peptide absorption kinetics demonstrates that peptide-bound amino acids (e.g., dileucine) are absorbed more rapidly and stimulate MPS more potently than an isomolar quantity of free crystalline leucine.60 Consequently, incorporating protein hydrolysates or precision-fermented peptides caters perfectly to high-efficiency *Performance Recovery* modes.
-
-### **Whole-Food Matrix Synergy versus Isolate Efficiency**
-
-While isolated proteins (such as whey) generate highly rapid hyperaminoacidemia, the *whole-food matrix* fundamentally alters protein utilization. Clinical evidence unequivocally demonstrates that consuming protein within its native, architecturally complex matrix (e.g., whole eggs compared to isolated egg whites, or lipid-rich pork matrices compared to lean variants) prolongs the anabolic response and improves total muscle protein accretion via nutrient-nutrient interactions and intelligently delayed gastric emptying.25 Therefore, for *Muscle Gain* modes, GastroBot should prioritize whole-food matrices (mixed dairy, intact meat, egg structures) to leverage natural food synergy. Conversely, for *Performance Recovery* modes, where splanchnic blood flow is compromised by exercise, pure isolates must be utilized to guarantee rapid, barrier-free intestinal absorption.
-
-## **9. Satiety Engineering, Digestive Kinetics, and Meal-Matrix Effects**
-
-Satiety and weight-management are not abstract label claims; they are rigorous fluid dynamics and gastrointestinal engineering problems.64 The physical structure of the ingested protein matrix explicitly dictates the rate of gastric emptying, which in turn regulates the secretion of satiety hormones (GLP-1, PYY, CCK).
-
-* **Gastric Emptying Modulation:** The stomach acts as a physical sieve, emptying at a highly constrained energy rate of approximately 1 to 4 kcal per minute.64 High-energy-density liquid shakes empty rapidly, failing to sustain mechanical distension and resulting in transient satiety. Conversely, solid protein matrices (cellular meat, baked bars) and high-viscosity hydrocolloid suspensions demand prolonged mechanical breakdown, significantly delaying duodenal delivery.19  
-* **Matrix Acid-Coagulation:** Casein and specific plant protein globulins precipitate and coagulate upon encountering stomach acid (pH $\approx$ 2.0). This generates a dense, solid gastric clot that undergoes slow enzymatic hydrolysis, providing sustained amino acid release and profound satiety over 4-6 hours, standing in stark contrast to the rapid transit of whey.19   
-* **Engineering Satiety Modes:** To successfully engineer a *Cutting* or *Satiety* operating mode, the system must deploy high-WHC proteins combined with soluble cellulosic fibers. This maximizes gastric distension and physical bulk without adding caloric density, entirely avoiding the deployment of rapidly clearing liquid dispersions.
-
-## **10. Sensory Compensation in Protein-Heavy Systems**
-
-Sensory recovery is a first-class computational problem in high-protein formulation. The system must aggressively counteract the tactile and aromatic penalties intrinsic to macro-density elevation.11
-
-* **Chalkiness and Powderiness:** Chalkiness is a tribological failure caused by insoluble, non-hydrated protein particulates exceeding the oral tactile detection threshold of $\approx 20\mu m$.44 This is frequently encountered with less soluble plant isolates (pea, rice) or poorly processed casein.45  
-  * *Intervention Vector:* Enforce aggressive hydration mechanics (high-shear mixing, prolonged pre-soaking). Utilize targeted enzymatic hydrolysis (e.g., glutaminase) to increase the net negative charge and suspendability of chains.10 Mask remaining particulates via the inclusion of soluble prebiotic fibers or lipids.  
-* **Astringency and Lubricity Loss:** Free, unassociated proteins in the oral cavity interact directly with negatively charged salivary mucins, causing them to precipitate. This destroys the lubricating salivary pellicle, generating high boundary-regime friction interpreted by the brain as astringency and severe dryness.11  
-  * *Intervention Vector:* Construct emulsion gels with engineered fat droplets, or incorporate highly lubricating, shear-thinning hydrocolloids to physically separate food proteins from the mucosal lining.  
-* **Aroma Suppression and Off-Notes:** High protein concentrations and extreme matrix viscosity drastically limit the physical diffusion and release of volatile flavor compounds. Furthermore, plant isolates carry inherent grassy or beany off-notes, while dairy proteins expose bitter hydrophobic peptides during hydrolysis.  
-  * *Intervention Vector:* Employ aromatic layering. Vanilla, cocoa, or spice extracts must be overdosed by 1.5x to 2.0x to successfully penetrate the dense structural payload. Mask peptide bitterness through precise salt management (Na+ competitively suppresses bitterness receptors), pH adjustments, and strategic sweetener architecture (blending stevia with erythritol to truncate bitter linger).
-
-## **11. Temporal Stability and Service Windows**
-
-High-protein systems exhibit unique degradation pathways, strictly narrowing their operational service windows. The formulation model must actively anticipate viscosity creep, staling, hardening, and phase state deterioration across specific food classes.
-
-### **The Physics of Protein Bar Hardening**
-
-Protein bar hardening represents a paramount failure mode driven by macroscopic moisture migration and microscopic molecular reorganization over prolonged storage.7
-
-* *Moisture Migration:* Driven by osmotic pressure differentials, water slowly migrates from high-$a_w$ domains (the hydrated protein phase) to low-$a_w$ domains (humectant and sugar syrups). As the protein matrix loses its plasticizing water, it thermodynamically transitions from a rubbery state into a rigid, impenetrable glassy state.14  
-* *Protein Aggregation:* Extended ambient storage permits the slow, continuous unfolding of proteins, leading to widespread disulfide and hydrophobic cross-linking. Furthermore, Maillard reactions between residual reducing sugars and free amino groups weld the matrix into a solid block.31  
-* *Operational Fixes:* Substitute highly soluble proteins (whey, pea) with inherently insoluble or highly cross-linked proteins (rice protein, zein) to mechanically halt structural evolution.7 Buffer matrices exclusively with non-reducing polyols (erythritol) or lipid phases to disrupt aqueous migration.31
-
-### **Liquid and Semi-Solid Stability**
-
-* *Refrigerated Gel Strengthening:* Protein puddings and custards utilizing starch/protein composites undergo continuous retrogradation and hydrogen-bonding during chill cycles, resulting in severe post-cook firming. Service windows must mathematically account for a +20% to +30% viscosity gain per 24 hours of refrigeration.  
-* *Shake Thickening:* Colloidal dispersions formulated with hydrocolloids (guar, xanthan) exhibit protracted hydration kinetics. A protein shake optimized for immediate consumption will slowly drift into an unpalatable paste if stored, demanding either staged hydration protocols or immediate-service routing constraints.
-
-## **12. Symptom-First Failure Diagnostics**
-
-To ensure rapid salvage, operational troubleshooting, and downstream synthesis, formulation failures are mapped directly from sensory symptom to physicochemical root cause.
-
-| Symptom | Mechanism | High-Probability Causes | Control Fix |
-| :---- | :---- | :---- | :---- |
-| **Rubbery high-protein batter** | Excessive gluten or protein network formation; premature thermal setting. | Over-mixing; excessively high whey isolate load; absence of fat/starch tenderizers. | Severely restrict mixing time; substitute whey with casein/plant blends; increase fat buffering; add starch/fiber. |
-| **Chalky protein shake** | Particulate detection $>20\mu m$ in the oral cavity; incomplete hydration. | Insoluble plant proteins (pea/rice); insufficient free water; lack of mechanical shear. | Pre-hydrate powders in warm fluid; exponentially increase shear duration; add soluble fiber to coat particulates. |
-| **Dense protein bread or pancake** | Extreme protein burden physically suppresses gas expansion; structure sets before maximal lift. | High $C_p$ relative to available leavening; denaturing temperature of isolate is too low. | Increase chemical leavening by 1.5x to 2.0x; substitute with egg white albumen to support foaming; increase hydration. |
-| **Hardening protein bar** | Moisture migration to polyols; disulfide/Maillard cross-linking; abrupt $T_g$ shift into glass state. | Whey/pea isolate dominance; high concentration of reducing sugars. | Shift ratio to insoluble rice protein or zein; utilize exclusively non-reducing polyols; employ internal lipid barriers.31 |
-| **Dry lean meat system** | Extreme moisture expulsion via violent actin/myosin thermal denaturation. | Thermal overshoot (($>65^\circ$C); total lack of protective hydrocolloids or intramuscular fat. | Strictly restrict maximum temperature (sous-vide); pre-brine to alter ionic strength; inject with collagen/gelatin to mimic fat. |
-| **Syneresis in protein yogurt or pudding** | Over-acidification causes excessive casein contraction, mechanically expelling whey and water. | Prolonged fermentation duration; isoelectric point ($pI \approx 4.6$) exceeded. | Arrest fermentation precisely at target pH via rapid chilling; stabilize continuous aqueous phase with pectin or modified starch. |
-| **Foaming failure in protein beverage** | Competitive displacement at the air-water interface; lipid interference causing film collapse. | Trace lipids destroying surface tension; over-denatured protein lacking unfolding flexibility. | Ruthlessly eliminate trace fats; utilize native egg white or lightly denatured whey; stabilize air cells with low-dose xanthan. |
-| **Bitter or harsh aftertaste** | Hydrophobic peptide exposure binding to taste receptors; intensive sweetener linger. | Heavy use of extensive hydrolysates; over-reliance on pure stevia or sucralose. | Add trace sodium (salt) to competitively suppress bitterness receptors; heavily blend sweeteners; switch back to intact isolates. |
-| **Frozen dessert turning icy or gummy** | Unmanaged free water crystallizing into massive ice structures; un-hydrated protein aggregation freezing out. | Insufficient fat-to-solids ratio; complete lack of specific freeze-thaw stabilizers. | Balance freezing point depression with allulose; add locust bean gum and guar; incorporate microparticulated whey.15 |
-| **Split high-protein custard** | Thermal phase separation; aggregate crowding physically breaks the emulsion architecture. | Heating well past $T_d$ ($>85^\circ$C); insufficient starch chaperone to separate aggregating proteins. | Temper egg/dairy proteins carefully; limit absolute heat to $80^\circ$C; dramatically increase starch or fat ratio to buffer. |
-
-## **13. Root-Cause Trees and Cross-Coupling Matrices**
-
-High-protein systems are inherently highly coupled; adjusting one variable cascades through the matrix. The control language must anticipate these cross-coupling interactions:
-
-* **Protein Loading** $\rightarrow$ Drives massive structure gain + drives exponential viscosity gain + massively increases chalkiness risk + causes severe flavor and aroma masking.  
-* **Fat Reduction** $\rightarrow$ Drives desired calorie reduction + causes profound tenderness loss + causes severe aroma loss + induces faster perception of oral dryness.  
-* **Sugar Reduction** $\rightarrow$ Causes lower humectancy + creates weaker glass states leading to bar hardening + exposes harsher aftertastes and bitter peptides.  
-* **Isolate Utilization** $\rightarrow$ Drives stronger physiological function + yields higher dryness/astringency risk + completely removes ingredient recognizability (disrupting whole-food synergy).  
-* **Hydrocolloid Support** $\rightarrow$ Yields massive stability and WHC gains + creates an oral diffusion penalty + severely delays volatile flavor release.  
-* **Collagen Insertion** $\rightarrow$ Yields exceptional body and melt-in-mouth gain + triggers rigid gelation on cooling + provides an entirely incomplete anabolic amino acid profile.  
-* **Fiber Insertion** $\rightarrow$ Drives satiety gain + induces high thickening + mutes overall flavor + severely shifts digestive load and transit times.  
-* **High Heat Application** $\rightarrow$ Drives vastly faster protein setting + causes violent moisture loss + yields irreversible matrix toughness.  
-* **Cold Storage** $\rightarrow$ Drives stronger hydrogen-bonding gelation + guarantees bar hardening + causes unmitigated pudding and custard tightening over time.
-
-## **14. Formulation Heuristics and Rapid Decision Rules**
-
-To enable immediate inferential routing without deep symbolic calculation, the following fast-mode heuristics compress the domain’s physicochemical realities:
-
-* **“Protein density displaces other functions.”** Every gram of protein added actively steals the space, water, and structural role of a fat or carbohydrate.  
-* **“More protein means more hydration before it means more structure.”** The fundamental Water-Holding Capacity deficit must be fulfilled before assessing viscosity or gel strength.  
-* **“Protein builds body, then threatens rubber.”** Concentration curves are severely non-linear; past the gelation threshold, elasticity and chew-fatigue spike ruthlessly.  
-* **“Lean systems brown fast and dry faster.”** Without the buffering of fat and sugar, Maillard reactions skew harsh and structural water boils off unimpeded.  
-* **“Collagen adds body, then asks another protein to complete the job.”** Viscosity and mouthfeel are achieved, but the leucine and essential amino acid profiles require immediate rescue.  
-* **“Shakes are hydration problems before they are flavor problems.”** Do not attempt to flavor-mask unhydrated chalk; fix the suspension physics first.  
-* **“Bars harden over time because proteins keep reorganizing.”** Thermodynamics dictates that water will migrate to sugars and disulfide bonds will form unless chemically or physically blocked.  
-* **“Satiety is matrix design, not a label claim.”** Physical volume, high viscosity, and delayed gastric emptying generate fullness; raw protein concentration alone does not.
-
-## **15. Formulation-Loop Integration**
-
-This constraint volume plugs directly into the GastroBot operating system via a strict, sequential execution loop engineered specifically for high-protein geometries.
-
-1. **Define Parameters:** Establish the target protein-density, target leucine delivery per serving (> 2.5g), and the explicit operating mode (e.g., *Cutting/Recomposition* vs. *Muscle Gain*).  
-2. **Identify Phase System:** Declare the target phase explicitly (e.g., solid baked matrix, colloidal dispersion, weak gel, low-moisture solid).  
-3. **Map Displacements:** Mathematically identify the specific carbohydrate and fat functions lost to the high-$C_p$ constraint.  
-4. **Select Primitives:** Retrieve allowed structural primitives from the Constraint Compiler table (e.g., fast-absorbing whey isolate for rapid shakes, mixed soy/gelatin for satiating bars, whole-food matrices for muscle gain).  
-5. **Set Control Variables:** Establish strict parametric limits on thermal exposure (keeping below $T_d$), pH (avoiding the $pI$ to prevent precipitation), and hydration volumes based on explicit WHC coefficients.  
-6. **Execute & Diagnose:** Run the formulation physically or in simulation. Upon sensory, textural, or structural failure, immediately query the Symptom-First Diagnostic block.  
-7. **Iterate:** Apply specific, targeted intervention vectors (e.g., increasing chemical leavening, adjusting shear rates, shifting to insoluble protein variants) to resolve the identified physicochemical conflict.
-
-By strictly bounding user intent within these thermodynamic, rheological, and physiological constraints, the GastroBot control architecture ensures the generation of stable, palatable, and nutritionally validated compositional structures across all high-protein modalities.
-
-#### **Works cited**
-
-1. Illinois unveils roadmap to lead the future of food and biomanufacturing, accessed March 29, 2026, [https://aces.illinois.edu/news/illinois-unveils-roadmap-lead-future-food-and-biomanufacturing](https://aces.illinois.edu/news/illinois-unveils-roadmap-lead-future-food-and-biomanufacturing)  
-2. Illinois and Alternative Proteins Fact Sheet - The Good Food Institute, accessed March 29, 2026, [https://gfi.org/illinois-alt-protein-fact-sheet](https://gfi.org/illinois-alt-protein-fact-sheet)  
-3. The Illinois Alternative Protein Innovation Task Force - The Good Food Institute, accessed March 29, 2026, [https://gfi.org/wp-content/uploads/2025/11/The-Illinois-Alternative-Protein-Innovation-Task-Force.pdf](https://gfi.org/wp-content/uploads/2025/11/The-Illinois-Alternative-Protein-Innovation-Task-Force.pdf)  
-4. Mucosal Interactions between Genetics, Diet, and Microbiome in Inflammatory Bowel Disease - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC4970383/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4970383/)  
-5. The New USDA Dietary Guidelines: Total Hogwash, and Here's Why | Denise Minger, accessed March 29, 2026, [https://deniseminger.com/2011/02/04/the-new-usda-dietary-guideline/](https://deniseminger.com/2011/02/04/the-new-usda-dietary-guideline/)  
-6. Protecting Proteins from Desiccation Stress Using Molecular Glasses and Gels | Chemical Reviews - ACS Publications, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/acs.chemrev.3c00752](https://pubs.acs.org/doi/10.1021/acs.chemrev.3c00752)  
-7. Role of protein and lipid oxidation in hardening of high‐protein bars during storage - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11743340/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11743340/)  
-8. Gelation properties of soya and whey protein isolate mixtures - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/232390526_Gelation_properties_of_soya_and_whey_protein_isolate_mixtures](https://www.researchgate.net/publication/232390526_Gelation_properties_of_soya_and_whey_protein_isolate_mixtures)  
-9. Effect of Cysteine on Lowering Protein Aggregation and Subsequent Hardening of Whey Protein Isolate (WPI) Protein Bars in WPI/Buffer Model Systems - ACS Publications, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/jf100743z](https://pubs.acs.org/doi/10.1021/jf100743z)  
-10. Enhancing the Usability of Pea Protein Isolate in Food Applications through Modifying Its Structural and Sensory Properties via Deamidation by Glutaminase, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/acs.jafc.9b06046](https://pubs.acs.org/doi/10.1021/acs.jafc.9b06046)  
-11. Tribology and its growing use toward the study of food oral processing and sensory perception | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/333523965_Tribology_and_its_growing_use_toward_the_study_of_food_oral_processing_and_sensory_perception](https://www.researchgate.net/publication/333523965_Tribology_and_its_growing_use_toward_the_study_of_food_oral_processing_and_sensory_perception)  
-12. Combination of Milk and Plant Proteins to Develop Novel Food Systems: What Are the Limits? - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2304-8158/12/12/2385](https://www.mdpi.com/2304-8158/12/12/2385)  
-13. Study on Physicochemical Properties of Food Protein - MDPI, accessed March 29, 2026, [https://mdpi-res.com/bookfiles/book/8663/Study_on_Physicochemical_Properties_of_Food_Protein.pdf?v=1736302014](https://mdpi-res.com/bookfiles/book/8663/Study_on_Physicochemical_Properties_of_Food_Protein.pdf?v=1736302014)  
-14. Influence of dairy proteins on textural changes in high-protein bars ..., accessed March 29, 2026, [https://www.researchgate.net/publication/257406616_Influence_of_dairy_proteins_on_textural_changes_in_high-protein_bars](https://www.researchgate.net/publication/257406616_Influence_of_dairy_proteins_on_textural_changes_in_high-protein_bars)  
-15. Shrinkage and Storage Stability of High‐Protein, High‐Overrun Frozen Desserts - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12877975/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12877975/)  
-16. Whey Proteins and Its Derivatives: Bioactivity, Functionality, and Current Applications - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2624-862X/1/3/16](https://www.mdpi.com/2624-862X/1/3/16)  
-17. The Leucine Myth: Why Whey Isn't Always Better for Muscle Growth - Equip Foods, accessed March 29, 2026, [https://www.equipfoods.com/blogs/news/the-leucine-myth-why-whey-isn-t-always-better-for-muscle-growth](https://www.equipfoods.com/blogs/news/the-leucine-myth-why-whey-isn-t-always-better-for-muscle-growth)  
-18. Fast whey protein and the leucine trigger - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/257276882_Fast_whey_protein_and_the_leucine_trigger](https://www.researchgate.net/publication/257276882_Fast_whey_protein_and_the_leucine_trigger)  
-19. Evaluation of the Effect of Thickeners in Enteral Formulas on the Gastric Emptying Rate of Proteins and Carbohydrates Using a Semi-Dynamic Gastric Model - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2072-6643/16/13/2115](https://www.mdpi.com/2072-6643/16/13/2115)  
-20. Moisture-Induced Quality Changes of Hen Egg White Proteins in a Protein/Water Model System | Journal of Agricultural and Food Chemistry - ACS Publications, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/jf302402k](https://pubs.acs.org/doi/10.1021/jf302402k)  
-21. Protein–Protein Interactions and Structure of Heat-Set Gels Based on Pea Protein and Egg White Mixtures - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2310-2861/11/3/176](https://www.mdpi.com/2310-2861/11/3/176)  
-22. Physicochemical Properties of Mixed Gelatin Gels with Soy and Whey Proteins - PMC - NIH, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10887912/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10887912/)  
-23. Study of the Physical Properties of Whey Protein Isolate and Gelatin Composite Films, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/jf9040904](https://pubs.acs.org/doi/10.1021/jf9040904)  
-24. Plant Protein Heat-Induced Gels: Formation Mechanisms and Regulatory Strategies - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2079-6412/13/11/1899](https://www.mdpi.com/2079-6412/13/11/1899)  
-25. Study: Muscle-building response to weight training differs among high-protein animal foods, accessed March 29, 2026, [https://news.illinois.edu/study-muscle-building-response-to-weight-training-differs-among-high-protein-animal-foods/](https://news.illinois.edu/study-muscle-building-response-to-weight-training-differs-among-high-protein-animal-foods/)  
-26. Table 1 : Water and oil absorption capacity of protein isolate 1 and... - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/figure/Water-and-oil-absorption-capacity-of-protein-isolate-1-and-protein-isolate-2-at-different_tbl1_325793975](https://www.researchgate.net/figure/Water-and-oil-absorption-capacity-of-protein-isolate-1-and-protein-isolate-2-at-different_tbl1_325793975)  
-27. Optimising Soy and Pea Protein Gelation to Obtain Hydrogels Intended as Precursors of Food-Grade Dried Porous Materials - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9858295/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9858295/)  
-28. Gelation ( ) and onset denaturation ( , ) temperatures of SPI (A) and... | Download Scientific Diagram - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/figure/Gelation-and-onset-denaturation-temperatures-of-SPI-A-and-glycinin-B-as-a_fig2_12451998](https://www.researchgate.net/figure/Gelation-and-onset-denaturation-temperatures-of-SPI-A-and-glycinin-B-as-a_fig2_12451998)  
-29. Comparison of sensory properties of whey and soy protein concentrate and isolates - NC State Repository, accessed March 29, 2026, [https://repository.lib.ncsu.edu/bitstreams/d92d4d77-da95-486a-87a9-0db0aaa94117/download](https://repository.lib.ncsu.edu/bitstreams/d92d4d77-da95-486a-87a9-0db0aaa94117/download)  
-30. Recent Advances in Plant-Based Emulsion Gels: Preparation, Characterization, Applications, and Future Perspectives - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2310-2861/11/8/641](https://www.mdpi.com/2310-2861/11/8/641)  
-31. High-protein nutrition bars: Hardening mechanisms and anti-hardening methods during storage | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/350586059_High-protein_nutrition_bars_Hardening_mechanisms_and_anti-hardening_methods_during_storage](https://www.researchgate.net/publication/350586059_High-protein_nutrition_bars_Hardening_mechanisms_and_anti-hardening_methods_during_storage)  
-32. Onset and peak denaturation temperatures ( • C) and denaturation enthalpies (J - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/figure/Onset-and-peak-denaturation-temperatures-C-and-denaturation-enthalpies-J-g-of-the_tbl1_343939448](https://www.researchgate.net/figure/Onset-and-peak-denaturation-temperatures-C-and-denaturation-enthalpies-J-g-of-the_tbl1_343939448)  
-33. Physicochemical and Functional Properties of Membrane-Fractionated Heat-Induced Pea Protein Aggregates - Frontiers, accessed March 29, 2026, [https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.852225/full](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2022.852225/full)  
-34. The Current Situation of Pea Protein and Its Application in the Food Industry - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9412838/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412838/)  
-35. Key Factors Influencing Gelation in Plant vs. Animal Proteins: A Comparative Mini-Review, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11431306/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11431306/)  
-36. Effects of Formulation and Extrusion Conditions for Isolated Pea Protein-Based High-Moisture Meat Analogs: Insights into Gelation and Structural Development - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2310-2861/12/1/42](https://www.mdpi.com/2310-2861/12/1/42)  
-37. Protein-Based Films and Coatings for Food Industry Applications - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7958328/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958328/)  
-38. Brewed chicken protein made by precision fermentation tested in pet food – News Bureau, accessed March 29, 2026, [https://news.illinois.edu/brewed-chicken-protein-made-by-precision-fermentation-tested-in-pet-food/](https://news.illinois.edu/brewed-chicken-protein-made-by-precision-fermentation-tested-in-pet-food/)  
-39. Mechanisms underlyng the role of friction in oral texture - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/263761868_Mechanisms_underlyng_the_role_of_friction_in_oral_texture](https://www.researchgate.net/publication/263761868_Mechanisms_underlyng_the_role_of_friction_in_oral_texture)  
-40. Expert Review Stability of Protein Pharmaceuticals: An Update, accessed March 29, 2026, [https://ptacts.uspto.gov/ptacts/public-informations/petitions/1549579/download-documents?artifactId=1pJJij6FT7GXvy6PRmhBOwKUj2k-HEJLCdnf5Z3LeFu-kwP1x-ReyKU](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1549579/download-documents?artifactId=1pJJij6FT7GXvy6PRmhBOwKUj2k-HEJLCdnf5Z3LeFu-kwP1x-ReyKU)  
-41. Effect of anticaking agents on hardening and Maillard-induced protein aggregation in high-protein nutrition bars formulated with whey protein concentrate | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/332016934_Effect_of_anticaking_agents_on_hardening_and_Maillard-induced_protein_aggregation_in_high-protein_nutrition_bars_formulated_with_whey_protein_concentrate](https://www.researchgate.net/publication/332016934_Effect_of_anticaking_agents_on_hardening_and_Maillard-induced_protein_aggregation_in_high-protein_nutrition_bars_formulated_with_whey_protein_concentrate)  
-42. Investigating the role of starch in the structuring of meat alternatives from mung bean and pea protein isolates via heat-induced gelation - Frontiers, accessed March 29, 2026, [https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1473663/full](https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1473663/full)  
-43. Synergistic Effects of Pea Protein on the Viscoelastic Properties of Sodium Alginate Gels: Findings from Fourier Transform Infrared and Large-Amplitude Oscillatory Shear Analysis - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2227-9717/12/8/1638](https://www.mdpi.com/2227-9717/12/8/1638)  
-44. What Is Chalky? Investigating Consumer Language and Perception of Fine Particles in Beverages Containing Pea and Potato Starch - MDPI, accessed March 29, 2026, [https://www.mdpi.com/2304-8158/13/12/1852](https://www.mdpi.com/2304-8158/13/12/1852)  
-45. Physicochemical and techno-functional characterization of soluble proteins extracted by ultrasound from the cricket Acheta domesticus - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11665385/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11665385/)  
-46. Physicochemical Properties of Whey Protein Isolate - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/263997599_Physicochemical_Properties_of_Whey_Protein_Isolate](https://www.researchgate.net/publication/263997599_Physicochemical_Properties_of_Whey_Protein_Isolate)  
-47. Whey protein / polysaccharide coacervates: structure and dynamics - DSpace, accessed March 29, 2026, [https://dspace.library.uu.nl/bitstream/handle/1874/785/full.pdf?sequence=1&isAllowed=y](https://dspace.library.uu.nl/bitstream/handle/1874/785/full.pdf?sequence=1&isAllowed=y)  
-48. Effect of Polymer Chemistry on the Linear Viscoelasticity of Complex Coacervates | Macromolecules - ACS Publications, accessed March 29, 2026, [https://pubs.acs.org/doi/10.1021/acs.macromol.0c00758](https://pubs.acs.org/doi/10.1021/acs.macromol.0c00758)  
-49. Protein composition and physicochemical properties of soy protein isolates and their role in structure formation during high moisture extrusion - KU Leuven Research, accessed March 29, 2026, [https://research.kuleuven.be/portal/en/project/3E200176](https://research.kuleuven.be/portal/en/project/3E200176)  
-50. (PDF) Physico-Chemical Properties and Texturization of Pea, Wheat and Soy Proteins Using Extrusion and Their Application in Plant-Based Meat - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/369933725_Physico-Chemical_Properties_and_Texturization_of_Pea_Wheat_and_Soy_Proteins_Using_Extrusion_and_Their_Application_in_Plant-Based_Meat](https://www.researchgate.net/publication/369933725_Physico-Chemical_Properties_and_Texturization_of_Pea_Wheat_and_Soy_Proteins_Using_Extrusion_and_Their_Application_in_Plant-Based_Meat)  
-51. Impacts of protein quantity and distribution on body composition - PMC - NIH, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11099237/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11099237/)  
-52. Food-First Approach to Enhance the Regulation of Post-exercise Skeletal Muscle Protein Synthesis and Remodeling - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6445816/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6445816/)  
-53. Synthesis of findings from 29 studies that support or refute the... - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/figure/Synthesis-of-findings-from-29-studies-that-support-or-refute-the-leucine-trigger_fig2_353082939](https://www.researchgate.net/figure/Synthesis-of-findings-from-29-studies-that-support-or-refute-the-leucine-trigger_fig2_353082939)  
-54. The role of protein hydrolysates for exercise-induced skeletal muscle recovery and adaptation: a current perspective - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC8061049/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8061049/)  
-55. Achieving Optimal Post-Exercise Muscle Protein Remodeling in Physically Active Adults through Whole Food Consumption - PMC, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5852800/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5852800/)  
-56. 13 Leucine-Rich Foods That May Help Trigger Muscle Growth and Repair - Peloton, accessed March 29, 2026, [https://www.onepeloton.com/blog/leucine-rich-foods](https://www.onepeloton.com/blog/leucine-rich-foods)  
-57. Isolated Leucine and Branched-Chain Amino Acid Supplementation for Enhancing Muscular Strength and Hypertrophy - Human Kinetics Journals, accessed March 29, 2026, [https://journals.humankinetics.com/downloadpdf/journals/ijsnem/31/3/article-p292.pdf](https://journals.humankinetics.com/downloadpdf/journals/ijsnem/31/3/article-p292.pdf)  
-58. How Protein Supplements Influence Weight Loss Management - Centro Global de Ciudades, accessed March 29, 2026, [https://globalcitieshub.org/en/gmfeaturesv/Protein-supplements-weight-loss](https://globalcitieshub.org/en/gmfeaturesv/Protein-supplements-weight-loss)  
-59. Podcast Episode 203: Protein in Perspective: Muscle-Centric Health - Dr. Donald Layman, accessed March 29, 2026, [https://soundbitesrd.com/podcast-episode-203-protein-in-perspective-muscle-centric-health-dr-donald-layman/](https://soundbitesrd.com/podcast-episode-203-protein-in-perspective-muscle-centric-health-dr-donald-layman/)  
-60. © 2022 Kevin Johannes Maria Paulussen - IDEALS, accessed March 29, 2026, [https://www.ideals.illinois.edu/items/126887/bitstreams/414573/data.pdf](https://www.ideals.illinois.edu/items/126887/bitstreams/414573/data.pdf)  
-61. Study Finds Specific Form of Leucine to Have Superior Benefits - Nutraceuticals World -, accessed March 29, 2026, [https://www.nutraceuticalsworld.com/breaking-news/study-finds-specific-form-of-leucine-to-have-superior-benefits/](https://www.nutraceuticalsworld.com/breaking-news/study-finds-specific-form-of-leucine-to-have-superior-benefits/)  
-62. Whole eggs better for muscle building and repair than egg whites | ScienceDaily, accessed March 29, 2026, [https://www.sciencedaily.com/releases/2017/12/171220122054.htm](https://www.sciencedaily.com/releases/2017/12/171220122054.htm)  
-63. PROTEIN-CONTAINING FOOD IS MORE THAN THE SUM OF ITS CONSTITUENT AMINO ACIDS FOR POST-EXERCISE MUSCLE ANABOLIC POTENTIAL, accessed March 29, 2026, [https://www.gssiweb.org/docs/default-source/sse-docs/burd_sse_194_v6.pdf?sfvrsn=2](https://www.gssiweb.org/docs/default-source/sse-docs/burd_sse_194_v6.pdf?sfvrsn=2)  
-64. Advances in the physiology of gastric emptying - PMC - NIH, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6850045/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6850045/)  
-65. The role of food structure in gastric-emptying rate, absorption and metabolism Proceedings of the Nutrition Society - White Rose Research Online, accessed March 29, 2026, [https://eprints.whiterose.ac.uk/id/eprint/203560/1/the-role-of-food-structure-in-gastric-emptying-rate-absorption-and-metabolism.pdf](https://eprints.whiterose.ac.uk/id/eprint/203560/1/the-role-of-food-structure-in-gastric-emptying-rate-absorption-and-metabolism.pdf)  
-66. Soft Tribology and Its Relationship With the Sensory Perception in Dairy Products: A Review, accessed March 29, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9161289/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9161289/)  
-67. A Systematic Approach to Understand Wine Astringency and Mouthfeel - UQ eSpace - The University of Queensland, accessed March 29, 2026, [https://espace.library.uq.edu.au/view/UQ:7c555f7/s4469390_phd_thesis.pdf](https://espace.library.uq.edu.au/view/UQ:7c555f7/s4469390_phd_thesis.pdf)  
-68. A study of saliva lubrication using a compliant oral mimic | Request PDF - ResearchGate, accessed March 29, 2026, [https://www.researchgate.net/publication/330606882_A_study_of_saliva_lubrication_using_a_compliant_oral_mimic](https://www.researchgate.net/publication/330606882_A_study_of_saliva_lubrication_using_a_compliant_oral_mimic)  
-69. Use of Microcalorimetry to Evaluate Hardening Reactions in Protein Bars During Accelerated Storage - BYU ScholarsArchive, accessed March 29, 2026, [https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=11221&context=etd](https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=11221&context=etd)
+Report E formalizes protein fortification as a **macro-density and structural-burden engineering problem** inside Volume 2. Raising protein concentration (`C_p`) displaces lipids and carbohydrates, escalating hydration demand, viscosity, premature thermal gelation, syneresis, oral tribological friction (chalkiness and astringency), and storage hardening in bars and chilled gels. Report E compiles muscle-gain, cutting/recomposition, satiety, bariatric small-volume, general protein-fortified, and performance-recovery modes onto explicit biopolymer physics: accurate protein storage fractions and denaturation thresholds (`T_d`), isoelectric solubility margins (`pI`), leucine-trigger serving geometry, whole-food matrix synergy, oral tribology fixes, bar-hardening inhibition, and symptom-first diagnostics (`E-HPS`).
 
 ---
+
+## 2. Inherited Foundations
+
+Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **Report D** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
+
+---
+
+## 3. The Constraint Compiler Layer: Mapping High-Protein Operating Modes
+
+| Operating Mode | Constraint Vector | Allowed Structural Primitives | High-Risk Failure Zones | Retrieval Synonyms |
+|---|---|---|---|---|
+| **Muscle Gain / Hypertrophy** | High absolute protein per meal (typically ~30–45 g); leucine threshold ~2.5–3.0 g/serving; energy density unconstrained; strong whole-food matrix synergy. | Intact animal proteins, whole eggs, dairy matrices, rapid whey isolates, complementary plant blends, emulsified fats. | Excessive fiber/volume triggering premature fullness before calorie targets; digestive heaviness. | bodybuilding, muscle gain, lean mass, bulking, anabolic, macro-friendly. |
+| **Cutting / Recomposition** | Maximize protein per kcal; high satiety via viscosity and volume; retain moisture while fat and starch drop sharply. | Lean muscle cuts (precision thermal control), micellar casein, egg white, high-WHC plant isolates, pseudoplastic hydrocolloids, aerated foams. | Severe dryness, rubbery chew fatigue, astringent palate friction, chalky shakes. | cutting, recomposition, fat loss, lean high-protein, macro-controlled. |
+| **Satiety / Appetite Control** | High protein + high volume + high chyme viscosity; delayed gastric emptying. | Casein/acid-coagulating proteins, protein–soluble-fiber networks, intact solid food matrices, weak hydrogels. | GI bloat from excess fiber, rubbery over-set gels, foam collapse. | satiety, filling, weight-management, hunger-control, high-protein-high-fiber. |
+| **Bariatric / Small-Volume** | High protein delivery within strict small gastric pouch volumes (~60–120 mL / 2–4 oz progressive portions); soft/moist textures; low simple-sugar osmolarity (dumping prevention). | Soluble whey/milk isolates (shakes >75%–85% protein kcal), moist tenderized/minced lean proteins, smooth high-protein yogurts/custards. | Dry fibrous meat impaction, premature thermal gelling, osmotic dumping syndrome from simple sugars/polyols, astringency. | bariatric-compatible, sleeve-friendly, small-volume, soft high-protein. |
+| **General Protein-Fortified** | Moderate `C_p` boost with minimal sensory disruption to familiar bakes, sauces, or desserts. | Native/microparticulated whey, blended casein–whey, neutralized plant isolates, soluble collagen (paired with complete proteins). | Grittiness, rapid Maillard scorching, rubbery crumb, beany/sulfurous off-notes. | protein-fortified, stealth-protein, high-protein baking, boosted. |
+| **Performance Recovery** | Rapid amino acid bioavailability, fluid/electrolyte co-delivery, low gastric drag around training. | Low-viscosity whey isolate/hydrolysate dispersions, leucine-fortified dairy/plant recovery drinks, co-formulated simple carbs. | Over-thickened casein shakes delaying gastric clearance; bitter peptide aftertaste in hydrolysates. | post-workout, recovery shake, refueling, endurance-recovery. |
+
+---
+
+## 4. Phase-State Framing of High-Protein Food Classes
+
+- **Protein Shake:** Colloidal dispersion of hydration-limited particulates; vulnerable to gravitational settling, chalkiness (>20–30 µm undissolved particles), and delayed hydrocolloid thickening.
+- **Protein Pudding / Custard:** Weak protein–starch or protein–hydrocolloid gel stabilized by non-covalent cross-links; vulnerable to refrigerated retrogradation firming and syneresis.
+- **Strained / High-Protein Yogurt:** Acid-set particulate casein gel near `pI ≈ 4.6`; vulnerable to over-acidification whey purge.
+- **Protein Bread / Pancake:** Gas-expanded composite solid under heavy thermosetting load; demands synchronized leavening expansion before protein denaturation locks the crumb.
+- **Protein Bar:** Low-moisture amorphous/semi-amorphous composite (`a_w ≈ 0.55–0.65`); chronically vulnerable to storage hardening via moisture migration, disulfide/hydrophobic aggregation, and Maillard cross-linking.
+- **Lean Muscle Entrée:** Anisotropic myofibrillar composite facing rapid WHC collapse if core temperature crosses actin denaturation (74–82°C terrestrial / 70–75°C fish).
+- **High-Protein Frozen Dessert:** Low-fat, high-solids frozen emulsion with shifted freezing curve; prone to icy coarseness, air-cell shrinkage, and gummy melt.
+
+---
+
+## 5. Protein Material Classes and Processing States
+
+Formulation routing depends on **Water-Holding Capacity (WHC)**, **Oil-Holding Capacity (OHC)**, **isoelectric point (`pI`)**, **denaturation temperature (`T_d`)**, **gelation concentration (`C₀`)**, and **essential amino acid (EAA) / leucine geometry**:
+
+- **Whey Protein (WPC, WPI, WPH):** Highly soluble globular dairy proteins—primarily **β-lactoglobulin** (`T_d ≈ 70–78°C`) and **α-lactalbumin** (`T_d ≈ 62–65°C`), forming strong irreversible heat-set disulfide gels across **75–85°C** at `C₀ ≈ 7%–10%`. Exceptional leucine density (~10%–12%) and rapid gastric emptying; major risk of dry, rubbery toughening in hot bakes if unbuffered.
+- **Micellar Casein & Milk Protein Isolate (MPI):** Heat-stable phosphoprotein micelles that resist simple thermal gelling but precipitate/coagulate cleanly near `pI ≈ 4.6` (and inside gastric acid at pH ~2.0, forming a slow-digesting clot). Huge WHC and thick creamy body—ideal for puddings, baking softness (blended with whey), and sustained satiety; risky in thin recovery shakes.
+- **Egg White (Albumen):** Gold-standard foam and rigid heat-set scaffold (`C₀ ≈ 3%–5%`). **Ovotransferrin** sets around **~61–65°C** while **ovalbumin** sets around **~80–84°C**, giving staged structural lift in bakes; high thermal exposure releases hydrogen sulfide off-notes.
+- **Collagen Peptides & Gelatin:** Highly soluble structural proteins rich in glycine, proline, and hydroxyproline, but **lacking tryptophan** (DIAAS = 0 as a sole protein) and very low in leucine. Gelatin creates thermoreversible cold-set gels (melting ~30–35°C) with unmatched gloss and lubricity; hydrolyzed collagen peptides add non-gelling body. Always pair with a complete, leucine-rich protein when anabolic support is the goal.
+- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following Report A/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
+- **Soy Protein (Concentrate & Isolate):** Globular storage proteins predominantly **glycinin (11S)** and **β-conglycinin (7S)** (`pI ≈ 4.5–4.8`, `T_d ≈ 75–90°C`, `C₀ ≈ 8%–12%`). High WHC/OHC, strong emulsification and heat-set gelation, solid EAA/leucine profile (~8%); watch for beany lipoxygenase off-notes and astringency.
+- **Pea & Pulse Proteins (Pea, Fava, Chickpea):** Globular legume proteins predominantly **legumin (11S)** and **vicilin/convicilin (7S)** (`pI ≈ 4.5–5.0`, pea `C₀ ≈ 12%–20%`). Commercial isolates often carry lower solubility due to extraction-induced partial denaturation, increasing chalkiness risk; require generous hydration, shear, and pH/ionic tuning.
+- **Wheat Gluten:** Insoluble viscoelastic prolamin/glutelin network (`pI ≈ 5.5–7.5`) prized for chew and gas retention in high-protein breads and seitan, but low in **lysine**—functions as a mechanical scaffold paired with lysine-rich dairy, egg, or legume proteins.
+- **Rice, Potato, and Precision-Fermented Proteins:** Rice protein is highly hydrophobic/insoluble with strong disulfide stability (poor alone in shakes, yet valuable for *slowing* thermodynamic hardening in protein bars); precision-fermented dairy/egg proteins replicate animal functional curves without livestock inputs where permitted and labeled accurately.
+
+---
+
+## 6. Macronutrient Displacement Physics & Substitution Graphs
+
+Elevating `C_p` necessarily crowds out fat, sugar, starch, and free water. Engineer by the **lost physical function**:
+
+| Displaced Component | Structural Consequence | Replacement Mechanism | Control Notes |
+|---|---|---|---|
+| **Fat displaced** | Loss of oral lubricity, aroma buffering, and crumb tenderness; brittle emulsions. | Microparticulated whey protein (MWP), shear-thinning hydrocolloids, yogurt/purees, gelatin, controlled dispersed fat droplets. | Restore boundary lubrication along the Stribeck curve so protein does not feel chalky/astringent. |
+| **Sugar displaced** | Loss of sweetness, humectancy, browning, and glass plasticity; rapid bar hardening. | D-Allulose, non-reducing polyols (erythritol), soluble prebiotic fibers (where FODMAP-safe). | Polyols compete with proteins for hydration; pre-hydrate powders before binding syrups. |
+| **Starch / Flour displaced** | Loss of crumb bulk, gas retention, and soft gelatinized matrix. | Blend casein + whey (or plant isolate + starch/fiber/psyllium), egg albumen foam, 1.5–2.0× chemical leavening lift. | Match protein thermal-set temperature to leavening gas peak so batter rises before locking. |
+| **Free Water displaced** | Unhydrated powder grit (>20–30 µm), dry/tough crumb, paste drift. | Exponential hydration recalibration, staged pre-soaking, high shear, warm dispersion (below `T_d`). | **Shakes are hydration problems before they are flavor problems.** |
+
+### Default Structural Substitution Paths
+- **Pure Whey Isolate in Baking →** Swap 30%–50% of whey for **micellar casein or milk protein blend** (casein softens crumb and retains water without turning rubbery like 100% whey).
+- **Dry Lean Poultry / Pork in Cutting Mode →** Apply equilibrium brining (1%–2% NaCl increases myofibrillar charge repulsion and WHC) + precision thermal control (sous-vide poultry breast 63–65°C pasteurized per `A-SAF`, pork tenderloin 58–60°C) + viscous emulsified glaze.
+- **Hardening Whey Protein Bar →** Replace 25%–50% of soluble WPI with **partially hydrolyzed or lower-solubility/cross-linked proteins (calcium caseinate, rice protein, soy crisps)**, swap reducing sugars (glucose/fructose syrups) for **non-reducing humectants** (glycerin/maltitol-free polyol or allulose checked for Maillard), and coat/buffer with a thin lipid barrier.
+
+---
+
+## 7. Protein Quality, Digestibility, and Satiety Kinetics
+
+- **The Leucine Trigger & Serving Geometry:** Acute stimulation of muscle protein synthesis (MPS) via mTORC1 typically plateaus around **~2.5–3.0 g leucine per meal** (~25–30 g high-leucine whey/dairy/meat/egg protein, or ~35–45 g of lower-leucine single-source plant proteins or complementary plant blends). Emerging acute human trials also suggest peptide-bound leucine (e.g., dileucine / hydrolysates) may elicit faster postprandial kinetics than free crystalline leucine, though total daily protein adequacy and resistance training remain the dominant long-term drivers (Morton et al., 2018).
+- **Whole-Food Matrix Synergy vs. Isolate Speed:** Controlled human trials (e.g., whole eggs vs. isonitrogenous egg whites; van Vliet et al., 2017) demonstrate that intact whole-food matrices can stimulate greater post-exercise MPS than isolated fractions at matched protein dose—making intact whole foods primary for *Muscle Gain* and *Satiety*, while fast-clearing soluble isolates excel in *Performance Recovery* and *Bariatric liquid* stages where gastric speed or tiny volume is decisive.
+- **Gastric Emptying & Acid Coagulation:** The stomach empties energy at roughly **1–4 kcal/min**. Liquid whey shakes clear rapidly (transient fullness), whereas solid meat/egg matrices and acid-coagulating **casein** (clotting at gastric pH ~2.0) or protein–viscous-fiber networks delay duodenal transit and sustain CCK/GLP-1/PYY satiety for 3–6 hours.
+
+---
+
+## 8. Sensory Compensation and Temporal Stability
+
+### Oral Tribology: Fixing Chalkiness, Astringency, and Off-Notes
+- **Chalkiness:** Caused by insoluble, under-hydrated particulates exceeding oral tactile thresholds (**~20–30 µm** for hard particles). *Fix:* Pre-hydrate in warm liquid (below `T_d`), apply high-shear blending, keep pH safely away from `pI` (pH 6.5–7.5 or acidic <3.5 for clear whey), or smooth particle drag with soluble fiber/pectin/fat droplets.
+- **Astringency:** Positively charged or hydrophobic free proteins precipitate negatively charged salivary mucins, stripping the oral lubricating film and raising boundary friction. *Fix:* Add dispersed fat droplets, MWP, shear-thinning hydrocolloids, or buffer pH away from maximal mucin binding.
+- **Aroma Suppression & Bitter Peptides:** High `C_p` binds volatile carbonyls and masks aromatics; extensive enzymatic hydrolysates expose bitter hydrophobic peptides. *Fix:* Scale vanilla/cocoa/spice aromatics 1.5–2.0×, use trace sodium (`Na⁺`) to suppress bitterness perceptually, blend sweeteners to truncate linger, and avoid over-hydrolyzed isolates unless needed clinically.
+
+### Storage Degradation Physics
+- **Protein Bar Hardening:** Driven by three coupled mechanisms (Zhou, Liu, & Labuza, 2008): (1) moisture migration from higher-`a_w` protein domains into hygroscopic syrups (shifting protein across `T_g` into glass), (2) slow intermolecular disulfide/hydrophobic aggregation, and (3) Maillard cross-linking between reducing sugars and lysine residues.
+- **Chilled Gel & Shake Drift:** Protein puddings tighten significantly over 24–48 h refrigeration via starch retrogradation and hydrogen bonding; hydrocolloid-thickened shakes hydrate progressively and turn pasty if mixed hours before service. Adjust initial target viscosity downward for chilled-hold products.
+
+---
+
+## 9. Symptom-First Failure Diagnostics and Cross-Coupling Matrix
+
+| Symptom | Governing Mechanism | High-Probability Causes | Control Fix |
+|---|---|---|---|
+| **Rubbery, dry protein pancakes / muffins** | Rapid whey β-lactoglobulin disulfide gelation without lipid/starch disruption. | 100% WPI replacing flour; over-baking past 80°C; zero fat or casein buffer. | Blend 50:50 casein + whey (or add Greek yogurt/puree/oil); raise chemical leavening 1.5×; pull at lower internal temp. |
+| **Chalky, gritty protein shake** | Undissolved particles >20–30 µm or protein precipitation near `pI` (4.5–5.0). | Acidic fruit/coffee mixed directly into plant/casein isolate; low shear; insufficient water. | Pre-hydrate powder in neutral warm water under high shear; buffer pH away from 4.5–5.0; add 0.1%–0.2% xanthan/pectin. |
+| **Rock-hard protein bar after 2 weeks** | Moisture migration + disulfide aggregation + Maillard cross-linking. | High soluble WPI + reducing sugar syrup (honey/glucose/fructose). | Swap part of WPI for calcium caseinate/rice protein/soy crisps; use non-reducing humectants; match `a_w` across phases. |
+| **Split high-protein custard** | Rapid protein aggregation past `T_d` without starch chaperone. | Boiling past 80–85°C; direct high heat without tempering. | Add 1%–2% starch chaperone; cook gently via bain-marie or sous-vide ≤80°C; shear smoothly on chill. |
+| **Weeping high-protein yogurt** | Over-acidification below `pI` (~4.6) contracts casein curd. | Over-long warm incubation; low total solids. | Rapid-chill immediately at target pH 4.5–4.6; pre-heat milk base (85–90°C) before culturing to co-denature whey onto casein; add pectin/starch. |
+| **Foaming failure in protein whip** | Interfacial film rupture by trace lipids or over-denatured rigid protein. | Residual oil on bowl/whisk; harsh spray-dried isolate lacking interfacial flexibility. | Degrease gear completely; use native albumen or native WPI; lock drainage with 0.1%–0.2% xanthan + mild acid. |
+
+### Cross-Coupling Matrix
+- **Protein Loading (`C_p ↑`)** → Structure & satiety ↑ + hydration demand ↑↑ + chalkiness/rubbery risk ↑ + aroma suppression ↑.
+- **Fat Reduction** → Protein-per-kcal ↑ + oral friction/astringency ↑ + tenderness ↓ + aroma persistence ↓.
+- **Cold Storage** → Hydrogen-bond gel tightening ↑ + starch retrogradation ↑ + protein-bar hardening ↑.
+- **Acid Addition (`pH → 4.5–5.0`)** → Tang ↑ + casein/legume `pI` precipitation/curdling ↑↑.
+
+---
+
+## 10. Assistant Imitation Patterns (Before / After)
+
+### Pattern 1: Rescuing Rubbery Protein Muffins
+- **User:** *"I swapped half the flour in my blueberry muffins for unflavored whey protein isolate, and they came out like dry bath sponges."*
+- **Naive (Bad):** *"Whey protein can dry out baked goods—try adding an extra egg and baking them a couple minutes less."*
+- **Canon-Governed (`E-HPS`):** *"Adding another egg white actually makes this worse—both **whey isolate** (β-lactoglobulin sets irreversibly ~75–85°C) and egg albumen are rigid thermosetting proteins that weld together into a rubbery network once starch and fat are displaced. Fix the displacement physics: **(1)** swap half or all of the whey isolate for a **casein-whey blend** (micellar casein stays soft and water-binding under oven heat instead of rubberizing), **(2)** raise hydration (+15%–25%) and add a moisture/lubricity buffer (Greek yogurt, fruit puree, or oil), **(3)** boost baking powder ~1.5× to lift the heavier protein mass, and **(4)** pull right at ~90–93°C internal temp rather than over-baking."*
+
+### Pattern 2: Distinguishing Pea vs. Soy Protein Physics in a Shake
+- **User:** *"I switched my smoothie from soy isolate to pea isolate and added lemon and berries—now it tastes chalky and separates."*
+- **Naive (Bad):** *"Pea protein just has a stronger taste than soy—try adding more berries or sweetener to cover it up."*
+- **Canon-Governed (`E-HPS`):** *"Two physical mechanisms just collided: **(1)** pea's **legumin/vicilin** globulins sit at minimal solubility right at their **isoelectric point (`pI ≈ 4.5–5.0`)**—adding lemon and berries drove the pH straight into precipitation; **(2)** commercial pea isolates carry higher insoluble particulate fractions (>20–30 µm oral chalk threshold) than soy. Fix: pre-hydrate the pea isolate in neutral cold/warm water under high shear first, keep the shake base neutral or buffer acidity lightly (or shift to a clear acid-soluble whey/hydrolysate if dairy is allowed), and add 0.15%–0.2% xanthan or soluble pectin to coat particulates and hold suspension."*
+
+---
+
+## 11. Compact RAG-Ready Artifact (`E-HPS`)
+
+```yaml
+canon_id: E-HPS
+artifact: High_Protein_Structural_Burden_Record
+tier: 2_constraint_compiler
+fields:
+  operating_mode: "<muscle_gain | cutting | satiety | bariatric | general_fortified | performance_recovery>"
+  protein_class_profile: "<whey_Td_65-78C | casein_pI_4.6 | albumen | soy_11S_7S | pea_legumin_vicilin | collagen_incomplete>"
+  leucine_serving_target: "~2.5-3.0g leucine/meal (~25-30g whey/animal or ~35-45g plant/blended); pair collagen with complete protein"
+  hydration_and_pI_margin: "Recalibrate WHC before flavoring; hold pH away from pI (4.5-5.0) unless acid-gelling"
+  tribology_fix: "Eliminate >20-30um grit via pre-hydration/shear; counter mucin astringency with dispersed fat/MWP/xanthan"
+  storage_control: "Block bar hardening via non-reducing humectants + partial insoluble/caseinate blend; account for chill thickening"
+```
+
+---
+
+## 12. Boundary Discipline
+
+- **Renal & Hepatic Clinical Limits:** Elevated protein intakes suitable for healthy active adults can be contraindicated in individuals with **chronic kidney disease (CKD)** or specific metabolic/urea-cycle disorders. Never prescribe medical protein targets for renal patients.
+- **Post-Bariatric Surgical Protocols:** Bariatric progression (clear liquids → full liquids → pureed → soft → regular solids) and dumping-syndrome risk require direct oversight by the surgical bariatric dietitian; use this report strictly to optimize texture softness, hydration, and low-osmolarity formulation *within* clinician-cleared stages.
+
+---
+
+## 13. Source Conflict and Engineering Tradeoff Map
+
+- **Fast Isolate Kinetics (Whey / Hydrolysates) vs. Whole-Food Matrix Synergy:** Rapid isolates optimize small-volume bariatric tolerance and acute peri-workout absorption, while intact whole-food matrices optimize sustained satiety, micronutrients, and prolonged MPS accretion. *Resolution:* Route explicitly by Operating Mode (`Performance Recovery` / `Bariatric` → soluble isolates; `Muscle Gain` / `Satiety` → intact whole-food bases).
+- **Whey Anabolic Density vs. Baking Softness:** Pure whey maximizes leucine density per gram yet creates the harshest, driest baked crumb. *Resolution:* Use **casein-dominant blends** for heat-processed bakes/puddings and reserve pure whey for unheated or gently warmed dispersions.
+
+---
+
+## 14. Doctrine Capsule
+
+1. **Protein density displaces other functions**—always rebuild the fat, starch, sugar, and water work it pushed out.
+2. **Shakes are hydration and `pI` problems before they are flavor problems**—keep liquid proteins away from pH 4.5–5.0 unless acid-gelling.
+3. Know your fractions: **soy = glycinin/β-conglycinin**, **pea = legumin/vicilin**, **whey = β-lactoglobulin/α-lactalbumin** (`T_d ≈ 62–78°C`).
+4. **Whey sets hard and rubbery in ovens**; blend with micellar casein, moisture buffers, and extra leavening for tender bakes.
+5. **Collagen adds gloss and body, then asks a complete protein to finish the anabolic job** (zero tryptophan, minimal leucine).
+6. **Chalkiness is >20–30 µm particulate tribology; astringency is salivary-mucin stripping**—fix both mechanically and with boundary lubricants.
+7. **Bars harden because proteins keep cross-linking and losing water**—avoid reducing sugars and dilute pure WPI with caseinate/rice protein.
+8. **Satiety is matrix mechanics** (solid chew, gastric acid clotting, chyme viscosity), not just a protein gram count on a label.
+
+---
+
+## 15. What Report E Gives the Canon
+
+Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. Report F completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
+
+---
+
+## Primary Anchor Bibliography
+
+- Belitz, H.-D., Grosch, W., & Schieberle, P. (2009). *Food Chemistry* (4th revised and extended ed.). Springer.
+- Damodaran, S., & Parkin, K. L. (Eds.). (2017). *Fennema's Food Chemistry* (5th ed.). CRC Press.
+- Day, L., Cakebread, J. A., & Loveday, S. M. (2022). "Food proteins from animals and plants: Differences in the nutritional and functional properties." *Trends in Food Science & Technology*, 119, 428–442. Elsevier.
+- Food and Agriculture Organization of the United Nations (FAO). (2013). *Dietary Protein Quality Evaluation in Human Nutrition* (FAO Food and Nutrition Paper 92). FAO.
+- Mechanick, J. I., Apovian, C., Brethauer, S., et al. (2020). "Clinical Practice Guidelines for the Perioperative Nutrition, Metabolic, and Nonsurgical Support of Patients Undergoing Bariatric Procedures — 2019 Update." *Surgery for Obesity and Related Diseases*, 16(2), 175–247. Elsevier.
+- Morton, R. W., Murphy, K. T., McKellar, S. R., Schoenfeld, B. J., Henselmans, M., Helms, E., Aragon, A. A., Devries, M. C., Banfield, L., Krieger, J. W., & Phillips, S. M. (2018). "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults." *British Journal of Sports Medicine*, 52(6), 376–384. BMJ Publishing Group.
+- Phillips, S. M., & Van Loon, L. J. C. (2011). "Dietary protein for athletes: From requirements to optimum adaptation." *Journal of Sports Sciences*, 29(Suppl. 1), S29–S38. Taylor & Francis.
+- van Vliet, S., Shy, E. L., Abou Sawan, S., Beals, J. W., West, D. W. D., Skinner, S. K., Ulanov, A. V., Li, Z., Paluska, S. A., Parsons, C. M., Moore, D. R., & Burd, N. A. (2017). "Consumption of whole eggs promotes greater stimulation of postexercise muscle protein synthesis than consumption of isonitrogenous amounts of egg whites in young men." *The American Journal of Clinical Nutrition*, 106(6), 1401–1412. American Society for Nutrition.
+- Zhou, P., Liu, X., & Labuza, T. P. (2008). "Effects of moisture-induced whey protein aggregation on protein conformation, the state of water molecules, and the microstructure and texture of high-protein-containing matrix." *Journal of Agricultural and Food Chemistry*, 56(12), 4534–4540. American Chemical Society.
