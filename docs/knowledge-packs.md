@@ -1,53 +1,74 @@
+---
+title: Knowledge Packs
+description: Verified pack sizes, canonical source authority, and upload format selection for Stunspot's Guide to Gastronomic Engineering.
+---
+
 # Knowledge Packs — Stunspot's Guide to Gastronomic Engineering
 
 The repository contains three operational corpus formats representing the exact same **v1.1** canon, optimized for different upload, retrieval, and reading workflows.
 
-The canonical individual reports live in `knowledge-packs/by-report/`. The compiled packs and omnibus are deterministically compiled from those source reports with exact verbatim inclusion parity.
+**Canonical source authority:** The 10 individual reports in [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/tree/main/knowledge-packs/by-report) are canonical. The compiled packs and omnibus are derived packaging copies deterministically compiled from those source reports with exact verbatim inclusion parity. If a compiled pack or omnibus ever disagrees with a source report, the file in `knowledge-packs/by-report/` wins. Avoid indexing multiple pack tiers together unless deduplication is enabled.
+
+Non-Git users can also [download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/releases/latest) directly.
 
 ---
 
 ## Recommended Default
 
-Use the **compiled packs** unless you have a specific reason not to.
+Use the **compiled packs** (`3 files, 258 KB total`) unless you have a specific reason not to.
 
-They are the best default for AI Projects, RAG workspaces, NotebookLM-style tools, and long-context systems with file-count limits. Three grouped volumes preserve the major canon arcs while avoiding both extremes: ten separate uploads or one large single file.
+They are the best default for AI Projects, RAG workspaces, NotebookLM-style tools, and long-context systems with file-count limits. Three grouped volumes preserve the major canon arcs while avoiding both extremes: ten separate uploads or one single file.
 
 ---
 
 ## Format Selection Matrix
 
-| Pack Type | Files | Path | Best Use | Trade-Off |
-|---|---:|---|---|---|
-| Source reports | 10 | `knowledge-packs/by-report/` | Precise retrieval, selective upload, exact citation, editing, and inspection. | More files to manage; requires better routing. |
-| Compiled packs | 3 | `knowledge-packs/compiled-packs/` | Recommended default: grouped coverage with manageable file count. | Less granular than source reports. |
-| Omnibus | 1 | `knowledge-packs/omnibus/` | One-file import, local archive, whole-corpus search, strong long-context systems. | Large single file; weaker pinpoint lookup in some tools. |
+| Pack Type | Files | Verified Size | Path | Best Use | Trade-Off |
+|---|---:|---|---|---|---|
+| **Source reports** *(Canonical authority)* | 10 | **257 KB** total (`21 KB–36 KB` each) | [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/tree/main/knowledge-packs/by-report) | Precise retrieval, selective upload, exact citation, editing, and inspection. | More files to manage; requires better routing. |
+| **Compiled packs** *(Recommended default)* | 3 | **258 KB** total (`72 KB–112 KB` each) | [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/tree/main/knowledge-packs/compiled-packs) | Recommended default: grouped coverage with manageable file count. | Less granular than individual source reports. |
+| **Omnibus** | 1 | **258 KB** | [`knowledge-packs/omnibus/`](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/tree/main/knowledge-packs/omnibus) | One-file import, local archive, whole-corpus search, strong long-context systems. | Large single file; weaker pinpoint lookup in some tools. |
 
 ---
 
-## Source Reports (`knowledge-packs/by-report/`)
+## Use and Recovery
+
+1. **Choose the smallest unit that covers your task.** Check your platform's file-size, file-count, and privacy limits before uploading.
+2. **Confirm clean ingestion.** Verify that the workspace accepted the entire file without silent truncation.
+3. **Run a quick retrieval probe.** Test stacked-constraint routing (for example, keto + low-FODMAP + celiac garlic soup with inulin, hing, and counter-stored garlic oil) and verify the response applies `J-DMB`, `I-AFS`, `A-SAF`, and `D-GLC`.
+4. **Recover cleanly if upload or retrieval degrades:**
+   - Upload rejected or truncated → step down **Omnibus (`258 KB`) → Compiled Packs (`72 KB–112 KB`) → Individual Source Reports (`21 KB–36 KB`)**.
+   - Model falls back to generic cooking advice → narrow loaded files to 1–2 relevant reports and name the target Canon ID in your prompt.
+   - Duplicate citations appear → remove overlapping pack tiers so only **one** format is indexed.
+
+For the full loading procedure, starter instructions, and troubleshooting table, see [How to Use This Canon](./how-to-use-this-canon.md).
+
+---
+
+## Source Reports (`knowledge-packs/by-report/`, 10 files, 257 KB)
 
 Choose individual source reports when building metadata-tagged vector stores, auditing one domain at a time, or loading a narrow specialty constraint:
 
-- [A. Strategic Formulation Modules in Food Physics](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md) (`A-FPL`, `A-SAF`)
-- [B. A Closed-Loop Architecture for Culinary Formulation](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md) (`B-CLM`)
-- [C. Experimental Protocols and the Closed-Loop Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md) (`C-EPR`)
-- [D. Low-Carb and Glycemic Control](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/d-low-carb-and-glycemic-control.md) (`D-GLC`)
-- [E. High-Protein Systems Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md) (`E-HPS`)
-- [F. Caloric Density Control and Energy-Diluted Matrix Engineering](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md) (`F-CDE`)
-- [G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md) (`G-WFP`)
-- [H. Plant-Based Systems and Animal-Function Displacement](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md) (`H-PBD`)
-- [I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md) (`I-AFS`)
-- [J. Digestive and Microbiome Modulation Systems](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md) (`J-DMB` + Canon-Wide Execution Layer)
+- [A. Strategic Formulation Modules in Food Physics](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md) (`A-FPL`, `A-SAF`, `31 KB`)
+- [B. A Closed-Loop Architecture for Culinary Formulation](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md) (`B-CLM`, `22 KB`)
+- [C. Experimental Protocols and the Closed-Loop Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md) (`C-EPR`, `21 KB`)
+- [D. Low-Carb and Glycemic Control](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/d-low-carb-and-glycemic-control.md) (`D-GLC`, `24 KB`)
+- [E. High-Protein Systems Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md) (`E-HPS`, `25 KB`)
+- [F. Caloric Density Control and Energy-Diluted Matrix Engineering](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md) (`F-CDE`, `23 KB`)
+- [G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md) (`G-WFP`, `23 KB`)
+- [H. Plant-Based Systems and Animal-Function Displacement](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md) (`H-PBD`, `24 KB`)
+- [I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md) (`I-AFS`, `28 KB`)
+- [J. Digestive and Microbiome Modulation Systems](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md) (`J-DMB` + Canon-Wide Execution Layer, `36 KB`)
 
 ---
 
-## Compiled Packs (`knowledge-packs/compiled-packs/`)
+## Compiled Packs (`knowledge-packs/compiled-packs/`, 3 files, 258 KB)
 
 Recommended default for most model-facing workflows:
 
-1. [Volume 1. A-C — Fundamentals and Worldview](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md)
-2. [Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md)
-3. [Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md)
+1. [Volume 1. A-C — Fundamentals and Worldview](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md) (`74 KB`)
+2. [Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md) (`72 KB`)
+3. [Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md) (`112 KB`)
 
 Recommended model instruction:
 
@@ -57,11 +78,11 @@ Use these compiled packs as the active Gastronomic Engineering (v1.1) knowledge 
 
 ---
 
-## Omnibus (`knowledge-packs/omnibus/`)
+## Omnibus (`knowledge-packs/omnibus/`, 1 file, 258 KB)
 
 Choose the omnibus for local archiving, whole-corpus grep, or strong long-context synthesis:
 
-- [Stunspot's Guide to Gastronomic Engineering — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md)
+- [Stunspot's Guide to Gastronomic Engineering — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/blob/main/knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md) (`258 KB`)
 
 ---
 

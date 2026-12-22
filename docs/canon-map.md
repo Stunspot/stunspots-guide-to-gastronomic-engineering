@@ -1,3 +1,8 @@
+---
+title: Canon Map
+description: Report sequence (A-J), Canon IDs (A-FPL through J-DMB), and pack map for Stunspot's Guide to Gastronomic Engineering.
+---
+
 # Canon Map — Stunspot's Guide to Gastronomic Engineering
 
 *A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use (v1.1).*

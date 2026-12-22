@@ -1,3 +1,8 @@
+---
+title: How to Use This Canon
+description: Reliable loading loop, model instructions, routing table, RAG metadata, and troubleshooting for Stunspot's Guide to Gastronomic Engineering.
+---
+
 # How to Use This Canon
 
 *Stunspot's Guide to Gastronomic Engineering (v1.1)* is built for model-facing use first. Humans can read it as a technical field manual, but its highest-value deployment is as project knowledge, RAG substrate, long-context reference material, or agent doctrine for culinary formulation reasoning.
@@ -10,13 +15,26 @@ The corpus is not a consumer recipe collection. It is a control-language substra
 
 For most AI/RAG systems, start with the **compiled packs** in `knowledge-packs/compiled-packs/`.
 
-| Format | Path | Best For |
-|---|---|---|
-| Source reports | `knowledge-packs/by-report/` | Precise retrieval, selective upload, exact citation, editing, and per-report inspection. |
-| Compiled packs | `knowledge-packs/compiled-packs/` | Recommended default for most systems: three grouped files with coherent coverage. |
-| Omnibus | `knowledge-packs/omnibus/` | One-file import, local archive, or strong long-context/RAG systems. |
+| Format | Files | Size | Path | Best For |
+|---|---:|---|---|---|
+| **Source reports** *(Canonical authority)* | 10 | **257 KB** (`21 KB–36 KB` each) | `knowledge-packs/by-report/` | Precise retrieval, selective upload, exact citation, editing, and per-report inspection. |
+| **Compiled packs** *(Recommended default)* | 3 | **258 KB** (`72 KB–112 KB` each) | `knowledge-packs/compiled-packs/` | Recommended default for most systems: three grouped files with coherent coverage. |
+| **Omnibus** | 1 | **258 KB** | `knowledge-packs/omnibus/` | One-file import, local archive, or strong long-context/RAG systems. |
 
-The individual source reports are canonical. The compiled packs and omnibus are deterministically generated from those reports with exact inclusion parity.
+The individual source reports in `knowledge-packs/by-report/` are canonical. If a derived pack ever disagrees with a source report, the source report wins. Non-Git users can also [download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/releases/latest) directly.
+
+---
+
+## A Reliable Use Loop
+
+Follow this six-step loop to confirm that your AI workspace actually loads and enforces the canon instead of generating generic cooking tips:
+
+1. **Choose the smallest useful unit.** Start with 1–2 source reports (`21 KB–36 KB` each) for a narrow task, or the 3 compiled packs (`258 KB` total) for general formulation work. Upload only **one** pack tier unless your index deduplicates overlapping files.
+2. **Check platform limits and privacy.** Verify your tool's current file-size, file-count, context, retention, and privacy limits before uploading—especially if you plan to enter private medical histories, proprietary commercial formulations, or allergy records.
+3. **Upload and confirm clean ingestion.** Confirm the platform accepted every file completely without silent truncation or formatting errors.
+4. **Frame the task with a starter instruction.** Instruct the model to keep Tier 1 physics (`A-FPL`, `B-CLM`) silent backstage on routine questions, route selectively via Report J's Multi-Constraint Routing Matrix, and enforce the 5-Level Safety Precedence Hierarchy.
+5. **Run the domain smoke test.** Ask: *"I'm making a keto, low-FODMAP, celiac-safe creamy garlic soup—can I thicken it with chicory-root inulin, add 1/2 teaspoon of regular hing powder for garlic flavor, and store homemade chopped garlic in olive oil on the counter?"* Confirm the response cites **Report J (`J-DMB`)**, **Report I (`I-AFS`)**, **Report A (`A-SAF`)**, and **Report D (`D-GLC`)** to flag the room-temp garlic-in-oil botulism hazard, hidden wheat flour in standard commercial hing, and the high-FODMAP fructan collision in chicory-root inulin.
+6. **Verify consequential claims against reality.** Physical ingredient labels, clinical dietetics guidance, calibrated thermometers, and validated pathogen/allergen standards always outrank the canon.
 
 ---
 
@@ -40,16 +58,16 @@ A useful engineering posture is to ask:
 
 ## For AI Projects and Knowledge Uploads
 
-Use the **compiled packs** unless the target system has strong multi-file metadata routing:
+Use the **compiled packs** (`3 files, 258 KB total`) unless the target system has strong multi-file metadata routing:
 
-1. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md`
-2. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md`
-3. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md`
+1. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md` (`74 KB`)
+2. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md` (`72 KB`)
+3. `knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md` (`112 KB`)
 
 Recommended system/project instruction:
 
 ```text
-Use Stunspot's Guide to Gastronomic Engineering (v1.1) as a formulation-physics, safety-envelope, and dietary-constraint knowledge substrate. Keep Tier 1 physics (A-FPL, B-CLM) silent backstage on simple queries, activate only the selective Tier 2 lenses (C-EPR through J-DMB) earned by user constraints, and enforce Tier 3 hard safety gates (I-AFS allergen/celiac, A-SAF pathogen/botulism, clinical boundaries) strictly above texture or flavor preferences. Check Report J's Cross-Report Collision Matrix whenever multiple dietary constraints stack. Preserve report letters and Canon IDs where helpful, and defer clinical, allergen-clearance, and regulatory HACCP decisions to qualified professionals and live physical packaging.
+Use Stunspot's Guide to Gastronomic Engineering (v1.1) as a formulation-physics, safety-envelope, and dietary-constraint knowledge substrate. Keep Tier 1 physics (A-FPL, B-CLM) silent backstage on simple queries, activate only the selective Tier 2 lenses (C-EPR through J-DMB) earned by user constraints, and enforce Tier 3 hard safety gates (I-AFS allergen/celiac, A-SAF pathogen/botulism, clinical boundaries) strictly ahead of texture or flavor preferences. Check Report J's Cross-Report Collision Matrix whenever multiple dietary constraints stack. Preserve report letters and Canon IDs where helpful, and defer clinical, allergen-clearance, and regulatory HACCP decisions to qualified professionals and live physical packaging.
 ```
 
 ---
@@ -83,7 +101,19 @@ Suggested chunk metadata schema:
 
 ## For Long-Context Use
 
-Use the omnibus only when the model preserves report boundaries and table precision across a large file. If the model starts flattening constraint physics into generic cooking tips, switch back to compiled packs or individual source reports.
+Use the omnibus (`258 KB`) only when the model preserves report boundaries and table precision across a large file. If the model starts flattening constraint physics into generic cooking tips, switch back to compiled packs or individual source reports.
+
+---
+
+## Troubleshooting and Recovery
+
+| Symptom | Likely Cause | Recovery Action |
+|---|---|---|
+| **Upload rejected, timed out, or silently truncated** | Platform upload or chunking limit exceeded. | Step down from **Omnibus (`258 KB`)** → **Compiled Packs (`72 KB–112 KB`)** → **Individual Source Reports (`21 KB–36 KB`)**, loading Report J plus only the 1–2 matching dietary reports. |
+| **Model ignores the canon and gives generic recipe advice** | Retrieval missed key constraint tables or broad files diluted focus. | Narrow loaded files to 1–2 relevant reports and name the owning Canon ID (such as `I-AFS`, `D-GLC`, `A-SAF`, or `J-DMB`) directly in your prompt. |
+| **Model repeats identical passages or double-cites rules** | Multiple pack tiers (`by-report/`, `compiled-packs/`, `omnibus/`) were indexed together without deduplication. | Remove overlapping tiers and keep **one** format only. |
+| **Responses turn overly bureaucratic on ordinary cooking questions** | Model dumps every safety table and Canon ID onto simple queries. | Instruct the model to keep Tier 1 physics (`A-FPL`, `B-CLM`) silent backstage and fire Tier 2/3 lenses only when real dietary, allergen, or pathogen constraints are present. |
+| **Canon note differs from a live product label or food-safety rule** | Product reformulation or updated local food code supersedes general reference notes. | Follow the live physical ingredient label, clinical guidance, and current official food code, then [open a correction issue](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/issues/new/choose). |
 
 ---
 

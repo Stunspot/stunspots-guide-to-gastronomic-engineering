@@ -1,5 +1,7 @@
 title: Stunspot's Guide to Gastronomic Engineering
 description: A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use.
+url: "https://stunspot.github.io"
+baseurl: "/stunspots-guide-to-gastronomic-engineering"
 show_downloads: false
 defaults:
   - scope:
