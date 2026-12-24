@@ -271,7 +271,7 @@ fields:
 
 ## 16. What Report A Gives the Canon
 
-Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. Report B elevates these primitives into predictive closed-loop pathway control; Report C turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
+Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. [Report B](#b-a-closed-loop-architecture-for-culinary-formulation) elevates these primitives into predictive closed-loop pathway control; [Report C](#c-experimental-protocols-and-the-closed-loop-architecture) turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
 
 ---
 
@@ -302,19 +302,19 @@ Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-
 
 ## 1. Abstract
 
-Report B converts the physical primitives and diagnostic modules of Report A into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
+Report B converts the physical primitives and diagnostic modules of [Report A](#a-strategic-formulation-modules-in-food-physics) into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
 
 ---
 
 ## 2. Inherited Foundations
 
-Report B builds directly on **Report A** (`A-FPL`, `A-SAF`). Where Report A establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
+Report B builds directly on **[Report A](#a-strategic-formulation-modules-in-food-physics)** (`A-FPL`, `A-SAF`). Where [Report A](#a-strategic-formulation-modules-in-food-physics) establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
 
 ---
 
 ## 3. Expanding the Control Space: From 6D Variables to Predictive Coordinates
 
-Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on Report A's six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
+Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on [Report A](#a-strategic-formulation-modules-in-food-physics)'s six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
 
 - **Temperature (`T`) & Thermal Kinetics:** Governs Arrhenius rate acceleration and discrete macromolecular transitions. Minor temperature shifts near a lipid melting window dramatically alter Solid Fat Content (SFC), shifting both mouthfeel and vapor–condensed-phase volatile partitioning.
 - **Time (`t`) & Extent of Reaction:** Separates instantaneous threshold events (collagen shrinkage at 60–65°C) from slow first-order conversions (collagen-to-gelatin hydrolysis requiring ~3–6 hours at 80–90°C braising temperatures, ~8–12 hours at 70–75°C, or 24–72 hours at 55–60°C sous-vide depending on cut thickness and animal age).
@@ -484,7 +484,7 @@ fields:
 
 ## 16. What Report B Gives the Canon
 
-Report B upgrades Report A's static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. Report C operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
+Report B upgrades [Report A](#a-strategic-formulation-modules-in-food-physics)'s static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. [Report C](#c-experimental-protocols-and-the-closed-loop-architecture) operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
 
 ---
 
@@ -511,13 +511,13 @@ Report B upgrades Report A's static diagnostic primitives into a closed-loop pre
 
 ## 1. Abstract
 
-Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of Report A and the predictive control loops of Report B into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
+Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of [Report A](#a-strategic-formulation-modules-in-food-physics) and the predictive control loops of [Report B](#b-a-closed-loop-architecture-for-culinary-formulation) into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
 
 ---
 
 ## 2. Inherited Foundations
 
-Report C inherits the 6D control variables and safety envelope from **Report A** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **Report B** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
+Report C inherits the 6D control variables and safety envelope from **[Report A](#a-strategic-formulation-modules-in-food-physics)** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **[Report B](#b-a-closed-loop-architecture-for-culinary-formulation)** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
 
 ---
 
@@ -696,7 +696,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding Report A's physical primitives (`A-FPL`, `A-SAF`) and Report B's predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
+Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding [Report A](#a-strategic-formulation-modules-in-food-physics)'s physical primitives (`A-FPL`, `A-SAF`) and [Report B](#b-a-closed-loop-architecture-for-culinary-formulation)'s predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
 
 ---
 

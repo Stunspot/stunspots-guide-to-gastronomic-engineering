@@ -6,11 +6,11 @@ Use the compiled packs unless you have a specific reason not to.
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports | 10 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs | 3 | Recommended default: grouped coverage with lower file count. |
-| Omnibus | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (`by-report/`, OKF v0.3) | 10 (+ `index.md`, `log.md`) | 277 KB | Precise retrieval, selective upload, citation, editing. |
+| Compiled packs (`compiled-packs/`) | 3 | 261 KB | Recommended default: grouped coverage with lower file count. |
+| Omnibus (`omnibus/`) | 1 | 261 KB | One-file import, local archive, or strong long-context/RAG systems. |
 
 ## Source Reports
 
@@ -34,3 +34,8 @@ Use the compiled packs unless you have a specific reason not to.
 ## Omnibus
 
 - [Stunspot's Guide to Gastronomic Engineering — Complete Omnibus](./omnibus/knowledge-gastronomic-engineering-omnibus.md)
+
+## OKF v0.3 Bundle
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md)
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md)

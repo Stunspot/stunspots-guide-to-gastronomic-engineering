@@ -16,7 +16,7 @@ Report D opens **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** by
 
 ## 2. Inherited Foundations
 
-Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **Report A** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **Report B** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **Report C** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
+Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **[Report A](../by-report/a-strategic-formulation-modules-in-food-physics.md)** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **[Report B](../by-report/b-a-closed-loop-architecture-for-culinary-formulation.md)** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **[Report C](../by-report/c-experimental-protocols-and-the-closed-loop-architecture.md)** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
 
 ---
 
@@ -74,7 +74,7 @@ Replacing sucrose and refined starch requires tracking **relative sweetness (`R_
   - Baseline low-carb dough ratio: `M_liquid ≈ (1.0 to 1.3) × M_dry` (exact ratio tuned to nut-flour vs. coconut-flour fraction and egg water mass).
   - *Diagnostic Trim:* Dough tearing dryly under kneading → raise hydration +5–10%; gummy, dense post-bake center → trim hydration −5–10%, extend bake time, and allow 100% cool-down before slicing.
 - **HPMC + Xanthan Synergy:** Combining **Hydroxypropyl Methylcellulose (HPMC)** (thermal-gelling cellulose ether that firms gas-cell walls *during* baking) with **xanthan gum** at a **1:1 ratio (~1.5%–2.5% total flour basis)** maximizes elastic modulus (`G'`) and oven-spring retention while minimizing post-bake brittleness.
-- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to Report J's FODMAP boundary when dining tolerances restrict fructans*.
+- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to [Report J](../by-report/j-digestive-and-microbiome-modulation-systems.md)'s FODMAP boundary when dining tolerances restrict fructans*.
 
 ---
 
@@ -118,7 +118,7 @@ Falling circulating insulin during strict nutritional ketosis accelerates renal 
 | **Burnt exterior / raw interior in keto bake** | D-Allulose ketose drives rapid Maillard/caramelization starting ~110–130°C. | Baking at standard sucrose temperatures (175–190°C). | Drop oven temperature **10–20°C (20–35°F)**, extend bake time, and foil-tent mid-bake. |
 | **Collapsed or gummy low-carb bread** | Weak gas-cell lamellae or over-bound free water in psyllium gel. | Missing HPMC/xanthan thermal set; wrong liquid-to-psyllium ratio; sliced hot. | Pair 1:1 HPMC + xanthan (~2% dry weight) with psyllium; dial hydration ±5–10%; cool 100% before slicing. |
 | **Glycemic spike from "keto" label food** | Hydrolysis of maltitol (GI 35–52), maltodextrin, or refined tapioca starch. | Trusting marketing "net carb" math that subtracts maltitol or soluble tapioca dextrin. | Verify true ingredient chemistry; replace maltitol with allulose/erythritol/stevia and buffer carbs with viscous fiber + protein/fat. |
-| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking Report J FODMAP tolerances). |
+| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking [Report J](../by-report/j-digestive-and-microbiome-modulation-systems.md) FODMAP tolerances). |
 | **Split high-fat keto cream sauce** | Insufficient continuous-phase steric stability against lipid coalescence. | Starch omitted without hydrocolloid or HLB compensation. | Shear in 0.2%–0.3% xanthan gum or egg yolk/lecithin stabilizer; avoid violent boiling. |
 
 ### Cross-Coupling Matrix
@@ -175,7 +175,7 @@ fields:
 ## 13. Source Conflict and Engineering Tradeoff Map
 
 - **Crispness (Erythritol) vs. Soft Chew / Non-Graining (Allulose):** Pure erythritol recrystallizes into crisp cookies (with cooling aftertaste and sandy sauces), while pure allulose stays soft, humectant, and glassy (preventing cookie snap). *Resolution:* Tune the erythritol-to-allulose mass ratio to the target phase—high allulose for caramels/ice cream/chewy bakes, blended ratios for crisp cookies.
-- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **Report J (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
+- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **[Report J](../by-report/j-digestive-and-microbiome-modulation-systems.md) (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
 
 ---
 
@@ -194,7 +194,7 @@ fields:
 
 ## 15. What Report D Gives the Canon
 
-Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. Report E extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
+Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. [Report E](#e-high-protein-systems-constraint-layer) extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
 
 ---
 
@@ -225,7 +225,7 @@ Report E formalizes protein fortification as a **macro-density and structural-bu
 
 ## 2. Inherited Foundations
 
-Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **Report D** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
+Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **[Report D](#d-low-carb-and-glycemic-control)** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
 
 ---
 
@@ -262,7 +262,7 @@ Formulation routing depends on **Water-Holding Capacity (WHC)**, **Oil-Holding C
 - **Micellar Casein & Milk Protein Isolate (MPI):** Heat-stable phosphoprotein micelles that resist simple thermal gelling but precipitate/coagulate cleanly near `pI ≈ 4.6` (and inside gastric acid at pH ~2.0, forming a slow-digesting clot). Huge WHC and thick creamy body—ideal for puddings, baking softness (blended with whey), and sustained satiety; risky in thin recovery shakes.
 - **Egg White (Albumen):** Gold-standard foam and rigid heat-set scaffold (`C₀ ≈ 3%–5%`). **Ovotransferrin** sets around **~61–65°C** while **ovalbumin** sets around **~80–84°C**, giving staged structural lift in bakes; high thermal exposure releases hydrogen sulfide off-notes.
 - **Collagen Peptides & Gelatin:** Highly soluble structural proteins rich in glycine, proline, and hydroxyproline, but **lacking tryptophan** (DIAAS = 0 as a sole protein) and very low in leucine. Gelatin creates thermoreversible cold-set gels (melting ~30–35°C) with unmatched gloss and lubricity; hydrolyzed collagen peptides add non-gelling body. Always pair with a complete, leucine-rich protein when anabolic support is the goal.
-- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following Report A/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
+- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following [Report A](../by-report/a-strategic-formulation-modules-in-food-physics.md)/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
 - **Soy Protein (Concentrate & Isolate):** Globular storage proteins predominantly **glycinin (11S)** and **β-conglycinin (7S)** (`pI ≈ 4.5–4.8`, `T_d ≈ 75–90°C`, `C₀ ≈ 8%–12%`). High WHC/OHC, strong emulsification and heat-set gelation, solid EAA/leucine profile (~8%); watch for beany lipoxygenase off-notes and astringency.
 - **Pea & Pulse Proteins (Pea, Fava, Chickpea):** Globular legume proteins predominantly **legumin (11S)** and **vicilin/convicilin (7S)** (`pI ≈ 4.5–5.0`, pea `C₀ ≈ 12%–20%`). Commercial isolates often carry lower solubility due to extraction-induced partial denaturation, increasing chalkiness risk; require generous hydration, shear, and pH/ionic tuning.
 - **Wheat Gluten:** Insoluble viscoelastic prolamin/glutelin network (`pI ≈ 5.5–7.5`) prized for chew and gas retention in high-protein breads and seitan, but low in **lysine**—functions as a mechanical scaffold paired with lysine-rich dairy, egg, or legume proteins.
@@ -388,7 +388,7 @@ fields:
 
 ## 15. What Report E Gives the Canon
 
-Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. Report F completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
+Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. [Report F](#f-caloric-density-control-and-energy-diluted-matrix-engineering) completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
 
 ---
 
@@ -416,7 +416,7 @@ Report F closes **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** b
 
 ## 2. Inherited Foundations
 
-Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **Report D** (`D-GLC`, sweetener colligative physics) and **Report E** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
+Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **[Report D](#d-low-carb-and-glycemic-control)** (`D-GLC`, sweetener colligative physics) and **[Report E](#e-high-protein-systems-constraint-layer)** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
 
 ---
 

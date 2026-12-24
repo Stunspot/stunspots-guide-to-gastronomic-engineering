@@ -1,14 +1,53 @@
+---
+type: Playbook
+title: "C. Experimental Protocols and the Closed-Loop Architecture"
+description: "Report C closes Volume 1 (Fundamentals and Worldview) by translating the physical primitives of Report A and the predictive control loops of Report B into reproducible measurement, visualization layers, material-class overlays, re."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - experimental
+  - protocols
+  - closed-loop
+  - architecture
+  - c-epr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-EPR"
+x-cd-volume: "Volume 1. A-C — Fundamentals and Worldview"
+---
 # C. Experimental Protocols and the Closed-Loop Architecture
 
 ## 1. Abstract
 
-Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of Report A and the predictive control loops of Report B into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
+Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of [Report A](./a-strategic-formulation-modules-in-food-physics.md) and the predictive control loops of [Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md) into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
 
 ---
 
 ## 2. Inherited Foundations
 
-Report C inherits the 6D control variables and safety envelope from **Report A** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **Report B** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
+Report C inherits the 6D control variables and safety envelope from **[Report A](./a-strategic-formulation-modules-in-food-physics.md)** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **[Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md)** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
 
 ---
 
@@ -187,7 +226,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding Report A's physical primitives (`A-FPL`, `A-SAF`) and Report B's predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
+Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding [Report A](./a-strategic-formulation-modules-in-food-physics.md)'s physical primitives (`A-FPL`, `A-SAF`) and [Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md)'s predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
 
 ---
 

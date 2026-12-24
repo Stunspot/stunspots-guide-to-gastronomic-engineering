@@ -1,3 +1,51 @@
+---
+type: Reference
+title: "F. Caloric Density Control and Energy-Diluted Matrix Engineering"
+description: "Report F closes Volume 2 (Constraint Layers for Specialty Dietary Needs I) by formalizing low-calorie, volumetric, satiety-oriented, maintenance-lightened, and bariatric-aware cooking as energy-diluted matrix engineering."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - caloric
+  - density
+  - control
+  - energy-diluted
+  - f-cde
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: canon-d-glc
+    resource: "/d-low-carb-and-glycemic-control.md"
+    title: "D. Low-Carb and Glycemic Control"
+  - id: canon-e-hps
+    resource: "/e-high-protein-systems-constraint-layer.md"
+    title: "E. High-Protein Systems Constraint Layer"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-CDE"
+x-cd-volume: "Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density"
+---
 # F. Caloric Density Control and Energy-Diluted Matrix Engineering
 
 ## 1. Abstract
@@ -8,7 +56,7 @@ Report F closes **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** b
 
 ## 2. Inherited Foundations
 
-Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **Report D** (`D-GLC`, sweetener colligative physics) and **Report E** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
+Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **[Report D](./d-low-carb-and-glycemic-control.md)** (`D-GLC`, sweetener colligative physics) and **[Report E](./e-high-protein-systems-constraint-layer.md)** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
 
 ---
 

@@ -1,12 +1,12 @@
 # Status
 
-*Stunspot's Guide to Gastronomic Engineering* is at **v1.1**: a scientifically reconciled, safety-hardened, citation-cleaned, and operationally unified public release of the Gastronomic Engineering canon as a model-facing Markdown knowledge corpus.
+*Stunspot's Guide to Gastronomic Engineering* is at **v1.2**: a scientifically reconciled, safety-hardened, citation-cleaned, and operationally unified public release of the Gastronomic Engineering canon as a model-facing Markdown knowledge corpus.
 
 ## Release Facts
 
-- Version: **1.1**
-- Release date: **2026-12-22** *(initial v1.0 public release: 2026-06-28)*
-- Status: **Reconciled public canon release (v1.1)**
+- Version: **1.2**
+- Release date: **2026-12-24** *(initial v1.0 public release: 2026-06-28)*
+- Status: **Reconciled public canon release (v1.2)**
 - License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
 - Author: **Sam “stunspot” Walker / Collaborative Dynamics**
 - DOI: **10.5281/zenodo.21039241**

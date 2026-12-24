@@ -1,20 +1,56 @@
+---
+type: Reference
+title: "B. A Closed-Loop Architecture for Culinary Formulation"
+description: "Report B converts the physical primitives and diagnostic modules of Report A into a predictive, closed-loop control architecture for culinary formulation."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - closed-loop
+  - architecture
+  - culinary
+  - formulation
+  - b-clm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-CLM"
+x-cd-volume: "Volume 1. A-C — Fundamentals and Worldview"
+---
 # B. A Closed-Loop Architecture for Culinary Formulation
 
 ## 1. Abstract
 
-Report B converts the physical primitives and diagnostic modules of Report A into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
+Report B converts the physical primitives and diagnostic modules of [Report A](./a-strategic-formulation-modules-in-food-physics.md) into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
 
 ---
 
 ## 2. Inherited Foundations
 
-Report B builds directly on **Report A** (`A-FPL`, `A-SAF`). Where Report A establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
+Report B builds directly on **[Report A](./a-strategic-formulation-modules-in-food-physics.md)** (`A-FPL`, `A-SAF`). Where [Report A](./a-strategic-formulation-modules-in-food-physics.md) establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
 
 ---
 
 ## 3. Expanding the Control Space: From 6D Variables to Predictive Coordinates
 
-Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on Report A's six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
+Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on [Report A](./a-strategic-formulation-modules-in-food-physics.md)'s six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
 
 - **Temperature (`T`) & Thermal Kinetics:** Governs Arrhenius rate acceleration and discrete macromolecular transitions. Minor temperature shifts near a lipid melting window dramatically alter Solid Fat Content (SFC), shifting both mouthfeel and vapor–condensed-phase volatile partitioning.
 - **Time (`t`) & Extent of Reaction:** Separates instantaneous threshold events (collagen shrinkage at 60–65°C) from slow first-order conversions (collagen-to-gelatin hydrolysis requiring ~3–6 hours at 80–90°C braising temperatures, ~8–12 hours at 70–75°C, or 24–72 hours at 55–60°C sous-vide depending on cut thickness and animal age).
@@ -184,7 +220,7 @@ fields:
 
 ## 16. What Report B Gives the Canon
 
-Report B upgrades Report A's static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. Report C operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
+Report B upgrades [Report A](./a-strategic-formulation-modules-in-food-physics.md)'s static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. [Report C](./c-experimental-protocols-and-the-closed-loop-architecture.md) operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
 
 ---
 
