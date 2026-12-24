@@ -1,3 +1,44 @@
+---
+type: Reference
+title: "D. Low-Carb and Glycemic Control"
+description: "Report D opens Volume 2 (Constraint Layers for Specialty Dietary Needs I) by formalizing carbohydrate restriction and glycemic control as a rigorous soft-matter perturbation inside the Gastronomic Engineering canon."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - low-carb
+  - glycemic
+  - control
+  - d-glc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-GLC"
+x-cd-volume: "Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density"
+---
 # D. Low-Carb and Glycemic Control
 
 ## 1. Abstract
@@ -8,7 +49,7 @@ Report D opens **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** by
 
 ## 2. Inherited Foundations
 
-Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **Report A** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **Report B** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **Report C** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
+Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **[Report A](./a-strategic-formulation-modules-in-food-physics.md)** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **[Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md)** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **[Report C](./c-experimental-protocols-and-the-closed-loop-architecture.md)** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
 
 ---
 
@@ -66,7 +107,7 @@ Replacing sucrose and refined starch requires tracking **relative sweetness (`R_
   - Baseline low-carb dough ratio: `M_liquid ≈ (1.0 to 1.3) × M_dry` (exact ratio tuned to nut-flour vs. coconut-flour fraction and egg water mass).
   - *Diagnostic Trim:* Dough tearing dryly under kneading → raise hydration +5–10%; gummy, dense post-bake center → trim hydration −5–10%, extend bake time, and allow 100% cool-down before slicing.
 - **HPMC + Xanthan Synergy:** Combining **Hydroxypropyl Methylcellulose (HPMC)** (thermal-gelling cellulose ether that firms gas-cell walls *during* baking) with **xanthan gum** at a **1:1 ratio (~1.5%–2.5% total flour basis)** maximizes elastic modulus (`G'`) and oven-spring retention while minimizing post-bake brittleness.
-- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to Report J's FODMAP boundary when dining tolerances restrict fructans*.
+- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to [Report J](./j-digestive-and-microbiome-modulation-systems.md)'s FODMAP boundary when dining tolerances restrict fructans*.
 
 ---
 
@@ -110,7 +151,7 @@ Falling circulating insulin during strict nutritional ketosis accelerates renal 
 | **Burnt exterior / raw interior in keto bake** | D-Allulose ketose drives rapid Maillard/caramelization starting ~110–130°C. | Baking at standard sucrose temperatures (175–190°C). | Drop oven temperature **10–20°C (20–35°F)**, extend bake time, and foil-tent mid-bake. |
 | **Collapsed or gummy low-carb bread** | Weak gas-cell lamellae or over-bound free water in psyllium gel. | Missing HPMC/xanthan thermal set; wrong liquid-to-psyllium ratio; sliced hot. | Pair 1:1 HPMC + xanthan (~2% dry weight) with psyllium; dial hydration ±5–10%; cool 100% before slicing. |
 | **Glycemic spike from "keto" label food** | Hydrolysis of maltitol (GI 35–52), maltodextrin, or refined tapioca starch. | Trusting marketing "net carb" math that subtracts maltitol or soluble tapioca dextrin. | Verify true ingredient chemistry; replace maltitol with allulose/erythritol/stevia and buffer carbs with viscous fiber + protein/fat. |
-| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking Report J FODMAP tolerances). |
+| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking [Report J](./j-digestive-and-microbiome-modulation-systems.md) FODMAP tolerances). |
 | **Split high-fat keto cream sauce** | Insufficient continuous-phase steric stability against lipid coalescence. | Starch omitted without hydrocolloid or HLB compensation. | Shear in 0.2%–0.3% xanthan gum or egg yolk/lecithin stabilizer; avoid violent boiling. |
 
 ### Cross-Coupling Matrix
@@ -167,7 +208,7 @@ fields:
 ## 13. Source Conflict and Engineering Tradeoff Map
 
 - **Crispness (Erythritol) vs. Soft Chew / Non-Graining (Allulose):** Pure erythritol recrystallizes into crisp cookies (with cooling aftertaste and sandy sauces), while pure allulose stays soft, humectant, and glassy (preventing cookie snap). *Resolution:* Tune the erythritol-to-allulose mass ratio to the target phase—high allulose for caramels/ice cream/chewy bakes, blended ratios for crisp cookies.
-- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **Report J (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
+- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **[Report J](./j-digestive-and-microbiome-modulation-systems.md) (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
 
 ---
 
@@ -186,7 +227,7 @@ fields:
 
 ## 15. What Report D Gives the Canon
 
-Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. Report E extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
+Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. [Report E](./e-high-protein-systems-constraint-layer.md) extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
 
 ---
 

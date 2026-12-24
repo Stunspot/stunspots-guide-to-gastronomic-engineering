@@ -185,7 +185,7 @@ fields:
 
 ## 15. What Report G Gives the Canon
 
-Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. Report H next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
+Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. [Report H](#h-plant-based-systems-and-animal-function-displacement) next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
 
 ---
 
@@ -215,7 +215,7 @@ Report H formalizes vegan, vegetarian, dairy-free, egg-free, whole-food plant-ba
 
 ## 2. Inherited Foundations
 
-Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordinates directly with **Report E** (`E-HPS`, plant protein hydration/tribology), **Report G** (`G-WFP`, whole-food processing boundaries), and **Report I** (`I-AFS`, soy/gluten/nut/legume allergen collisions). Plant-based formulation fails whenever treated as naive 1:1 ingredient swapping; it succeeds when engineered around the exact displaced physical function.
+Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordinates directly with **[Report E](../by-report/e-high-protein-systems-constraint-layer.md)** (`E-HPS`, plant protein hydration/tribology), **[Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer)** (`G-WFP`, whole-food processing boundaries), and **[Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture)** (`I-AFS`, soy/gluten/nut/legume allergen collisions). Plant-based formulation fails whenever treated as naive 1:1 ingredient swapping; it succeeds when engineered around the exact displaced physical function.
 
 ---
 
@@ -227,7 +227,7 @@ Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordin
 | **Vegetarian (Lacto-Ovo)** | Zero animal flesh/fish/animal gelatin; dairy and/or egg permitted per lacto/ovo sub-mode. | Plant matrices + dairy proteins/fats and/or egg proteins/lecithin + hydrocolloids. | Weak meat-analogue fibrous chew, browning deficits without myoglobin/heme. | vegetarian, meatless, lacto-ovo, meat-free. |
 | **Dairy-Free** | Zero milkfat, casein, whey, lactose, butter, cream, yogurt, cheese. | Oat/soy/cashew Pickering emulsions, blended saturated + liquid plant fats, starch–protein–fat cheese gels, cultured plant pastes. | Acid-splitting in hot coffee/tomato sauces, abrupt coconut-oil melt/grease pooling, weak cheese stretch, muted dairy tang. | dairy-free, non-dairy, vegan cheese, plant milk, butter-free. |
 | **Egg-Free** | Zero egg albumen or yolk (no ovalbumin, ovotransferrin, yolk LDL/lecithin). | Concentrated aquafaba (foam), sunflower/soy lecithin + mustard (emulsion), flax/chia mucilage + starch–protein gels (bind/set). | Simultaneous emulsion, foam, and thermal-set collapse; dense bakes; weeping meringues. | egg-free, vegan baking, egg replacer, aquafaba, eggless. |
-| **Whole-Food Plant-Based (WFPB)** | Zero animal inputs AND minimal refined isolates or extracted oils (intersects Report G `G-WFP`). | Intact legumes, whole grains, nuts/seeds, tubers, mushrooms, fruit/veg purees, tofu/tempeh/miso ferments. | Coarse particulate instability, poor cohesion in oil-free bakes, short emulsion hold life, variable rheology. | WFPB, oil-free vegan, unrefined plant-based. |
+| **Whole-Food Plant-Based (WFPB)** | Zero animal inputs AND minimal refined isolates or extracted oils (intersects [Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) `G-WFP`). | Intact legumes, whole grains, nuts/seeds, tubers, mushrooms, fruit/veg purees, tofu/tempeh/miso ferments. | Coarse particulate instability, poor cohesion in oil-free bakes, short emulsion hold life, variable rheology. | WFPB, oil-free vegan, unrefined plant-based. |
 | **Plant-Forward / Flexitarian** | Plant matrix dominant; selective animal functional doping permitted (e.g., blended mushroom–beef patties or butter finishing). | Hybrid plant–animal matrices, partial meat replacement with TVP/mushrooms/mycelium. | Differential cook shrinkage, phase mismatch between plant moisture binders and rendering animal fat. | flexitarian, plant-forward, blended meat, reducetarian. |
 
 ---
@@ -254,7 +254,7 @@ Unlike animal muscle and dairy proteins, plant seed storage proteins evolved as 
 - **Pea Protein (Legumin 11S / Vicilin 7S):** Hypoallergenic legume option (`pI ≈ 4.5–5.0`, **LGC ~12%–20%**). Native 7S vicilin unfolds around ~70–78°C and 11S legumin around ~82–90°C; harsh commercial acid-precipitation/spray-drying often partially denatures commercial isolates beforehand, reducing solubility and raising chalkiness risk—requiring generous hydration and high shear.
 - **Chickpea Protein:** Strong interfacial surfactant with low **LGC (~5%–8%)** and superior foaming/emulsifying stability; core protein contributor in aquafaba.
 - **Fava Bean Protein:** Clean light color prized for dairy analogues; aqueous globulins denature around **~85–95°C** (higher >110–120°C thermal transitions occur only in low-moisture dry powders or extrusion melts, not dilute aqueous milks).
-- **Wheat Gluten:** Unmatched viscoelasticity for seitan and fibrous meat analogues; low neutral-pH solubility across **pH ~5.5–7.5** driven by both its near-neutral `pI` and dense hydrophobic/glutamine cross-linking. *(Celiac/wheat allergen—check Report I.)*
+- **Wheat Gluten:** Unmatched viscoelasticity for seitan and fibrous meat analogues; low neutral-pH solubility across **pH ~5.5–7.5** driven by both its near-neutral `pI` and dense hydrophobic/glutamine cross-linking. *(Celiac/wheat allergen—check [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture).)*
 - **Oat, Rice & Potato Proteins:** Oat pairs naturally with viscous **β-glucan** for smooth particle-stabilized oat milks; rice protein has poor native solubility unless hydrolyzed/micro-sheared; potato protein forms exceptionally strong rapid heat-set gels and foams (handle gently to avoid grainy over-coagulation).
 - **Fungal Mycelium:** Provides inherent anisotropic fibrous filaments without twin-screw extrusion; blending ~20%–35% mycelium with plant proteins boosts porosity, chew, and broth/fat retention.
 - **Waxy Starches (Waxy Maize / Tapioca / Potato):** High amylopectin resists rapid retrogradation, creating viscous stretchable melt flow in dairy-free cheeses and glossy vegan custards.
@@ -274,7 +274,7 @@ Milkfat (butterfat) melts broadly across **~−30°C to +38–40°C** (plastic a
 | **Muscle Tissue** | Anisotropic fibrous chew, juice retention under bite compression, marbling melt, heme-catalyzed Maillard aroma. | High-Moisture Extrusion (HME) or Couette shear-cell fibers, seitan, fungal mycelium, compartmentalized emulsion-gel fat marbling, methylcellulose or psyllium–starch binders. | **Burger juiciness is a dispersed-phase problem:** encapsulate fat in emulsion gels/oleogels; chill methylcellulose batters <10°C to hydrate before cooking so inverse thermal gelation (>60°C) locks bite hot. |
 | **Whole Egg** | Simultaneous **(1)** yolk emulsification, **(2)** albumen foam, and **(3)** thermo-irreversible heat-set + gloss. | Split by role: reduced aquafaba (foam), sunflower/soy lecithin + mustard (emulsion), flax/chia mucilage + potato/chickpea protein + starch (bind/set). | **Egg removal breaks three systems at once**—never expect one ingredient to replace all three. |
 | **Dairy Cream & Milk** | Casein micelle acid/heat buffering, broad milkfat mouthfeel, slow VOC release, cultured lactic tang. | High-pressure homogenized (HPH) oat/soy/cashew emulsions, dipotassium phosphate / sodium citrate pH buffers, blended coconut + high-oleic oil, 0.15%–0.25% xanthan/gellan. | Pre-warm plant milk and buffer pH (>6.2) before pouring into hot acidic coffee or tomato sauces to avoid `pI` curdling. |
-| **Dairy Cheese** | Casein–fat thermoplastic stretch, melt flow (`tan δ ≥ 1` at ~80°C), aged umami/lactic complexity. | Waxy starch + pea/zein/chickpea protein + blended coconut/sunflower fat + lactic fermentation or lactic acid + citrate/acetate salts. | Balance amylopectin stretch against starch gumminess; note zein is corn-derived (check Report I `Corn-Free`). |
+| **Dairy Cheese** | Casein–fat thermoplastic stretch, melt flow (`tan δ ≥ 1` at ~80°C), aged umami/lactic complexity. | Waxy starch + pea/zein/chickpea protein + blended coconut/sunflower fat + lactic fermentation or lactic acid + citrate/acetate salts. | Balance amylopectin stretch against starch gumminess; note zein is corn-derived (check [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) `Corn-Free`). |
 | **Gelatin & Bone Stock** | Thermoreversible body-temp melt (~32–35°C), extensional lip-coating cling, savory amino depth. | κ-Carrageenan + LBG (elastic gel), agar fluid gels, konjac glucomannan, mushroom β-glucans, roasted allium/kombu/shiitake reductions. | Agar melts >80°C (doesn't melt in the mouth like gelatin); shear agar into a **fluid gel** or pair konjac/carrageenan + mushroom β-glucan to mimic rich cling. |
 
 ---
@@ -314,7 +314,7 @@ Chickpea cooking water stabilizes foams via a three-part synergy: **saponins** (
 | **Crumbly, dry plant burger** | Unbound liquid oil renders out immediately; methylcellulose not cold-hydrated. | Mixed warm (>15°C) so methylcellulose clumped; free oil instead of emulsion-gel fat pockets. | Hydrate methylcellulose cold (<10°C); pre-emulsify solid+liquid fat into alginate/starch fat pockets before folding into TVP. |
 | **Collapsed aquafaba meringue / bake** | Rapid gravity drainage and Ostwald ripening; no irreversible albumen thermal set. | Unconcentrated watery aquafaba; trace bowl grease; omitted acid/stabilizer. | Degrease gear thoroughly; simmer aquafaba down 30–50%; whip with cream of tartar + 0.15%–0.25% xanthan; reinforce bakes with starch/protein. |
 | **Strong beany / grassy off-notes** | LOX oxidation of linoleic acid into hexanal/pentanal aldehydes. | Cold-milling unblanched raw legumes in air; poor flavor partitioning. | Blanch whole legumes 2–5 min at 85–100°C (or hot-grind ≥80°C); ferment with *L. plantarum*; buffer remaining volatiles in emulsified fat + aromatics. |
-| **Weeping plant yogurt** | Acid-precipitated plant globulins lack casein micelle network and contract. | Low solids (<10%–12%); un-denatured proteins prior to culturing. | Pre-heat base to 85–90°C to unfold globulins; add 0.5%–1.0% pectin/starch/inulin (check Report J FODMAPs); rapid-chill at pH 4.5–4.6. |
+| **Weeping plant yogurt** | Acid-precipitated plant globulins lack casein micelle network and contract. | Low solids (<10%–12%); un-denatured proteins prior to culturing. | Pre-heat base to 85–90°C to unfold globulins; add 0.5%–1.0% pectin/starch/inulin (check [Report J](#j-digestive-and-microbiome-modulation-systems) FODMAPs); rapid-chill at pH 4.5–4.6. |
 
 ---
 
@@ -352,13 +352,13 @@ fields:
 ## 11. Boundary Discipline
 
 - **Nutritional Completeness & Fortification:** Plant-based culinary engineering solves **texture, emulsion, and flavor displacement**—it does *not* automatically guarantee nutritional parity with animal foods (notably **Vitamin B12**, bioavailable iron/zinc, calcium, iodine, omega-3 EPA/DHA, and leucine adequacy). Flag fortification or dietitian guidance whenever full-diet vegan transitions are discussed.
-- **Cross-Allergen Vigilance:** Many premier vegan replacements (soy, wheat gluten/seitan, cashews/almonds, sesame tahini, pea/lupin) are major food allergens—always check **Report I (`I-AFS`)** before recommending default swaps.
+- **Cross-Allergen Vigilance:** Many premier vegan replacements (soy, wheat gluten/seitan, cashews/almonds, sesame tahini, pea/lupin) are major food allergens—always check **[Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) (`I-AFS`)** before recommending default swaps.
 
 ---
 
 ## 12. Source Conflict and Engineering Tradeoff Map
 
-- **Methylcellulose Functional Fidelity vs. Clean-Label Purity:** Methylcellulose provides unmatched hot-bite thermogelation in plant burgers, yet triggers clean-label/WFPB exclusions. *Resolution:* Default to methylcellulose in standard vegan analogues for peak hot texture; pivot to psyllium + starch/protein dual networks when **Report G (`G-WFP`)** constraints stack.
+- **Methylcellulose Functional Fidelity vs. Clean-Label Purity:** Methylcellulose provides unmatched hot-bite thermogelation in plant burgers, yet triggers clean-label/WFPB exclusions. *Resolution:* Default to methylcellulose in standard vegan analogues for peak hot texture; pivot to psyllium + starch/protein dual networks when **[Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) (`G-WFP`)** constraints stack.
 - **Saturated Plant Fat Structure vs. Cardiovascular Lipid Profile:** Coconut oil provides easy cold firmness for vegan cheeses/butters at high saturated-fat cost and sharp melting behavior. *Resolution:* Blend unsaturated oils and structured oleogels/emulsion gels to improve both melt curve and lipid profile.
 
 ---
@@ -378,7 +378,7 @@ fields:
 
 ## 14. What Report H Gives the Canon
 
-Report H contributes the animal-function displacement layer (`H-PBD`), transforming vegan, vegetarian, dairy-free, egg-free, and WFPB regimes into rigorous soft-matter engineering. Report I next elevates ingredient exclusion into life-safety territory: allergen-free substitution systems, hidden-alias detection, stacked exclusion burdens, and cross-contact control.
+Report H contributes the animal-function displacement layer (`H-PBD`), transforming vegan, vegetarian, dairy-free, egg-free, and WFPB regimes into rigorous soft-matter engineering. [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) next elevates ingredient exclusion into life-safety territory: allergen-free substitution systems, hidden-alias detection, stacked exclusion burdens, and cross-contact control.
 
 ---
 
@@ -418,7 +418,7 @@ Report I builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) an
 - **FDA Edition 5 Allergen Guidance Update (Jan 2025):** Narrowed FDA's statutory US tree-nut list to 12 primary culinary tree nuts (almond, black walnut, Brazil nut, California walnut, cashew, filbert/hazelnut, heartnut/Japanese walnut, macadamia/bush nut, pecan, pine nut/pinyon, pistachio, walnut) and **removed coconut** (along with shea nut, kola nut, beech nut, chestnut, etc.) from mandatory US FALCPA `"Contains: Tree Nuts"` declarations—though coconut must still be declared by common name in the ingredient statement. *Operational Rule:* Coconut allergy still exists clinically—treat `Coconut-Free` as an explicit clinical mode whenever requested, and always inspect the full ingredient statement rather than relying on `"Contains: Tree Nuts"` alone!
 - **EU Top-14 Allergens (Regulation (EU) No 1169/2011, Annex II):** Adds **Celery, Mustard, Lupin, Molluscs, and Sulphites (>10 mg/kg)** alongside the US core allergens (and distinguishes gluten-containing cereals broadly: wheat, rye, barley, oats).
 - **Three Life-Safety Distinctions Never to Conflate:**
-  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to Report J `J-DMB`.)*
+  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to [Report J](#j-digestive-and-microbiome-modulation-systems) `J-DMB`.)*
   2. **Gluten-Free (Celiac Disease, <20 ppm Codex/FDA) ≠ Wheat-Free (IgE Wheat Allergy):** Celiac excludes wheat, barley, rye, triticale, and uncertified oats; *gluten-removed wheat starch (<20 ppm)* can be celiac-compliant yet remains **dangerous for IgE wheat allergy**! Conversely, barley/rye are excluded in celiac disease even if tolerated in isolated wheat allergy.
   3. **Refined vs. Unrefined Oils:** Under US FALCPA, *highly refined* peanut and soy oils are legally exempt from allergen labeling due to near-complete protein removal, whereas **cold-pressed, expeller-pressed, extruded, or gourmet unrefined peanut/soy/sesame oils** retain allergenic proteins and are hazardous. Formulate conservatively (exclude all derivatives unless clinically cleared).
 
@@ -559,7 +559,7 @@ fields:
 
 ## 14. What Report I Gives the Canon
 
-Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. Report J now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
+Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. [Report J](#j-digestive-and-microbiome-modulation-systems) now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
 
 ---
 
@@ -693,16 +693,16 @@ This closing unification layer binds **every single operational artifact across 
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | Report A | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
-| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | Report A | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
-| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | Report B | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
-| `C-EPR` | **Experimental Protocol & Response-Time Card** | Report C | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
-| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | Report D | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
-| `E-HPS` | **High-Protein Structural-Burden Record** | Report E | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
-| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | Report F | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
-| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | Report G | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
-| `H-PBD` | **Animal-Function Displacement Profile** | Report H | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
-| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | Report I | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
+| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | [Report A](../by-report/a-strategic-formulation-modules-in-food-physics.md) | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
+| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | [Report A](../by-report/a-strategic-formulation-modules-in-food-physics.md) | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
+| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | [Report B](../by-report/b-a-closed-loop-architecture-for-culinary-formulation.md) | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
+| `C-EPR` | **Experimental Protocol & Response-Time Card** | [Report C](../by-report/c-experimental-protocols-and-the-closed-loop-architecture.md) | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
+| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | [Report D](../by-report/d-low-carb-and-glycemic-control.md) | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
+| `E-HPS` | **High-Protein Structural-Burden Record** | [Report E](../by-report/e-high-protein-systems-constraint-layer.md) | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
+| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | [Report F](../by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md) | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
+| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | [Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
+| `H-PBD` | **Animal-Function Displacement Profile** | [Report H](#h-plant-based-systems-and-animal-function-displacement) | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
+| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
 | `J-DMB` | **Digestive Substrate-Kinetics & Tolerance Record** | Report J | Tier 2 (Constraint Compiler) | Garlic-oil botulism, FODMAP/polyol stacking flares, wheat-cut hing exposure, probiotic boiling/over-acidification |
 
 ### Mandatory Safety & Constraint Precedence Hierarchy

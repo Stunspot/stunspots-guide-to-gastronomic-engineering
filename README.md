@@ -7,7 +7,8 @@
 **A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use.**  
 *A model-facing field substrate for deterministic food physics, culinary formulation, and dietary constraint engineering.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source reports](https://img.shields.io/badge/source_reports-10-blue)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-3-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-purple)
@@ -38,7 +39,7 @@ Browse the full library: [Gateway Repo](https://github.com/Stunspot/stunspots-gu
 
 ## Start Here
 
-- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/releases/latest) — download the packaged v1.1 release ZIP directly with no Git required.
+- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/releases/latest) — download the packaged v1.2 release ZIP directly with no Git required.
 - [Docs Landing Page](./docs/index.md) — GitHub Pages overview and corpus entry guide.
 - [Canon Map](./docs/canon-map.md) — the report sequence (`A`–`J`), Canon IDs (`A-FPL` through `J-DMB`), and volume arcs.
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable use loop, starter instructions, routing table, and troubleshooting.
@@ -65,9 +66,9 @@ Upload **one** format into your AI workspace or retrieval index (mixing tiers wi
 
 | Pack | Files | Size | Location | Best Use |
 |---|---:|---|---|---|
-| **Compiled packs** *(Recommended default)* | 3 | **258 KB** total (`72 KB–112 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–J coverage in three volume files (`Vol. 1: 74 KB`, `Vol. 2: 72 KB`, `Vol. 3: 112 KB`). |
-| **Source reports** *(Canonical authority)* | 10 | **257 KB** total (`21 KB–36 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective loading, precise citations, editing, and auditing. |
-| **Omnibus** | 1 | **258 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, or strong long-context workspaces that handle large single files cleanly. |
+| **Compiled packs** *(Recommended default)* | 3 | **261 KB** total (`73 KB–114 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–J coverage in three volume files (`Vol. 1: 74 KB`, `Vol. 2: 73 KB`, `Vol. 3: 114 KB`). |
+| **Source reports** *(Canonical authority)* | 10 | **277 KB** total (`22 KB–40 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective loading, precise citations, editing, and auditing. |
+| **Omnibus** | 1 | **261 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, or strong long-context workspaces that handle large single files cleanly. |
 
 Check your platform's current file-size, file-count, and privacy limits before uploading.
 
@@ -76,7 +77,7 @@ Check your platform's current file-size, file-count, and privacy limits before u
 Set this as your Project instruction or opening prompt:
 
 ```text
-Use Stunspot's Guide to Gastronomic Engineering (v1.1) as a formulation-physics, safety-envelope, and dietary-constraint knowledge substrate. Keep Tier 1 physics (A-FPL, B-CLM) silent backstage on simple queries, activate only the selective Tier 2 lenses (C-EPR through J-DMB) earned by user constraints via Report J's Multi-Constraint Routing Matrix, and enforce Tier 3 hard safety gates strictly ahead of texture or flavor preferences using Report J's 5-Level Safety Precedence Hierarchy (Allergen/Celiac I-AFS > Pathogen/Botulism A-SAF/G-WFP/J-DMB > Clinical Boundaries > Processing/Ethical Identity > Sensory Optimization). Always check Report J's Cross-Report Collision Matrix whenever dietary constraints stack. Defer clinical nutrition, allergen-clearance, and regulatory HACCP decisions to qualified professionals, physical ingredient labels, and validated food-safety standards.
+Use Stunspot's Guide to Gastronomic Engineering (v1.2) as a formulation-physics, safety-envelope, and dietary-constraint knowledge substrate. Keep Tier 1 physics (A-FPL, B-CLM) silent backstage on simple queries, activate only the selective Tier 2 lenses (C-EPR through J-DMB) earned by user constraints via Report J's Multi-Constraint Routing Matrix, and enforce Tier 3 hard safety gates strictly ahead of texture or flavor preferences using Report J's 5-Level Safety Precedence Hierarchy (Allergen/Celiac I-AFS > Pathogen/Botulism A-SAF/G-WFP/J-DMB > Clinical Boundaries > Processing/Ethical Identity > Sensory Optimization). Always check Report J's Cross-Report Collision Matrix whenever dietary constraints stack. Defer clinical nutrition, allergen-clearance, and regulatory HACCP decisions to qualified professionals, physical ingredient labels, and validated food-safety standards.
 ```
 
 ### 4. Run the 1-Prompt Smoke Test ("How to tell it worked")
@@ -90,7 +91,7 @@ Ask your configured assistant:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down from **Omnibus (`258 KB`)** → **Compiled Packs (`72 KB–112 KB`)** → **Individual Source Report (`21 KB–36 KB`)**, starting with Report J plus the 1–2 constraint reports matching your recipe.
+- **Upload rejected or silently truncated:** Step down from **Omnibus (`261 KB`)** → **Compiled Packs (`73 KB–114 KB`)** → **Individual Source Report (`22 KB–40 KB`)**, starting with Report J plus the 1–2 constraint reports matching your recipe.
 - **Model ignores the canon and gives generic cookbook tips:** Narrow uploads to 1–3 relevant files and explicitly name the owning report or Canon ID (such as `I-AFS`, `D-GLC`, `A-SAF`, or `J-DMB`) in your prompt.
 - **Output turns overly bureaucratic on a simple kitchen question:** Instruct the model to keep Tier 1 physics (`A-FPL`, `B-CLM`) silent backstage and activate Tier 2/3 lenses only when explicit dietary, allergen, or pathogen constraints apply.
 
@@ -108,7 +109,7 @@ These reports establish the operating language: deterministic food physics, phas
 - **B. A Closed-Loop Architecture for Culinary Formulation** (`B-CLM`) — converts food physics into predictive control across pressure, energy-transfer coupling, evaporative cooling vs. conduction, muscle/starch/pectin pathways, Michaelis–Menten enzyme regimes, volatile partitioning, and multi-vector Root Cause Trees.
 - **C. Experimental Protocols and the Closed-Loop Architecture** (`C-EPR`) — extends the architecture into material-class overlays, cross-coupling failure prediction, thermodynamic state curves, Slow/Fast/Emergency response-time modes, and reproducible laboratory practicum protocols.
 
-### Volume 2 (D–F) — Constraint Layers for Specialty Dietary Needs I (`72 KB` compiled)
+### Volume 2 (D–F) — Constraint Layers for Specialty Dietary Needs I (`73 KB` compiled)
 
 These reports compile macronutrient and energetic targets as explicit operating modes inside the same physical control architecture.
 
@@ -116,7 +117,7 @@ These reports compile macronutrient and energetic targets as explicit operating 
 - **E. High-Protein Systems Constraint Layer** (`E-HPS`) — defines protein fortification as macro-density and structural-burden engineering, covering protein storage fractions, denaturation and isoelectric margins, leucine-trigger geometry, oral tribology (chalkiness/astringency), and protein-bar hardening physics.
 - **F. Caloric Density Control and Energy-Diluted Matrix Engineering** (`F-CDE`) — formalizes low-calorie, volumetric, satiety-oriented, bariatric-aware, and lightened-food modes through energy-density math, water/air/fiber/MWP scaffolding, bitter-receptor mitigation, browning recovery, and sensory-specific satiety contrast.
 
-### Volume 3 (G–J) — Constraint Layers for Specialty Dietary Needs II & Unification (`112 KB` compiled)
+### Volume 3 (G–J) — Constraint Layers for Specialty Dietary Needs II & Unification (`114 KB` compiled)
 
 These reports handle whole-food processing intensity, animal-function displacement, life-safety allergen exclusion, digestive/microbiome kinetics, and canon-wide multi-constraint execution.
 
@@ -146,7 +147,7 @@ The canon can be read straight through, but most readers and models should enter
 
 ### If you are building a RAG assistant
 
-Start with the compiled packs (`3 files, 258 KB`) or source reports (`10 files, 257 KB`) and configure retrieval to preserve report codes, Canon IDs (`A-FPL`–`J-DMB`), headings, and source paths. The reports are dense and terminology-rich; retrieval works best when chunks retain table context, section headings, and adjacent control-variable definitions.
+Start with the compiled packs (`3 files, 261 KB`) or source reports (`10 files, 277 KB`) and configure retrieval to preserve report codes, Canon IDs (`A-FPL`–`J-DMB`), headings, and source paths. The reports are dense and terminology-rich; retrieval works best when chunks retain table context, section headings, and adjacent control-variable definitions.
 
 ### If you are adapting a recipe
 
@@ -158,7 +159,7 @@ Treat every named diet as an operating mode with explicit physical primitives, e
 
 ### If you are using the omnibus
 
-Use it (`1 file, 258 KB`) when your system handles single-file sources cleanly without losing local heading structure. Otherwise, prefer the compiled packs or individual source reports.
+Use it (`1 file, 261 KB`) when your system handles single-file sources cleanly without losing local heading structure. Otherwise, prefer the compiled packs or individual source reports.
 
 ---
 
@@ -184,9 +185,9 @@ docs/                             navigation, GitHub Pages metadata, and usage g
   knowledge-packs.md              upload-format selection guide
   assets/brand/                   brand artwork assets
 
-knowledge-packs/by-report/        10 canonical individual source reports (A–J, 257 KB)
-knowledge-packs/compiled-packs/   3 grouped upload packs (Vol. 1–3, 258 KB)
-knowledge-packs/omnibus/          1 whole-corpus bundle (A–J, 258 KB)
+knowledge-packs/by-report/        10 canonical individual source reports (A–J, 277 KB)
+knowledge-packs/compiled-packs/   3 grouped upload packs (Vol. 1–3, 261 KB)
+knowledge-packs/omnibus/          1 whole-corpus bundle (A–J, 261 KB)
 ```
 
 ---
@@ -195,7 +196,7 @@ knowledge-packs/omnibus/          1 whole-corpus bundle (A–J, 258 KB)
 
 This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 reconciliation pass for food-science accuracy, safety precedence alignment, citation cleanup, and deterministic packaging. That workflow enables broad multi-constraint synthesis; it does not make every statement error-free, universally valid across local regulations, or safe to execute without real-world verification.
 
-**What `v1.1` guarantees vs. what it does not claim:** The `v1.1` release certifies structural completeness across all 10 source reports (`A`–`J`), exact verbatim source-to-pack parity across the 3 compiled packs and 1 omnibus file, unified Canon IDs (`A-FPL` through `J-DMB`), valid metadata, and clean UTF-8 LF encoding. It is not a claim of independent laboratory validation, clinical clearance, regulatory HACCP certification, or benchmarked AI performance lift.
+**What `v1.2` guarantees vs. what it does not claim:** The `v1.2` release certifies structural completeness across all 10 source reports (`A`–`J`), exact verbatim source-to-pack parity across the 3 compiled packs and 1 omnibus file, unified Canon IDs (`A-FPL` through `J-DMB`), valid metadata, and clean UTF-8 LF encoding. It is not a claim of independent laboratory validation, clinical clearance, regulatory HACCP certification, or benchmarked AI performance lift.
 
 **Reality wins:** Always verify ingredient compositions, allergen declarations, pathogen time-temperature tables, and medical dietary requirements against physical product packaging, calibrated thermometers, current food codes (such as FDA/USDA/EFSA standards), and qualified clinicians. When physical reality or authoritative food-safety/clinical standards contradict this canon, reality wins and the canon should be corrected.
 
@@ -211,7 +212,11 @@ Found a formulation error, outdated regulatory threshold, or broken link? Please
 
 Created by **Sam “stunspot” Walker** / **Collaborative Dynamics** ([Collaborative Dynamics](https://www.collaborative-dynamics.com/) · [stunspot Prompting Discord server](https://discord.gg/stunspot)).
 
-- **Release:** Version `1.1` (released `2026-12-22`; initial v1.0 release `2026-06-28`).
+- **Release:** Version `1.2` (`2026-12-24`, OKF v0.3; v1.1 reconciliation `2026-12-22`; initial v1.0 release `2026-06-28`).
 - **Citation:** Use [`CITATION.cff`](./CITATION.cff) (DOI [10.5281/zenodo.21039241](https://doi.org/10.5281/zenodo.21039241)).
 - **License:** Creative Commons Attribution 4.0 International ([`LICENSE.md`](./LICENSE.md)). Commercial use is permitted with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
 - **Links and Support:** [Latest Release](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering/releases/latest) · [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

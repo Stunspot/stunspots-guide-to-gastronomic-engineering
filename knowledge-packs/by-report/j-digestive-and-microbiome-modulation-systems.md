@@ -1,3 +1,62 @@
+---
+type: Playbook
+title: "J. Digestive and Microbiome Modulation Systems"
+description: "Report J completes Volume 3 and closes Stunspot's Guide to Gastronomic Engineering with two coupled mandates."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - digestive
+  - microbiome
+  - modulation
+  - j-dmb
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: canon-d-glc
+    resource: "/d-low-carb-and-glycemic-control.md"
+    title: "D. Low-Carb and Glycemic Control"
+  - id: canon-e-hps
+    resource: "/e-high-protein-systems-constraint-layer.md"
+    title: "E. High-Protein Systems Constraint Layer"
+  - id: canon-f-cde
+    resource: "/f-caloric-density-control-and-energy-diluted-matrix-engineering.md"
+    title: "F. Caloric Density Control and Energy-Diluted Matrix Engineering"
+  - id: canon-g-wfp
+    resource: "/g-whole-food-and-processing-constrained-formulation.md"
+    title: "G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer"
+  - id: canon-h-pbd
+    resource: "/h-plant-based-systems-and-animal-function-displacement.md"
+    title: "H. Plant-Based Systems and Animal-Function Displacement"
+  - id: canon-i-afs
+    resource: "/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md"
+    title: "I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-DMB"
+x-cd-volume: "Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes"
+---
 # J. Digestive and Microbiome Modulation Systems
 
 ## 1. Abstract
@@ -109,16 +168,16 @@ This closing unification layer binds **every single operational artifact across 
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | Report A | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
-| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | Report A | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
-| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | Report B | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
-| `C-EPR` | **Experimental Protocol & Response-Time Card** | Report C | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
-| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | Report D | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
-| `E-HPS` | **High-Protein Structural-Burden Record** | Report E | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
-| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | Report F | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
-| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | Report G | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
-| `H-PBD` | **Animal-Function Displacement Profile** | Report H | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
-| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | Report I | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
+| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | [Report A](./a-strategic-formulation-modules-in-food-physics.md) | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
+| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | [Report A](./a-strategic-formulation-modules-in-food-physics.md) | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
+| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | [Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md) | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
+| `C-EPR` | **Experimental Protocol & Response-Time Card** | [Report C](./c-experimental-protocols-and-the-closed-loop-architecture.md) | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
+| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | [Report D](./d-low-carb-and-glycemic-control.md) | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
+| `E-HPS` | **High-Protein Structural-Burden Record** | [Report E](./e-high-protein-systems-constraint-layer.md) | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
+| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | [Report F](./f-caloric-density-control-and-energy-diluted-matrix-engineering.md) | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
+| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | [Report G](./g-whole-food-and-processing-constrained-formulation.md) | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
+| `H-PBD` | **Animal-Function Displacement Profile** | [Report H](./h-plant-based-systems-and-animal-function-displacement.md) | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
+| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | [Report I](./i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md) | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
 | `J-DMB` | **Digestive Substrate-Kinetics & Tolerance Record** | Report J | Tier 2 (Constraint Compiler) | Garlic-oil botulism, FODMAP/polyol stacking flares, wheat-cut hing exposure, probiotic boiling/over-acidification |
 
 ### Mandatory Safety & Constraint Precedence Hierarchy

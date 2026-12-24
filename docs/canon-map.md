@@ -5,7 +5,7 @@ description: Report sequence (A-J), Canon IDs (A-FPL through J-DMB), and pack ma
 
 # Canon Map — Stunspot's Guide to Gastronomic Engineering
 
-*A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use (v1.1).*
+*A practical canon for gastronomic engineering knowledge, reasoning, and AI/RAG use (v1.2).*
 
 This map explains the report sequence and Canon ID registry. The canon moves from foundational food physics and pathogen safety into closed-loop formulation, then into dietary and ingredient-constraint layers that reuse the same control language, culminating in Report J's unified execution and multi-constraint routing architecture.
 

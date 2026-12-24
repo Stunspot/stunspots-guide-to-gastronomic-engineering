@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Strategic Formulation Modules in Food Physics"
+description: "Report A establishes the foundational physics and diagnostic constitution of Stunspot's Guide to Gastronomic Engineering."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - strategic
+  - formulation
+  - modules
+  - food
+  - a-fpl
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (18 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-FPL"
+x-cd-volume: "Volume 1. A-C — Fundamentals and Worldview"
+---
 # A. Strategic Formulation Modules in Food Physics
 
 ## 1. Abstract
@@ -263,7 +296,7 @@ fields:
 
 ## 16. What Report A Gives the Canon
 
-Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. Report B elevates these primitives into predictive closed-loop pathway control; Report C turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
+Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. [Report B](./b-a-closed-loop-architecture-for-culinary-formulation.md) elevates these primitives into predictive closed-loop pathway control; [Report C](./c-experimental-protocols-and-the-closed-loop-architecture.md) turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
 
 ---
 

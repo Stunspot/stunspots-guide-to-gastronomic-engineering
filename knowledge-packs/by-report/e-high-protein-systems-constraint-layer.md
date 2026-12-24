@@ -1,3 +1,46 @@
+---
+type: Reference
+title: "E. High-Protein Systems Constraint Layer"
+description: "Report E formalizes protein fortification as a macro-density and structural-burden engineering problem inside Volume 2."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - high-protein
+  - constraint
+  - e-hps
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: canon-d-glc
+    resource: "/d-low-carb-and-glycemic-control.md"
+    title: "D. Low-Carb and Glycemic Control"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-HPS"
+x-cd-volume: "Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density"
+---
 # E. High-Protein Systems Constraint Layer
 
 ## 1. Abstract
@@ -8,7 +51,7 @@ Report E formalizes protein fortification as a **macro-density and structural-bu
 
 ## 2. Inherited Foundations
 
-Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **Report D** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
+Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **[Report D](./d-low-carb-and-glycemic-control.md)** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
 
 ---
 
@@ -45,7 +88,7 @@ Formulation routing depends on **Water-Holding Capacity (WHC)**, **Oil-Holding C
 - **Micellar Casein & Milk Protein Isolate (MPI):** Heat-stable phosphoprotein micelles that resist simple thermal gelling but precipitate/coagulate cleanly near `pI ≈ 4.6` (and inside gastric acid at pH ~2.0, forming a slow-digesting clot). Huge WHC and thick creamy body—ideal for puddings, baking softness (blended with whey), and sustained satiety; risky in thin recovery shakes.
 - **Egg White (Albumen):** Gold-standard foam and rigid heat-set scaffold (`C₀ ≈ 3%–5%`). **Ovotransferrin** sets around **~61–65°C** while **ovalbumin** sets around **~80–84°C**, giving staged structural lift in bakes; high thermal exposure releases hydrogen sulfide off-notes.
 - **Collagen Peptides & Gelatin:** Highly soluble structural proteins rich in glycine, proline, and hydroxyproline, but **lacking tryptophan** (DIAAS = 0 as a sole protein) and very low in leucine. Gelatin creates thermoreversible cold-set gels (melting ~30–35°C) with unmatched gloss and lubricity; hydrolyzed collagen peptides add non-gelling body. Always pair with a complete, leucine-rich protein when anabolic support is the goal.
-- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following Report A/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
+- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following [Report A](./a-strategic-formulation-modules-in-food-physics.md)/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
 - **Soy Protein (Concentrate & Isolate):** Globular storage proteins predominantly **glycinin (11S)** and **β-conglycinin (7S)** (`pI ≈ 4.5–4.8`, `T_d ≈ 75–90°C`, `C₀ ≈ 8%–12%`). High WHC/OHC, strong emulsification and heat-set gelation, solid EAA/leucine profile (~8%); watch for beany lipoxygenase off-notes and astringency.
 - **Pea & Pulse Proteins (Pea, Fava, Chickpea):** Globular legume proteins predominantly **legumin (11S)** and **vicilin/convicilin (7S)** (`pI ≈ 4.5–5.0`, pea `C₀ ≈ 12%–20%`). Commercial isolates often carry lower solubility due to extraction-induced partial denaturation, increasing chalkiness risk; require generous hydration, shear, and pH/ionic tuning.
 - **Wheat Gluten:** Insoluble viscoelastic prolamin/glutelin network (`pI ≈ 5.5–7.5`) prized for chew and gas retention in high-protein breads and seitan, but low in **lysine**—functions as a mechanical scaffold paired with lysine-rich dairy, egg, or legume proteins.
@@ -171,7 +214,7 @@ fields:
 
 ## 15. What Report E Gives the Canon
 
-Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. Report F completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
+Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. [Report F](./f-caloric-density-control-and-energy-diluted-matrix-engineering.md) completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
 
 ---
 

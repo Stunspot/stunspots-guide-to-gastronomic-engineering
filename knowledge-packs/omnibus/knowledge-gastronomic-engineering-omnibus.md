@@ -288,7 +288,7 @@ fields:
 
 ## 16. What Report A Gives the Canon
 
-Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. Report B elevates these primitives into predictive closed-loop pathway control; Report C turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
+Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-SAF`) inherited by the entire 10-report canon. [Report B](#b-a-closed-loop-architecture-for-culinary-formulation) elevates these primitives into predictive closed-loop pathway control; [Report C](#c-experimental-protocols-and-the-closed-loop-architecture) turns them into experimental protocols and response-time modes; Reports D through J compile dietary, macro, processing, plant-based, allergen, and digestive constraints directly onto Report A's control variables.
 
 ---
 
@@ -319,19 +319,19 @@ Report A provides the physics kernel (`A-FPL`) and pathogen safety envelope (`A-
 
 ## 1. Abstract
 
-Report B converts the physical primitives and diagnostic modules of Report A into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
+Report B converts the physical primitives and diagnostic modules of [Report A](#a-strategic-formulation-modules-in-food-physics) into a **predictive, closed-loop control architecture** for culinary formulation. Extending the 6D control space with **pressure (`P`)** and explicit **energy-transfer coupling**, it maps sequential reaction pathways across muscle tissue, starch gelatinization/retrogradation, and vegetable pectin softening; formalizes Michaelis–Menten enzyme kinetics (`v₀ = (V_max × [S]) / (K_m + [S])`); quantifies volatile partitioning and Kokini oral shear-stress flavor masking; defines hydrocolloid and emulsion scaling laws; and encodes multi-vector Root Cause Trees for cross-coupled system failures (`B-CLM`).
 
 ---
 
 ## 2. Inherited Foundations
 
-Report B builds directly on **Report A** (`A-FPL`, `A-SAF`). Where Report A establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
+Report B builds directly on **[Report A](#a-strategic-formulation-modules-in-food-physics)** (`A-FPL`, `A-SAF`). Where [Report A](#a-strategic-formulation-modules-in-food-physics) establishes the base vocabulary of soft-matter food physics and post-failure symptom triage, Report B shifts the operator from **retrospective diagnosis** (*"what broke?"*) to **predictive pathway navigation** (*"which trajectory reaches the target structure while avoiding failure thresholds?"*).
 
 ---
 
 ## 3. Expanding the Control Space: From 6D Variables to Predictive Coordinates
 
-Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on Report A's six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
+Every culinary success or collapse sits at a computable coordinate in a multidimensional control space. Building on [Report A](#a-strategic-formulation-modules-in-food-physics)'s six core variables (`T`, `t`, `a_w`, `pH`, `I`, shear rate `γ̇`), predictive process design explicitly integrates **atmospheric pressure (`P`)** and **thermal-kinetic coupling**:
 
 - **Temperature (`T`) & Thermal Kinetics:** Governs Arrhenius rate acceleration and discrete macromolecular transitions. Minor temperature shifts near a lipid melting window dramatically alter Solid Fat Content (SFC), shifting both mouthfeel and vapor–condensed-phase volatile partitioning.
 - **Time (`t`) & Extent of Reaction:** Separates instantaneous threshold events (collagen shrinkage at 60–65°C) from slow first-order conversions (collagen-to-gelatin hydrolysis requiring ~3–6 hours at 80–90°C braising temperatures, ~8–12 hours at 70–75°C, or 24–72 hours at 55–60°C sous-vide depending on cut thickness and animal age).
@@ -501,7 +501,7 @@ fields:
 
 ## 16. What Report B Gives the Canon
 
-Report B upgrades Report A's static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. Report C operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
+Report B upgrades [Report A](#a-strategic-formulation-modules-in-food-physics)'s static diagnostic primitives into a closed-loop predictive engine (`B-CLM`) spanning energy-transfer coupling, sequential biochemical pathways, Michaelis–Menten catalysis, sensory partitioning, and cross-coupling diagnostics. [Report C](#c-experimental-protocols-and-the-closed-loop-architecture) operationalizes this architecture into graphical navigation curves, Slow/Fast/Emergency execution modes, and reproducible laboratory practicum protocols.
 
 ---
 
@@ -528,13 +528,13 @@ Report B upgrades Report A's static diagnostic primitives into a closed-loop pre
 
 ## 1. Abstract
 
-Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of Report A and the predictive control loops of Report B into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
+Report C closes **Volume 1 (Fundamentals and Worldview)** by translating the physical primitives of [Report A](#a-strategic-formulation-modules-in-food-physics) and the predictive control loops of [Report B](#b-a-closed-loop-architecture-for-culinary-formulation) into **reproducible measurement, visualization layers, material-class overlays, response-time operating modes, and laboratory practicum protocols** (`C-EPR`). It treats culinary iteration as process engineering equivalent to closed-loop feedback control: defining measurable physical oracles (`G'`/`G''` crossover, droplet stability, headspace release, glass transition curves, Time–Temperature–Transformation integrals) and providing Slow, Fast, and Emergency execution modes for R&D, prep, and live service.
 
 ---
 
 ## 2. Inherited Foundations
 
-Report C inherits the 6D control variables and safety envelope from **Report A** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **Report B** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
+Report C inherits the 6D control variables and safety envelope from **[Report A](#a-strategic-formulation-modules-in-food-physics)** (`A-FPL`, `A-SAF`) and the reaction pathways, kinetic regimes, and multi-vector Root Cause Trees from **[Report B](#b-a-closed-loop-architecture-for-culinary-formulation)** (`B-CLM`). Rather than re-deriving those principles, Report C provides the **experimental validation layer and service-speed execution controls** that verify predictions on real edible matrices before specialty dietary constraints (Volumes 2 and 3, Reports D–J) are compiled on top.
 
 ---
 
@@ -713,7 +713,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding Report A's physical primitives (`A-FPL`, `A-SAF`) and Report B's predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
+Report C completes **Volume 1 (Reports A–C — Fundamentals and Worldview)** by binding [Report A](#a-strategic-formulation-modules-in-food-physics)'s physical primitives (`A-FPL`, `A-SAF`) and [Report B](#b-a-closed-loop-architecture-for-culinary-formulation)'s predictive pathways (`B-CLM`) into testable experimental protocols, visual boundary curves, and Slow/Fast/Emergency operational modes (`C-EPR`). Volume 2 (Reports D–F) now compiles major nutritional constraints—low-carb, high-protein, and caloric-density engineering—directly onto this closed-loop foundation.
 
 ---
 
@@ -747,7 +747,7 @@ Report D opens **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** by
 
 ## 2. Inherited Foundations
 
-Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **Report A** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **Report B** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **Report C** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
+Report D compiles dietary carbohydrate constraints directly onto **Volume 1**—inheriting the 6D control variables and pathogen envelope from **[Report A](#a-strategic-formulation-modules-in-food-physics)** (`A-FPL`, `A-SAF`), starch gelatinization/retrogradation and volatile partitioning from **[Report B](#b-a-closed-loop-architecture-for-culinary-formulation)** (`B-CLM`), and glass-transition state diagrams (`T_g`) plus response-time modes from **[Report C](#c-experimental-protocols-and-the-closed-loop-architecture)** (`C-EPR`). Low-carb cooking is not ingredient folklore; it is rebuilding lost polysaccharide and disaccharide physics without breaching glycemic budgets.
 
 ---
 
@@ -805,7 +805,7 @@ Replacing sucrose and refined starch requires tracking **relative sweetness (`R_
   - Baseline low-carb dough ratio: `M_liquid ≈ (1.0 to 1.3) × M_dry` (exact ratio tuned to nut-flour vs. coconut-flour fraction and egg water mass).
   - *Diagnostic Trim:* Dough tearing dryly under kneading → raise hydration +5–10%; gummy, dense post-bake center → trim hydration −5–10%, extend bake time, and allow 100% cool-down before slicing.
 - **HPMC + Xanthan Synergy:** Combining **Hydroxypropyl Methylcellulose (HPMC)** (thermal-gelling cellulose ether that firms gas-cell walls *during* baking) with **xanthan gum** at a **1:1 ratio (~1.5%–2.5% total flour basis)** maximizes elastic modulus (`G'`) and oven-spring retention while minimizing post-bake brittleness.
-- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to Report J's FODMAP boundary when dining tolerances restrict fructans*.
+- **Polydextrose & Inulin Bulking:** Soluble prebiotic fibers restore mass, humectancy, and Casson flow viscosity in sugar-free confections and baked goods (e.g., polydextrose/inulin blends replacing sucrose bulk in sugar-free chocolate)—*subject to [Report J](#j-digestive-and-microbiome-modulation-systems)'s FODMAP boundary when dining tolerances restrict fructans*.
 
 ---
 
@@ -849,7 +849,7 @@ Falling circulating insulin during strict nutritional ketosis accelerates renal 
 | **Burnt exterior / raw interior in keto bake** | D-Allulose ketose drives rapid Maillard/caramelization starting ~110–130°C. | Baking at standard sucrose temperatures (175–190°C). | Drop oven temperature **10–20°C (20–35°F)**, extend bake time, and foil-tent mid-bake. |
 | **Collapsed or gummy low-carb bread** | Weak gas-cell lamellae or over-bound free water in psyllium gel. | Missing HPMC/xanthan thermal set; wrong liquid-to-psyllium ratio; sliced hot. | Pair 1:1 HPMC + xanthan (~2% dry weight) with psyllium; dial hydration ±5–10%; cool 100% before slicing. |
 | **Glycemic spike from "keto" label food** | Hydrolysis of maltitol (GI 35–52), maltodextrin, or refined tapioca starch. | Trusting marketing "net carb" math that subtracts maltitol or soluble tapioca dextrin. | Verify true ingredient chemistry; replace maltitol with allulose/erythritol/stevia and buffer carbs with viscous fiber + protein/fat. |
-| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking Report J FODMAP tolerances). |
+| **Acute GI distress after sugar-free dessert** | Unabsorbed polyols (sorbitol, maltitol, xylitol) pull osmotic water and ferment rapidly. | Single-serving sorbitol (>5–10 g) or maltitol/xylitol (>20–30 g) overload. | Cap polyol load tightly; switch bulk sweetener toward allulose or modest erythritol (checking [Report J](#j-digestive-and-microbiome-modulation-systems) FODMAP tolerances). |
 | **Split high-fat keto cream sauce** | Insufficient continuous-phase steric stability against lipid coalescence. | Starch omitted without hydrocolloid or HLB compensation. | Shear in 0.2%–0.3% xanthan gum or egg yolk/lecithin stabilizer; avoid violent boiling. |
 
 ### Cross-Coupling Matrix
@@ -906,7 +906,7 @@ fields:
 ## 13. Source Conflict and Engineering Tradeoff Map
 
 - **Crispness (Erythritol) vs. Soft Chew / Non-Graining (Allulose):** Pure erythritol recrystallizes into crisp cookies (with cooling aftertaste and sandy sauces), while pure allulose stays soft, humectant, and glassy (preventing cookie snap). *Resolution:* Tune the erythritol-to-allulose mass ratio to the target phase—high allulose for caramels/ice cream/chewy bakes, blended ratios for crisp cookies.
-- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **Report J (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
+- **Soluble Prebiotic Bulkers (Inulin / Polydextrose) vs. GI Tolerance:** Inulin and chicory fiber dramatically improve low-carb baking texture and chocolate rheology, yet act as potent FODMAP fructans in IBS-prone diners. *Resolution:* Cross-check **[Report J](#j-digestive-and-microbiome-modulation-systems) (`J-DMB`)** before deploying inulin/polydextrose in stacked low-carb + gut-sensitive regimes.
 
 ---
 
@@ -925,7 +925,7 @@ fields:
 
 ## 15. What Report D Gives the Canon
 
-Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. Report E extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
+Report D supplies the low-carb and glycemic-control compiler (`D-GLC`), mapping carbohydrate removal onto amorphous glass chemistry, sweetener blends, resistant starch cycling, and hydrogel baking physics. [Report E](#e-high-protein-systems-constraint-layer) extends Volume 2 to the complementary macronutrient axis: high-protein macro-density and structural-burden engineering.
 
 ---
 
@@ -956,7 +956,7 @@ Report E formalizes protein fortification as a **macro-density and structural-bu
 
 ## 2. Inherited Foundations
 
-Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **Report D** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
+Report E builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and interfaces closely with **[Report D](#d-low-carb-and-glycemic-control)** (`D-GLC`, where protein isolates frequently replace flour and polyols plasticize protein bars). Every high-protein failure—rubbery pancakes, chalky shakes, concrete protein bars, weeping yogurts—maps to measurable water-holding capacity (WHC), denaturation temperature (`T_d`), isoelectric point (`pI`), particle size, and water-migration physics.
 
 ---
 
@@ -993,7 +993,7 @@ Formulation routing depends on **Water-Holding Capacity (WHC)**, **Oil-Holding C
 - **Micellar Casein & Milk Protein Isolate (MPI):** Heat-stable phosphoprotein micelles that resist simple thermal gelling but precipitate/coagulate cleanly near `pI ≈ 4.6` (and inside gastric acid at pH ~2.0, forming a slow-digesting clot). Huge WHC and thick creamy body—ideal for puddings, baking softness (blended with whey), and sustained satiety; risky in thin recovery shakes.
 - **Egg White (Albumen):** Gold-standard foam and rigid heat-set scaffold (`C₀ ≈ 3%–5%`). **Ovotransferrin** sets around **~61–65°C** while **ovalbumin** sets around **~80–84°C**, giving staged structural lift in bakes; high thermal exposure releases hydrogen sulfide off-notes.
 - **Collagen Peptides & Gelatin:** Highly soluble structural proteins rich in glycine, proline, and hydroxyproline, but **lacking tryptophan** (DIAAS = 0 as a sole protein) and very low in leucine. Gelatin creates thermoreversible cold-set gels (melting ~30–35°C) with unmatched gloss and lubricity; hydrolyzed collagen peptides add non-gelling body. Always pair with a complete, leucine-rich protein when anabolic support is the goal.
-- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following Report A/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
+- **Meat Proteins (Myofibrillar Networks):** Anisotropic myosin/actin matrices following [Report A](#a-strategic-formulation-modules-in-food-physics)/B's exact thermal staircase (terrestrial myosin ~50–58°C, collagen shrinkage ~60–65°C, actin collapse ~74–82°C). Unmatched solid-meal satiety; highest dryness risk in lean cutting cuts.
 - **Soy Protein (Concentrate & Isolate):** Globular storage proteins predominantly **glycinin (11S)** and **β-conglycinin (7S)** (`pI ≈ 4.5–4.8`, `T_d ≈ 75–90°C`, `C₀ ≈ 8%–12%`). High WHC/OHC, strong emulsification and heat-set gelation, solid EAA/leucine profile (~8%); watch for beany lipoxygenase off-notes and astringency.
 - **Pea & Pulse Proteins (Pea, Fava, Chickpea):** Globular legume proteins predominantly **legumin (11S)** and **vicilin/convicilin (7S)** (`pI ≈ 4.5–5.0`, pea `C₀ ≈ 12%–20%`). Commercial isolates often carry lower solubility due to extraction-induced partial denaturation, increasing chalkiness risk; require generous hydration, shear, and pH/ionic tuning.
 - **Wheat Gluten:** Insoluble viscoelastic prolamin/glutelin network (`pI ≈ 5.5–7.5`) prized for chew and gas retention in high-protein breads and seitan, but low in **lysine**—functions as a mechanical scaffold paired with lysine-rich dairy, egg, or legume proteins.
@@ -1119,7 +1119,7 @@ fields:
 
 ## 15. What Report E Gives the Canon
 
-Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. Report F completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
+Report E delivers the high-protein constraint compiler (`E-HPS`), translating macro-density targets into hydration math, protein-fraction thermal behavior, oral tribology, and storage stability. [Report F](#f-caloric-density-control-and-energy-diluted-matrix-engineering) completes Volume 2 by formalizing caloric density control and energy-diluted matrix engineering across low-calorie, volumetric, and lightened-food modes.
 
 ---
 
@@ -1147,7 +1147,7 @@ Report F closes **Volume 2 (Constraint Layers for Specialty Dietary Needs I)** b
 
 ## 2. Inherited Foundations
 
-Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **Report D** (`D-GLC`, sweetener colligative physics) and **Report E** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
+Report F builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and couples tightly with **[Report D](#d-low-carb-and-glycemic-control)** (`D-GLC`, sweetener colligative physics) and **[Report E](#e-high-protein-systems-constraint-layer)** (`E-HPS`, protein tribology and satiety). Energy dilution is not passive subtraction; it is active structural and sensory reconstruction under a hard `kcal/g` budget.
 
 ---
 
@@ -1503,7 +1503,7 @@ fields:
 
 ## 15. What Report G Gives the Canon
 
-Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. Report H next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
+Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. [Report H](#h-plant-based-systems-and-animal-function-displacement) next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
 
 ---
 
@@ -1533,7 +1533,7 @@ Report H formalizes vegan, vegetarian, dairy-free, egg-free, whole-food plant-ba
 
 ## 2. Inherited Foundations
 
-Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordinates directly with **Report E** (`E-HPS`, plant protein hydration/tribology), **Report G** (`G-WFP`, whole-food processing boundaries), and **Report I** (`I-AFS`, soy/gluten/nut/legume allergen collisions). Plant-based formulation fails whenever treated as naive 1:1 ingredient swapping; it succeeds when engineered around the exact displaced physical function.
+Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordinates directly with **[Report E](#e-high-protein-systems-constraint-layer)** (`E-HPS`, plant protein hydration/tribology), **[Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer)** (`G-WFP`, whole-food processing boundaries), and **[Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture)** (`I-AFS`, soy/gluten/nut/legume allergen collisions). Plant-based formulation fails whenever treated as naive 1:1 ingredient swapping; it succeeds when engineered around the exact displaced physical function.
 
 ---
 
@@ -1545,7 +1545,7 @@ Report H builds on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) and coordin
 | **Vegetarian (Lacto-Ovo)** | Zero animal flesh/fish/animal gelatin; dairy and/or egg permitted per lacto/ovo sub-mode. | Plant matrices + dairy proteins/fats and/or egg proteins/lecithin + hydrocolloids. | Weak meat-analogue fibrous chew, browning deficits without myoglobin/heme. | vegetarian, meatless, lacto-ovo, meat-free. |
 | **Dairy-Free** | Zero milkfat, casein, whey, lactose, butter, cream, yogurt, cheese. | Oat/soy/cashew Pickering emulsions, blended saturated + liquid plant fats, starch–protein–fat cheese gels, cultured plant pastes. | Acid-splitting in hot coffee/tomato sauces, abrupt coconut-oil melt/grease pooling, weak cheese stretch, muted dairy tang. | dairy-free, non-dairy, vegan cheese, plant milk, butter-free. |
 | **Egg-Free** | Zero egg albumen or yolk (no ovalbumin, ovotransferrin, yolk LDL/lecithin). | Concentrated aquafaba (foam), sunflower/soy lecithin + mustard (emulsion), flax/chia mucilage + starch–protein gels (bind/set). | Simultaneous emulsion, foam, and thermal-set collapse; dense bakes; weeping meringues. | egg-free, vegan baking, egg replacer, aquafaba, eggless. |
-| **Whole-Food Plant-Based (WFPB)** | Zero animal inputs AND minimal refined isolates or extracted oils (intersects Report G `G-WFP`). | Intact legumes, whole grains, nuts/seeds, tubers, mushrooms, fruit/veg purees, tofu/tempeh/miso ferments. | Coarse particulate instability, poor cohesion in oil-free bakes, short emulsion hold life, variable rheology. | WFPB, oil-free vegan, unrefined plant-based. |
+| **Whole-Food Plant-Based (WFPB)** | Zero animal inputs AND minimal refined isolates or extracted oils (intersects [Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) `G-WFP`). | Intact legumes, whole grains, nuts/seeds, tubers, mushrooms, fruit/veg purees, tofu/tempeh/miso ferments. | Coarse particulate instability, poor cohesion in oil-free bakes, short emulsion hold life, variable rheology. | WFPB, oil-free vegan, unrefined plant-based. |
 | **Plant-Forward / Flexitarian** | Plant matrix dominant; selective animal functional doping permitted (e.g., blended mushroom–beef patties or butter finishing). | Hybrid plant–animal matrices, partial meat replacement with TVP/mushrooms/mycelium. | Differential cook shrinkage, phase mismatch between plant moisture binders and rendering animal fat. | flexitarian, plant-forward, blended meat, reducetarian. |
 
 ---
@@ -1572,7 +1572,7 @@ Unlike animal muscle and dairy proteins, plant seed storage proteins evolved as 
 - **Pea Protein (Legumin 11S / Vicilin 7S):** Hypoallergenic legume option (`pI ≈ 4.5–5.0`, **LGC ~12%–20%**). Native 7S vicilin unfolds around ~70–78°C and 11S legumin around ~82–90°C; harsh commercial acid-precipitation/spray-drying often partially denatures commercial isolates beforehand, reducing solubility and raising chalkiness risk—requiring generous hydration and high shear.
 - **Chickpea Protein:** Strong interfacial surfactant with low **LGC (~5%–8%)** and superior foaming/emulsifying stability; core protein contributor in aquafaba.
 - **Fava Bean Protein:** Clean light color prized for dairy analogues; aqueous globulins denature around **~85–95°C** (higher >110–120°C thermal transitions occur only in low-moisture dry powders or extrusion melts, not dilute aqueous milks).
-- **Wheat Gluten:** Unmatched viscoelasticity for seitan and fibrous meat analogues; low neutral-pH solubility across **pH ~5.5–7.5** driven by both its near-neutral `pI` and dense hydrophobic/glutamine cross-linking. *(Celiac/wheat allergen—check Report I.)*
+- **Wheat Gluten:** Unmatched viscoelasticity for seitan and fibrous meat analogues; low neutral-pH solubility across **pH ~5.5–7.5** driven by both its near-neutral `pI` and dense hydrophobic/glutamine cross-linking. *(Celiac/wheat allergen—check [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture).)*
 - **Oat, Rice & Potato Proteins:** Oat pairs naturally with viscous **β-glucan** for smooth particle-stabilized oat milks; rice protein has poor native solubility unless hydrolyzed/micro-sheared; potato protein forms exceptionally strong rapid heat-set gels and foams (handle gently to avoid grainy over-coagulation).
 - **Fungal Mycelium:** Provides inherent anisotropic fibrous filaments without twin-screw extrusion; blending ~20%–35% mycelium with plant proteins boosts porosity, chew, and broth/fat retention.
 - **Waxy Starches (Waxy Maize / Tapioca / Potato):** High amylopectin resists rapid retrogradation, creating viscous stretchable melt flow in dairy-free cheeses and glossy vegan custards.
@@ -1592,7 +1592,7 @@ Milkfat (butterfat) melts broadly across **~−30°C to +38–40°C** (plastic a
 | **Muscle Tissue** | Anisotropic fibrous chew, juice retention under bite compression, marbling melt, heme-catalyzed Maillard aroma. | High-Moisture Extrusion (HME) or Couette shear-cell fibers, seitan, fungal mycelium, compartmentalized emulsion-gel fat marbling, methylcellulose or psyllium–starch binders. | **Burger juiciness is a dispersed-phase problem:** encapsulate fat in emulsion gels/oleogels; chill methylcellulose batters <10°C to hydrate before cooking so inverse thermal gelation (>60°C) locks bite hot. |
 | **Whole Egg** | Simultaneous **(1)** yolk emulsification, **(2)** albumen foam, and **(3)** thermo-irreversible heat-set + gloss. | Split by role: reduced aquafaba (foam), sunflower/soy lecithin + mustard (emulsion), flax/chia mucilage + potato/chickpea protein + starch (bind/set). | **Egg removal breaks three systems at once**—never expect one ingredient to replace all three. |
 | **Dairy Cream & Milk** | Casein micelle acid/heat buffering, broad milkfat mouthfeel, slow VOC release, cultured lactic tang. | High-pressure homogenized (HPH) oat/soy/cashew emulsions, dipotassium phosphate / sodium citrate pH buffers, blended coconut + high-oleic oil, 0.15%–0.25% xanthan/gellan. | Pre-warm plant milk and buffer pH (>6.2) before pouring into hot acidic coffee or tomato sauces to avoid `pI` curdling. |
-| **Dairy Cheese** | Casein–fat thermoplastic stretch, melt flow (`tan δ ≥ 1` at ~80°C), aged umami/lactic complexity. | Waxy starch + pea/zein/chickpea protein + blended coconut/sunflower fat + lactic fermentation or lactic acid + citrate/acetate salts. | Balance amylopectin stretch against starch gumminess; note zein is corn-derived (check Report I `Corn-Free`). |
+| **Dairy Cheese** | Casein–fat thermoplastic stretch, melt flow (`tan δ ≥ 1` at ~80°C), aged umami/lactic complexity. | Waxy starch + pea/zein/chickpea protein + blended coconut/sunflower fat + lactic fermentation or lactic acid + citrate/acetate salts. | Balance amylopectin stretch against starch gumminess; note zein is corn-derived (check [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) `Corn-Free`). |
 | **Gelatin & Bone Stock** | Thermoreversible body-temp melt (~32–35°C), extensional lip-coating cling, savory amino depth. | κ-Carrageenan + LBG (elastic gel), agar fluid gels, konjac glucomannan, mushroom β-glucans, roasted allium/kombu/shiitake reductions. | Agar melts >80°C (doesn't melt in the mouth like gelatin); shear agar into a **fluid gel** or pair konjac/carrageenan + mushroom β-glucan to mimic rich cling. |
 
 ---
@@ -1632,7 +1632,7 @@ Chickpea cooking water stabilizes foams via a three-part synergy: **saponins** (
 | **Crumbly, dry plant burger** | Unbound liquid oil renders out immediately; methylcellulose not cold-hydrated. | Mixed warm (>15°C) so methylcellulose clumped; free oil instead of emulsion-gel fat pockets. | Hydrate methylcellulose cold (<10°C); pre-emulsify solid+liquid fat into alginate/starch fat pockets before folding into TVP. |
 | **Collapsed aquafaba meringue / bake** | Rapid gravity drainage and Ostwald ripening; no irreversible albumen thermal set. | Unconcentrated watery aquafaba; trace bowl grease; omitted acid/stabilizer. | Degrease gear thoroughly; simmer aquafaba down 30–50%; whip with cream of tartar + 0.15%–0.25% xanthan; reinforce bakes with starch/protein. |
 | **Strong beany / grassy off-notes** | LOX oxidation of linoleic acid into hexanal/pentanal aldehydes. | Cold-milling unblanched raw legumes in air; poor flavor partitioning. | Blanch whole legumes 2–5 min at 85–100°C (or hot-grind ≥80°C); ferment with *L. plantarum*; buffer remaining volatiles in emulsified fat + aromatics. |
-| **Weeping plant yogurt** | Acid-precipitated plant globulins lack casein micelle network and contract. | Low solids (<10%–12%); un-denatured proteins prior to culturing. | Pre-heat base to 85–90°C to unfold globulins; add 0.5%–1.0% pectin/starch/inulin (check Report J FODMAPs); rapid-chill at pH 4.5–4.6. |
+| **Weeping plant yogurt** | Acid-precipitated plant globulins lack casein micelle network and contract. | Low solids (<10%–12%); un-denatured proteins prior to culturing. | Pre-heat base to 85–90°C to unfold globulins; add 0.5%–1.0% pectin/starch/inulin (check [Report J](#j-digestive-and-microbiome-modulation-systems) FODMAPs); rapid-chill at pH 4.5–4.6. |
 
 ---
 
@@ -1670,13 +1670,13 @@ fields:
 ## 11. Boundary Discipline
 
 - **Nutritional Completeness & Fortification:** Plant-based culinary engineering solves **texture, emulsion, and flavor displacement**—it does *not* automatically guarantee nutritional parity with animal foods (notably **Vitamin B12**, bioavailable iron/zinc, calcium, iodine, omega-3 EPA/DHA, and leucine adequacy). Flag fortification or dietitian guidance whenever full-diet vegan transitions are discussed.
-- **Cross-Allergen Vigilance:** Many premier vegan replacements (soy, wheat gluten/seitan, cashews/almonds, sesame tahini, pea/lupin) are major food allergens—always check **Report I (`I-AFS`)** before recommending default swaps.
+- **Cross-Allergen Vigilance:** Many premier vegan replacements (soy, wheat gluten/seitan, cashews/almonds, sesame tahini, pea/lupin) are major food allergens—always check **[Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) (`I-AFS`)** before recommending default swaps.
 
 ---
 
 ## 12. Source Conflict and Engineering Tradeoff Map
 
-- **Methylcellulose Functional Fidelity vs. Clean-Label Purity:** Methylcellulose provides unmatched hot-bite thermogelation in plant burgers, yet triggers clean-label/WFPB exclusions. *Resolution:* Default to methylcellulose in standard vegan analogues for peak hot texture; pivot to psyllium + starch/protein dual networks when **Report G (`G-WFP`)** constraints stack.
+- **Methylcellulose Functional Fidelity vs. Clean-Label Purity:** Methylcellulose provides unmatched hot-bite thermogelation in plant burgers, yet triggers clean-label/WFPB exclusions. *Resolution:* Default to methylcellulose in standard vegan analogues for peak hot texture; pivot to psyllium + starch/protein dual networks when **[Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) (`G-WFP`)** constraints stack.
 - **Saturated Plant Fat Structure vs. Cardiovascular Lipid Profile:** Coconut oil provides easy cold firmness for vegan cheeses/butters at high saturated-fat cost and sharp melting behavior. *Resolution:* Blend unsaturated oils and structured oleogels/emulsion gels to improve both melt curve and lipid profile.
 
 ---
@@ -1696,7 +1696,7 @@ fields:
 
 ## 14. What Report H Gives the Canon
 
-Report H contributes the animal-function displacement layer (`H-PBD`), transforming vegan, vegetarian, dairy-free, egg-free, and WFPB regimes into rigorous soft-matter engineering. Report I next elevates ingredient exclusion into life-safety territory: allergen-free substitution systems, hidden-alias detection, stacked exclusion burdens, and cross-contact control.
+Report H contributes the animal-function displacement layer (`H-PBD`), transforming vegan, vegetarian, dairy-free, egg-free, and WFPB regimes into rigorous soft-matter engineering. [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) next elevates ingredient exclusion into life-safety territory: allergen-free substitution systems, hidden-alias detection, stacked exclusion burdens, and cross-contact control.
 
 ---
 
@@ -1736,7 +1736,7 @@ Report I builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) an
 - **FDA Edition 5 Allergen Guidance Update (Jan 2025):** Narrowed FDA's statutory US tree-nut list to 12 primary culinary tree nuts (almond, black walnut, Brazil nut, California walnut, cashew, filbert/hazelnut, heartnut/Japanese walnut, macadamia/bush nut, pecan, pine nut/pinyon, pistachio, walnut) and **removed coconut** (along with shea nut, kola nut, beech nut, chestnut, etc.) from mandatory US FALCPA `"Contains: Tree Nuts"` declarations—though coconut must still be declared by common name in the ingredient statement. *Operational Rule:* Coconut allergy still exists clinically—treat `Coconut-Free` as an explicit clinical mode whenever requested, and always inspect the full ingredient statement rather than relying on `"Contains: Tree Nuts"` alone!
 - **EU Top-14 Allergens (Regulation (EU) No 1169/2011, Annex II):** Adds **Celery, Mustard, Lupin, Molluscs, and Sulphites (>10 mg/kg)** alongside the US core allergens (and distinguishes gluten-containing cereals broadly: wheat, rye, barley, oats).
 - **Three Life-Safety Distinctions Never to Conflate:**
-  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to Report J `J-DMB`.)*
+  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to [Report J](#j-digestive-and-microbiome-modulation-systems) `J-DMB`.)*
   2. **Gluten-Free (Celiac Disease, <20 ppm Codex/FDA) ≠ Wheat-Free (IgE Wheat Allergy):** Celiac excludes wheat, barley, rye, triticale, and uncertified oats; *gluten-removed wheat starch (<20 ppm)* can be celiac-compliant yet remains **dangerous for IgE wheat allergy**! Conversely, barley/rye are excluded in celiac disease even if tolerated in isolated wheat allergy.
   3. **Refined vs. Unrefined Oils:** Under US FALCPA, *highly refined* peanut and soy oils are legally exempt from allergen labeling due to near-complete protein removal, whereas **cold-pressed, expeller-pressed, extruded, or gourmet unrefined peanut/soy/sesame oils** retain allergenic proteins and are hazardous. Formulate conservatively (exclude all derivatives unless clinically cleared).
 
@@ -1877,7 +1877,7 @@ fields:
 
 ## 14. What Report I Gives the Canon
 
-Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. Report J now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
+Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. [Report J](#j-digestive-and-microbiome-modulation-systems) now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
 
 ---
 
@@ -2011,16 +2011,16 @@ This closing unification layer binds **every single operational artifact across 
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | Report A | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
-| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | Report A | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
-| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | Report B | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
-| `C-EPR` | **Experimental Protocol & Response-Time Card** | Report C | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
-| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | Report D | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
-| `E-HPS` | **High-Protein Structural-Burden Record** | Report E | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
-| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | Report F | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
-| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | Report G | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
-| `H-PBD` | **Animal-Function Displacement Profile** | Report H | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
-| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | Report I | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
+| `A-FPL` | **Formulation Loop & 6D Control-Variable Record** | [Report A](#a-strategic-formulation-modules-in-food-physics) | Tier 1 (Core Spine) | Recipe folklore, species-misattributed protein temperatures, uncalibrated variable guesses |
+| `A-SAF` | **Thermal & Anaerobic Pathogen Safety Envelope** | [Report A](#a-strategic-formulation-modules-in-food-physics) | Tier 3 (Hard Safety Gate) | Danger-Zone misholding, conflating vegetative pasteurization with *C. botulinum* spore safety |
+| `B-CLM` | **Closed-Loop Pathway & Cross-Coupling Map** | [Report B](#b-a-closed-loop-architecture-for-culinary-formulation) | Tier 1 (Core Spine) | Evaporative-vs-conductive searing failures, inverted pectin/starch/enzyme kinetics, salt emulsion collapse |
+| `C-EPR` | **Experimental Protocol & Response-Time Card** | [Report C](#c-experimental-protocols-and-the-closed-loop-architecture) | Tier 2 (Process/Lab Lens) | Multi-variable guesswork during R&D; slow lecturing during live-service emergencies |
+| `D-GLC` | **Glycemic & Sweetener-Matrix Compiler Record** | [Report D](#d-low-carb-and-glycemic-control) | Tier 2 (Constraint Compiler) | Maltitol/net-carb glycemic traps, gritty erythritol recrystallization, allulose scorching, xylitol dog toxicity |
+| `E-HPS` | **High-Protein Structural-Burden Record** | [Report E](#e-high-protein-systems-constraint-layer) | Tier 2 (Constraint Compiler) | Rubbery whey bakes, chalky/precipitated `pI` shakes, concrete protein bars, incomplete collagen anabolic claims |
+| `F-CDE` | **Energy-Dilution & Satiety-Matrix Record** | [Report F](#f-caloric-density-control-and-energy-diluted-matrix-engineering) | Tier 2 (Constraint Compiler) | Icy low-cal ice cream, hollow fat-free flavor, inverted L-cysteine browning errors, empty bariatric bulk |
+| `G-WFP` | **Processing-Intensity & Whole-Food Primitive Record** | [Report G](#g-whole-food-and-processing-constrained-formulation---a-physics-first-constraint-layer) | Tier 2 (Constraint Compiler) | Broken coconut-flour math, inverted PME puree temps, unsafe warm hollandaise holding (TPHC), silent additive slips |
+| `H-PBD` | **Animal-Function Displacement Profile** | [Report H](#h-plant-based-systems-and-animal-function-displacement) | Tier 2 (Constraint Compiler) | Oily coconut vegan cheese, collapsed aquafaba foams, LOX beany off-notes, non-vegan IMP/dextrose-pentose slips |
+| `I-AFS` | **Allergen Exclusion & Cross-Contact Control Record** | [Report I](#i-allergen-free-substitution-systems-and-physics-first-constraint-architecture) | Tier 3 (Hard Safety Gate + Compiler) | Fatal dairy/lactose or celiac/IgE-wheat conflations, sanitizer-only allergen myths, hidden aliases, stacked collapse |
 | `J-DMB` | **Digestive Substrate-Kinetics & Tolerance Record** | Report J | Tier 2 (Constraint Compiler) | Garlic-oil botulism, FODMAP/polyol stacking flares, wheat-cut hing exposure, probiotic boiling/over-acidification |
 
 ### Mandatory Safety & Constraint Precedence Hierarchy

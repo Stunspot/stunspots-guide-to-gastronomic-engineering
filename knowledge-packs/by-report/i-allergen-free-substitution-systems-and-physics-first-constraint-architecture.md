@@ -1,3 +1,60 @@
+---
+type: Reference
+title: "I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture"
+description: "Report I formalizes allergen-free cooking as life-safety-gated combinatorial function displacement inside Volume 3."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - allergen-free
+  - substitution
+  - physics-first
+  - constraint
+  - i-afs
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: canon-d-glc
+    resource: "/d-low-carb-and-glycemic-control.md"
+    title: "D. Low-Carb and Glycemic Control"
+  - id: canon-e-hps
+    resource: "/e-high-protein-systems-constraint-layer.md"
+    title: "E. High-Protein Systems Constraint Layer"
+  - id: canon-f-cde
+    resource: "/f-caloric-density-control-and-energy-diluted-matrix-engineering.md"
+    title: "F. Caloric Density Control and Energy-Diluted Matrix Engineering"
+  - id: canon-g-wfp
+    resource: "/g-whole-food-and-processing-constrained-formulation.md"
+    title: "G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer"
+  - id: canon-h-pbd
+    resource: "/h-plant-based-systems-and-animal-function-displacement.md"
+    title: "H. Plant-Based Systems and Animal-Function Displacement"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-AFS"
+x-cd-volume: "Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes"
+---
 # I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture
 
 ## 1. Abstract
@@ -18,7 +75,7 @@ Report I builds directly on **Volume 1** (`A-FPL`, `A-SAF`, `B-CLM`, `C-EPR`) an
 - **FDA Edition 5 Allergen Guidance Update (Jan 2025):** Narrowed FDA's statutory US tree-nut list to 12 primary culinary tree nuts (almond, black walnut, Brazil nut, California walnut, cashew, filbert/hazelnut, heartnut/Japanese walnut, macadamia/bush nut, pecan, pine nut/pinyon, pistachio, walnut) and **removed coconut** (along with shea nut, kola nut, beech nut, chestnut, etc.) from mandatory US FALCPA `"Contains: Tree Nuts"` declarations—though coconut must still be declared by common name in the ingredient statement. *Operational Rule:* Coconut allergy still exists clinically—treat `Coconut-Free` as an explicit clinical mode whenever requested, and always inspect the full ingredient statement rather than relying on `"Contains: Tree Nuts"` alone!
 - **EU Top-14 Allergens (Regulation (EU) No 1169/2011, Annex II):** Adds **Celery, Mustard, Lupin, Molluscs, and Sulphites (>10 mg/kg)** alongside the US core allergens (and distinguishes gluten-containing cereals broadly: wheat, rye, barley, oats).
 - **Three Life-Safety Distinctions Never to Conflate:**
-  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to Report J `J-DMB`.)*
+  1. **Dairy-Free (Milk Protein Allergy) ≠ Lactose-Free:** Lactose-free milk, butter, and aged cheese still contain **casein and whey proteins** and can cause fatal **anaphylaxis** in cow's milk allergy! *(Lactose intolerance routes to [Report J](./j-digestive-and-microbiome-modulation-systems.md) `J-DMB`.)*
   2. **Gluten-Free (Celiac Disease, <20 ppm Codex/FDA) ≠ Wheat-Free (IgE Wheat Allergy):** Celiac excludes wheat, barley, rye, triticale, and uncertified oats; *gluten-removed wheat starch (<20 ppm)* can be celiac-compliant yet remains **dangerous for IgE wheat allergy**! Conversely, barley/rye are excluded in celiac disease even if tolerated in isolated wheat allergy.
   3. **Refined vs. Unrefined Oils:** Under US FALCPA, *highly refined* peanut and soy oils are legally exempt from allergen labeling due to near-complete protein removal, whereas **cold-pressed, expeller-pressed, extruded, or gourmet unrefined peanut/soy/sesame oils** retain allergenic proteins and are hazardous. Formulate conservatively (exclude all derivatives unless clinically cleared).
 
@@ -159,7 +216,7 @@ fields:
 
 ## 14. What Report I Gives the Canon
 
-Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. Report J now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
+Report I delivers the canon's highest-priority safety gate and combinatorial substitution compiler (`I-AFS`), unifying regulatory allergen boundaries, hidden-alias detection, stacked exclusion physics, and validated detergent-cleaning cross-contact engineering. [Report J](./j-digestive-and-microbiome-modulation-systems.md) now closes Volume 3—and the entire 10-report canon—with Digestive and Microbiome Modulation Systems (`J-DMB`) plus the Canon-Wide Execution, Unification, and Multi-Constraint Routing Architecture across Reports A through J.
 
 ---
 

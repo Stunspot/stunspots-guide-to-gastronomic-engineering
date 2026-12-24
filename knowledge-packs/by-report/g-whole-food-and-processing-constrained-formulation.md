@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer"
+description: "Report G opens Volume 3 (Constraint Layers for Specialty Dietary Needs II) by formalizing Whole30, paleo, primal, clean-eating, minimally processed, and additive-averse cooking as processing-intensity constraint vectors rather tha."
+tags:
+  - gastronomic-engineering
+  - food-physics
+  - whole-food
+  - processing-constrained
+  - formulation
+  - physics-first
+  - g-wfp
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-fpl
+    resource: "/a-strategic-formulation-modules-in-food-physics.md"
+    title: "A. Strategic Formulation Modules in Food Physics"
+  - id: canon-b-clm
+    resource: "/b-a-closed-loop-architecture-for-culinary-formulation.md"
+    title: "B. A Closed-Loop Architecture for Culinary Formulation"
+  - id: canon-c-epr
+    resource: "/c-experimental-protocols-and-the-closed-loop-architecture.md"
+    title: "C. Experimental Protocols and the Closed-Loop Architecture"
+  - id: canon-d-glc
+    resource: "/d-low-carb-and-glycemic-control.md"
+    title: "D. Low-Carb and Glycemic Control"
+  - id: canon-e-hps
+    resource: "/e-high-protein-systems-constraint-layer.md"
+    title: "E. High-Protein Systems Constraint Layer"
+  - id: canon-f-cde
+    resource: "/f-caloric-density-control-and-energy-diluted-matrix-engineering.md"
+    title: "F. Caloric Density Control and Energy-Diluted Matrix Engineering"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039241"
+    title: "Stunspot's Guide to Gastronomic Engineering (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Gastronomic Engineering"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-WFP"
+x-cd-volume: "Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes"
+---
 # G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer
 
 ## 1. Abstract
@@ -176,7 +227,7 @@ fields:
 
 ## 15. What Report G Gives the Canon
 
-Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. Report H next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
+Report G supplies the processing-intensity and whole-food compiler (`G-WFP`), translating additive-free, Whole30, paleo, primal, and clean-eating constraints into native biopolymer mechanics, accurate baking math, and honest service windows. [Report H](./h-plant-based-systems-and-animal-function-displacement.md) next addresses animal-function displacement across vegan, vegetarian, dairy-free, and egg-free formulations.
 
 ---
 

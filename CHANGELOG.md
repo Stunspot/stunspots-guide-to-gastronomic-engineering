@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2 — 2026-12-24
+
+Open Knowledge Format (OKF) v0.3 native bundle adoption, inter-report concept graph cross-linking, and deterministic build/parity verification across all packs and manifests.
+
+- **OKF v0.3 Native Knowledge Bundle (`knowledge-packs/by-report/`):**
+  - Established `knowledge-packs/by-report/` as the self-contained OKF v0.3 bundle root (`index.md` with `okf_version: "0.3"`, `license: CC-BY-4.0`, and four-part/volume progressive-disclosure catalog; frontmatter-free `log.md`).
+  - Kept `compiled-packs/` and `omnibus/` outside the OKF bundle root so OKF-aware agents never double-ingest derived tiers.
+  - Added conformant YAML 1.2 frontmatter (`type: Reference` for 8 foundational/domain canons and `type: Playbook` for 2 diagnostic/execution workflow reports `C, J`, plus `title`, `description`, `tags`, `status: stable`, `generated`, `verified`, 43 internal `/<slug>.md` `sources` lineage edges, Zenodo DOI, exact Primary Anchor Bibliography counts, and `x-cd-*` metadata) across all 10 source reports.
+  - Converted 49 standalone inter-report prose mentions into relative Markdown links (`./<slug>.md`), verified 100% prose-identical to v1.1 `HEAD` and `0 errors, 0 warnings, 0 info` under upstream OKF `validate.py --strict`.
+- **Deterministic Build & Parity Enforcement (`scripts/build_and_verify.py`):**
+  - Added `scripts/build_and_verify.py` (`--build` / `--check`) and deterministically regenerated `by-report/index.md`, all 3 compiled packs (`261 KB`), and the omnibus (`261 KB`) with YAML frontmatter stripped, intra-file links mapped to GFM anchors, cross-volume links mapped to `../by-report/...`, and pure LF (`
+`) line endings enforced.
+  - Reconciled all counts, verified sizes, and `v1.2` (`2026-12-24`) metadata across manifests, citation metadata, support docs, README, and GitHub Pages docs.
+
 ## v1.1 — 2026-12-22
 
 Comprehensive food-science accuracy, food-safety, citation-hygiene, packaging, and canon-wide architectural unification pass across all 10 source reports, 3 compiled packs, the omnibus, and repository metadata.
