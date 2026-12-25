@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: "C. Experimental Protocols and the Closed-Loop Architecture"
-description: "Report C closes Volume 1 (Fundamentals and Worldview) by translating the physical primitives of Report A and the predictive control loops of Report B into reproducible measurement, visualization layers, material-class overlays, re."
+description: "Closes Volume 1 (Report C) by translating the physical primitives of Report A and predictive control loops of Report B into reproducible experimental protocols, measurement instrumentation, and sensory validation."
 tags:
   - gastronomic-engineering
   - food-physics

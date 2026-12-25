@@ -1,0 +1,39 @@
+{
+  "title": "Stunspot's Guide to Gastronomic Engineering",
+  "description": "A Markdown-native, model-facing knowledge canon for deterministic food physics, closed-loop culinary formulation, experimental protocols, food-safety gates, and dietary constraint engineering unified across 10 reports (A-J).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "gastronomic-engineering",
+    "food-physics",
+    "culinary-formulation",
+    "food-safety",
+    "dietary-constraints",
+    "allergen-substitution",
+    "recipe-engineering",
+    "knowledge-systems",
+    "rag",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

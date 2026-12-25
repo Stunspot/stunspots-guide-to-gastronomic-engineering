@@ -1,0 +1,40 @@
+# Stunspot's Guide to Gastronomic Engineering
+
+> A Markdown-native, model-facing knowledge canon for deterministic food physics, closed-loop culinary formulation, experimental protocols, food-safety gates, and dietary constraint engineering unified across 10 reports (A-J). Version `1.2` (`2026-12-24`), **Open Knowledge Format (OKF) v0.3** conformant (`10` canonical reports: `8` `Reference`, `2` `Playbook`), licensed under `CC BY 4.0`.
+
+Canonical source authority lives in `knowledge-packs/by-report/`. Load **one** packaging tier (`by-report/`, `compiled-packs/`, or `omnibus/`) per workspace or retrieval index to avoid duplicate chunks. When primary sources or observed reality contradict a passage, reality wins.
+
+## OKF v0.3 Knowledge Bundle (Canonical Source)
+
+- [OKF v0.3 Bundle Index](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/index.md): OKF v0.3 bundle manifest (`okf_version: "0.3"`, `CC-BY-4.0`) and canonical reading table.
+- [OKF Bundle Update Log](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/log.md): Chronological revision log for this knowledge bundle.
+- [A. Strategic Formulation Modules in Food Physics](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/a-strategic-formulation-modules-in-food-physics.md): [Reference, 32 KB] Report A establishes the foundational physics and diagnostic constitution of Stunspot's Guide to Gastronomic Engineering.
+- [B. A Closed-Loop Architecture for Culinary Formulation](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/b-a-closed-loop-architecture-for-culinary-formulation.md): [Reference, 23 KB] Report B converts the physical primitives and diagnostic modules of Report A into a predictive, closed-loop control architecture for culinary formulation.
+- [C. Experimental Protocols and the Closed-Loop Architecture](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/c-experimental-protocols-and-the-closed-loop-architecture.md): [Playbook, 22 KB] Closes Volume 1 (Report C) by translating the physical primitives of Report A and predictive control loops of Report B into reproducible experimental protocols, measurement instrumentation, and sensory validation.
+- [D. Low-Carb and Glycemic Control](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/d-low-carb-and-glycemic-control.md): [Reference, 26 KB] Report D opens Volume 2 (Constraint Layers for Specialty Dietary Needs I) by formalizing carbohydrate restriction and glycemic control as a rigorous soft-matter perturbation inside the Gastronomic Engineering canon.
+- [E. High-Protein Systems Constraint Layer](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/e-high-protein-systems-constraint-layer.md): [Reference, 27 KB] Report E formalizes protein fortification as a macro-density and structural-burden engineering problem inside Volume 2.
+- [F. Caloric Density Control and Energy-Diluted Matrix Engineering](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/f-caloric-density-control-and-energy-diluted-matrix-engineering.md): [Reference, 25 KB] Report F closes Volume 2 (Constraint Layers for Specialty Dietary Needs I) by formalizing low-calorie, volumetric, satiety-oriented, maintenance-lightened, and bariatric-aware cooking as energy-diluted matrix engineering.
+- [G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/g-whole-food-and-processing-constrained-formulation.md): [Reference, 26 KB] Opens Volume 3 (Report G) by formalizing Whole30, paleo, primal, clean-eating, and additive-averse cooking as processing-intensity constraint vectors rather than lifestyle branding.
+- [H. Plant-Based Systems and Animal-Function Displacement](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/h-plant-based-systems-and-animal-function-displacement.md): [Reference, 27 KB] Report H formalizes vegan, vegetarian, dairy-free, egg-free, whole-food plant-based (WFPB), and flexitarian formulation as animal-function displacement inside Volume 3.
+- [I. Allergen-Free Substitution Systems and Physics-First Constraint Architecture](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/i-allergen-free-substitution-systems-and-physics-first-constraint-architecture.md): [Reference, 30 KB] Report I formalizes allergen-free cooking as life-safety-gated combinatorial function displacement inside Volume 3.
+- [J. Digestive and Microbiome Modulation Systems](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/by-report/j-digestive-and-microbiome-modulation-systems.md): [Playbook, 40 KB] Report J completes Volume 3 and closes Stunspot's Guide to Gastronomic Engineering with two coupled mandates.
+
+## Recommended Upload Packs (Compiled Volumes)
+
+- [Volume 1. A-C — Fundamentals and Worldview](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-1-a-c-fundamentals-and-worldview.md): Compiled volume upload pack (`74 KB`).
+- [Volume 2. D-F — Constraint Layers for Specialty Dietary Needs I: Carbs, Proteins, and Caloric Density](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-2-d-f-constraint-layers-for-specialty-dietary-needs-1-carbs-proteins-and-caloric-density.md): Compiled volume upload pack (`73 KB`).
+- [Volume 3. G-J — Constraint Layers for Specialty Dietary Needs II: Whole-Foods, Plant-Based, Allergen-Free, and Microbiomes](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/compiled-packs/knowledge-gastronomic-engineering-vol-3-g-j-constraint-layers-for-specialty-dietary-needs-2-whole-foods-plant-based-allergen-free.md): Compiled volume upload pack (`114 KB`).
+
+## Complete Omnibus
+
+- [Stunspot's Guide to Gastronomic Engineering — Complete Omnibus](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/knowledge-packs/omnibus/knowledge-gastronomic-engineering-omnibus.md): Single-file whole-canon bundle (`261 KB`).
+
+## Documentation & Metadata
+
+- [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/): Human-readable navigation, canon map, and pack sizing.
+- [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering): Source repository, issues, and releases.
+- [Machine-Readable Manifest (`manifest.json`)](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/manifest.json): Counts, OKF v0.3 metadata, and repository pointers.
+- [Agent Operating Instructions (`AGENTS.md`)](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/AGENTS.md): Consumption, lens-routing, and verification rules for AI agents.
+- [Citation Metadata (`CITATION.cff`)](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/CITATION.cff): Academic and software/dataset citation metadata.
+- [License (`LICENSE.md`)](https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-gastronomic-engineering/main/LICENSE.md): Creative Commons Attribution 4.0 International (`CC BY 4.0`).
+- [Stunspot's Guides Master LLM Index](https://stunspot.github.io/stunspots-guides/llms.txt): Directory across all 11 canons (174 OKF concepts).

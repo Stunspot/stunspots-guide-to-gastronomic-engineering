@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "G. Whole-Food and Processing-Constrained Formulation - A Physics-First Constraint Layer"
-description: "Report G opens Volume 3 (Constraint Layers for Specialty Dietary Needs II) by formalizing Whole30, paleo, primal, clean-eating, minimally processed, and additive-averse cooking as processing-intensity constraint vectors rather tha."
+description: "Opens Volume 3 (Report G) by formalizing Whole30, paleo, primal, clean-eating, and additive-averse cooking as processing-intensity constraint vectors rather than lifestyle branding."
 tags:
   - gastronomic-engineering
   - food-physics
